@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represents a single channel within the SSH Session.
+This class represents a single channel within the SSH Session. It implements the [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream) interface.
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close)
