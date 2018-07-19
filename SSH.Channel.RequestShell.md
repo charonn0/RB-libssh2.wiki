@@ -10,3 +10,4 @@ Calls `ProcessStart("shell", "")`
 
 ## See also
 * [Channel.ProcessStart](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ProcessStart)
+* [Channel.RequestTerminal](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.RequestTerminal)
