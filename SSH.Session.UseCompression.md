@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Gets and sets whether the session will use compression. Defaults to True if compression is available.
+Gets and sets whether the session will request compression. Defaults to True if compression is available on the client side.
