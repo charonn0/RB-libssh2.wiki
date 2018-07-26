@@ -51,6 +51,7 @@
 |`AddHost`|Boolean|Optional. If True, then the server's fingerprint is added to the list if necessary.|
 
 ## Remarks
-This convenience method established a SSH session to the server specified by the parameters. If the KnownHostsList file is specified then the
-server's fingerprint is checked against the list. If `AddHost` is true then the fingerprint will be added to the list if it's not already present.
+This convenience method established a SSH session to the server specified by the parameters. If the KnownHostsList file is specified then the server's fingerprint is checked against the list. If `AddHost` is true then the fingerprint will be added to the list if it's not already present.
+
+Returns an instance of [Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session) even if an error occured. Check [Session.IsConnected](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.IsConnected) and [Session.IsAuthenticated](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.IsAuthenticated) to determine whether an error occurred, and [Session.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.LastError) for error details.
 
