@@ -1,0 +1,13 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).Connect
+
+## Method Signature
+```vbnet
+ Function GetLastError() As Integer
+```
+
+## Return value
+Returns the most recent internal error code for the session. 
+
+## Remarks
+Most operations return an error code that is stored in the LastError property. Other operations return other sorts of data,
+and you must call this method to receive the error code.
