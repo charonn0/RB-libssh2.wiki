@@ -1,0 +1,43 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).Connect
+
+## Method Signatures
+```vbnet
+ Function SendCredentials(Username As String) As Boolean
+ Function SendCredentials(Username As String, Password As String) As Boolean
+ Function SendCredentials(Username As String, PublicKey As FolderItem, PrivateKey As FolderItem, PrivateKeyPassword As String) As Boolean
+ Function SendCredentials(Username As String, PublicKey As MemoryBlock, PrivateKey As MemoryBlock, PrivateKeyPassword As String) As Boolean
+```
+
+## Parameters
+### `SendCredentials(String)`
+|Name|Type|Comment|
+|----|----|-------|
+|`Username`|String|The username for interactive authentication.|
+
+### `SendCredentials(String, String)`
+|Name|Type|Comment|
+|----|----|-------|
+|`Username`|String|The username to authenticate with.|
+|`Password`|String|The password to authenticate with.|
+
+### `SendCredentials(String, FolderItem, FolderItem, String)`
+|Name|Type|Comment|
+|----|----|-------|
+|`Username`|String|The username to authenticate with.|
+|`PublicKey`|FolderItem|A file containing the user's public key.|
+|`PrivateKey`|FolderItem|A file containing the user's private key.|
+|`PrivateKeyPassword`|String|The password used to unlock the `PrivateKey`.|
+
+### `SendCredentials(String, MemoryBlock, MemoryBlock, String)`
+|Name|Type|Comment|
+|----|----|-------|
+|`Username`|String|The username to authenticate with.|
+|`PublicKey`|MemoryBlock|A memory block containing the user's public key.|
+|`PrivateKey`|MemoryBlock|A memory block containing the user's private key.|
+|`PrivateKeyPassword`|String|The password used to unlock the `PrivateKey`.|
+
+## Return value
+Returns `True` if the user was successfully authenticated.
+
+## Remarks
+Sends the user's credentials to the server.
