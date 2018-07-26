@@ -3,6 +3,7 @@
 ## Class Declaration
 ```vbnet
  Protected Class Channel
+ Implements SSHStream
 ```
 
 ## Remarks
@@ -30,3 +31,6 @@ This class represents a single channel within the SSH Session. It implements the
 * [ReadWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadWindow)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Session)
 * [WriteWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteWindow)
+
+## See also
+* [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
