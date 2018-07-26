@@ -14,4 +14,4 @@
 Returns an array of accepted authentication methods.
 
 ## Remarks
-Query the remote server for a list of authentication methods that the `Username` is eligible to use.
+Query the remote server for a list of authentication methods that the `Username` is eligible to use. 
