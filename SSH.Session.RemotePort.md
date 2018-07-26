@@ -1,8 +1,8 @@
-# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).RemoteHost
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).RemotePort
 
 ## Property declaration
 ```vbnet
- Dim RemoteHost As String
+ Dim RemotePort As Integer
 ```
 
 ## Remarks
