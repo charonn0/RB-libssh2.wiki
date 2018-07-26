@@ -2,7 +2,7 @@
 
 ## Module declaration
 ```vbnet
- Module SSH
+ Protected Module SSH
 ```
 
 ## Remarks
