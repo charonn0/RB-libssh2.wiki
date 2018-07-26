@@ -1,0 +1,9 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).UseCompression
+
+## Property declaration
+```vbnet
+ Dim UseCompression As Boolean
+```
+
+## Remarks
+Gets and sets whether the session will use compression. Defaults to True if compression is available.
