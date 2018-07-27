@@ -1,0 +1,9 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).Position
+
+## Property declaration
+```vbnet
+ Dim Position As UInt64
+```
+
+## Remarks
+Gets and sets the current offset within the file.
