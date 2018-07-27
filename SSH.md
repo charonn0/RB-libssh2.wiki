@@ -30,7 +30,6 @@ Contains all methods, properties, classes, etc. relating to libSSH2.
 * [Get](https://github.com/charonn0/RB-libssh2/wiki/SSH.Get)
 * [IsAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.IsAvailable)
 * [OpenChannel](https://github.com/charonn0/RB-libssh2/wiki/SSH.OpenChannel)
-* [OpenShell](https://github.com/charonn0/RB-libssh2/wiki/SSH.OpenShell)
 * [Put](https://github.com/charonn0/RB-libssh2/wiki/SSH.Put)
 * [Version](https://github.com/charonn0/RB-libssh2/wiki/SSH.Version)
 
