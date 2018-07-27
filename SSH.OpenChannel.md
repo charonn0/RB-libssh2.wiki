@@ -23,7 +23,7 @@
 |`AddHost`|Boolean|Optional. Whether to add the server to the list of known hosts.|
 
 ## Return value
-An instance of [SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream).
+An instance of [SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).
 
 ## Remarks
 This convenience method opens an SSH channel to the remote server. 
