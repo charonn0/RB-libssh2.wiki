@@ -1,0 +1,33 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).Put
+
+## Method Signature
+```vbnet
+ Function Put(FileName As String, Overwrite As Boolean = False, Mode As Integer = &o744) As SSH.SSHStream
+ Function Put(FileName As String, Upload As Readable, Overwrite As Boolean = False, Mode As Integer = &o744) As Boolean
+```
+
+## Parameters
+### `Put(String, Boolean, Integer)`
+|Name|Type|Comment|
+|----|----|-------|
+|`FileName`|String|The name to save the upload under on the server.|
+|`Overwrite`|Boolean|Optional. If True then existing files on the server with the FileName will be overwritten.|
+|`Mode`|Integer|Optional. The Unix-style permissions to apply to the file.|
+
+### `Put(String, Readable, Boolean, Integer)`
+|Name|Type|Comment|
+|----|----|-------|
+|`FileName`|String|The name to save the upload under on the server.|
+|`Upload`|Readable|The stream from which uploaded data will be read.|
+|`Overwrite`|Boolean|Optional. If True then existing files on the server with the FileName will be overwritten.|
+|`Mode`|Integer|Optional. The Unix-style permissions to apply to the file.|
+
+## Return value
+### `Put(String, Boolean, Integer)`
+Returns an object that implements the SSHStream interface, from which the downloaded data can be read.
+
+### `Put(String, Readable, Boolean, Integer)`
+Returns `True` if the file was uploaded successfully.
+
+## Remarks
+Uploads the file to the server using SFTP.
