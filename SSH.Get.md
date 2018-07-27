@@ -34,7 +34,7 @@ This example uses an existing session.
 
 ```vbnet
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 2222, "username", "password")
-  Dim reader As SSHStream = SSH.Get(session, "/pub/file.zip")
+  Dim reader As SSHStream = SSH.Get(session, "sftp:///pub/file.zip") ' Note the triple /
   Dim writer As BinaryStream = BinaryStream.Create(SpecialFolder.Desktop.Child("file.zip"))
   Do Until reader.EOF
     writer.Write(reader.Read(1024))
