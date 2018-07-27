@@ -23,6 +23,7 @@ This class represents a single channel within the SSH Session. It implements the
 * [RequestTerminal](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.RequestTerminal)
 * [SetEnvironmentVariable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.SetEnvironmentVariable)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Write)
+* [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteError)
 
 ## Properties
 * [BytesAvailable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
