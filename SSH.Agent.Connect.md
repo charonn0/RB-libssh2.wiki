@@ -1,0 +1,9 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent).Connect
+
+## Method Signature
+```vbnet
+ Function Connect() As Boolean
+```
+
+## Remarks
+Attempts to connect to the SSH agent.
