@@ -15,10 +15,8 @@ This represents an I/O stream over SSH.
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.Flush)
 * [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.Read)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.ReadError)
-* [ReadLine](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.ReadLine)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.Write)
 * [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.WriteError)
-* [WriteLine](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.WriteLine)
 
 ## Implemented by
 * [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel)
