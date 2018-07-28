@@ -1,0 +1,12 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream).EOF
+
+## Method Signatures
+```vbnet
+ Function EOF() As Boolean
+```
+
+## Return value
+Returns `True` if the EOF has been signalled.
+
+## Remarks
+When reading from the SSHStream this method will return the EOF status.
