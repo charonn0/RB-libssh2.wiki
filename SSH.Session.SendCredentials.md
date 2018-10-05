@@ -6,6 +6,7 @@
  Function SendCredentials(Username As String, Password As String) As Boolean
  Function SendCredentials(Username As String, PublicKey As FolderItem, PrivateKey As FolderItem, PrivateKeyPassword As String) As Boolean
  Function SendCredentials(Username As String, PublicKey As MemoryBlock, PrivateKey As MemoryBlock, PrivateKeyPassword As String) As Boolean
+ Function SendCredentials(Username As String, Agent As SSH.Agent, KeyIndex As Integer) As Boolean
 ```
 
 ## Parameters
@@ -35,6 +36,13 @@
 |`PublicKey`|MemoryBlock|A memory block containing the user's public key.|
 |`PrivateKey`|MemoryBlock|A memory block containing the user's private key.|
 |`PrivateKeyPassword`|String|The password used to unlock the `PrivateKey`.|
+
+### `SendCredentials(String, SSH.Agent, Integer)`
+|Name|Type|Comment|
+|----|----|-------|
+|`Username`|String|The username to authenticate with.|
+|`Agent`|[SSH.Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent)|An instance of SSH.Agent.|
+|`KeyIndex`|Integer|The index of the key which the agent should authenticate the session with.|
 
 ## Return value
 Returns `True` if the user was successfully authenticated.
