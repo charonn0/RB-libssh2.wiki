@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class communicates with an authentication agent service running on the local system. The agent service manages the user's SSH keys and authenticates to remote SSH servers on behalf of the SSH client. Access to a user's keys is granted when the user successfully signs in to the local machine. This relieves the user of having to type in their credentials every time a SSH session is begun, and relieves the SSH client of responsibility for securing user keys.
+This class communicates with an authentication agent service running on the local system. The agent service manages the user's SSH keys and authenticates to remote SSH servers on behalf of SSH clients. Access to a user's keys is granted when the user successfully signs in to the local machine. This relieves the user of having to type in their credentials every time a SSH session is begun, and relieves the SSH client of responsibility for securing user keys.
 
 ## Example
 This example demonstrates how to use the `Agent` class to log on to a remote server.
