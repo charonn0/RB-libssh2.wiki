@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represents a SSH session.
+This class represents a SSH session. A given session can multiplex any number of [Channels](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel) over a single connection.
 
 ## Event definitions
 * [Authenticate](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Authenticate)
