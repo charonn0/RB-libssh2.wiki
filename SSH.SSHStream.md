@@ -1,4 +1,4 @@
-# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).SSHStream
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SSHStream
 
 ## Interface declaration
 ```vbnet
