@@ -49,3 +49,6 @@ Returns `True` if the user was successfully authenticated.
 
 ## Remarks
 Sends the user's credentials to the server.
+
+## See also
+* [Session.GetAuthenticationMethods](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.GetAuthenticationMethods)
