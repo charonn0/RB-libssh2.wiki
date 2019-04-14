@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class represents a single channel within the SSH Session. It implements the [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream) interface.
+This class represents a single channel within the SSH Session. It implements the [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream) interface. A channel has at least one and possibly several independent streams, identified by their stream ID. For example, if the channel represents the I/O streams of a program executing on the server then stream ID `0` represents StdIn and StdOut, while ID `1` represents StdErr.
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close)
