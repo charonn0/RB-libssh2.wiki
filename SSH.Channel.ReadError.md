@@ -2,7 +2,7 @@
 
 ## Method Signatures
 ```vbnet
- Function ReadError() As Boolean
+ Function ReadError() As Boolean Implements Readable.ReadError
 ```
 
 ## Return value
