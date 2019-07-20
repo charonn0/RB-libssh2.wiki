@@ -15,7 +15,7 @@
 |`PacketSize`|UInt32|Optional. The default size of a SSH packet.|
 |`Message`|String|Optional. The message to send.|
 
-### `OpenChannel(String, FolderItem, Boolean, String)`
+### `OpenChannel(String, FolderItem, Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
 |`URL`|String|A fully qualified URL to open as an SSH channel.|
