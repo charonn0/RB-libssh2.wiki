@@ -15,7 +15,7 @@
 
 
 ## Return value
-Returns a String containing the data that was read.
+Returns a String containing the data that was read. When called on the `Readable` (or [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)) interface `StreamID=0` will be used.
 
 ## Remarks
 Reads bytes from a channel if there is data available. 
