@@ -13,4 +13,4 @@
 |`StreamID`|Integer|The stream to write to.|
 
 ## Remarks
-Writes to the channel.
+Writes to the channel. When called on the `Writeable` (or [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)) interface `StreamID=0` will be used.
