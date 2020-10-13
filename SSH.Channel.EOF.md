@@ -17,3 +17,6 @@ Returns `True` if the server has sent the SSH eof packet.
 
 ## Remarks
 Assigning `True` will send the SSH eof packet to the server. Assigning `False` has no effect.
+
+## See also
+* [Channel.WaitEOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WaitEOF)
