@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the number of bytes that can be written to the Channel without blocking.
+Returns the number of bytes which the remote end may send without overflowing the window.
