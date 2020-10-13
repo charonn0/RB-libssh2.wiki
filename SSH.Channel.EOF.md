@@ -13,8 +13,7 @@
 
 
 ## Return value
-Returns `True` if the EOF has been signalled.
+Returns `True` if the server has sent the SSH eof packet.
 
 ## Remarks
-When reading from the Channel this method will return the EOF status. When writing to the Channel this method sets the EOF.
-
+Assigning `True` will send the SSH eof packet to the server. Assigning `False` has no effect.
