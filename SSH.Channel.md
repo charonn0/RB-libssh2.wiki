@@ -16,12 +16,16 @@ This class represents a single channel within the SSH Session. It implements the
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Flush)
 * [Handle](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Handle)
 * [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError)
+* [Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
 * [ProcessStart](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ProcessStart)
 * [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadError)
 * [RequestShell](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.RequestShell)
 * [RequestTerminal](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.RequestTerminal)
 * [SetEnvironmentVariable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.SetEnvironmentVariable)
+* [TryRead](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.TryRead)
+* [WaitClose](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WaitClose)
+* [WaitEOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WaitEOF)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Write)
 * [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteError)
 
@@ -35,3 +39,9 @@ This class represents a single channel within the SSH Session. It implements the
 
 ## See also
 * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
+
+## Shared methods
+* [CreateSCP](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.CreateSCP)
+* [CreateTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.CreateTunnel)
+* [Open](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Open)
+* [OpenSCP](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.OpenSCP)
