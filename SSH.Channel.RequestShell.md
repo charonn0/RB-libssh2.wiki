@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Calls `ProcessStart("shell", "")`
+Requests that the user's default shell be started at the other end. Equivalent to `ProcessStart("shell", "")`.
 
 ## See also
 * [Channel.ProcessStart](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ProcessStart)
