@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`Request`|String|The type of request (`shell`, `exec`, or `subsystem`).|
+|`Request`|String|The type of request.|
 |`Message`|String|The request.|
 
 ## Return value
