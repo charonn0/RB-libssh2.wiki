@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the number of bytes that can be read from the Channel without blocking.
+Returns the number of bytes actually available to be read.
