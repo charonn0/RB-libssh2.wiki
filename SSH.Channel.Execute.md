@@ -15,7 +15,7 @@
 Returns `True` if the command was executed.
 
 ## Remarks
-Calls `ProcessStart("exec", Command)`. Use [Channel.Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read) to read the output of the command (if any.)
+Execute a program on the server and attach its stdin, stdout, and stderr streams to this channel. This is equivalent to calling `ProcessStart("exec", Command)`.
 
 ## See also
 * [Channel.ProcessStart](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ProcessStart)
