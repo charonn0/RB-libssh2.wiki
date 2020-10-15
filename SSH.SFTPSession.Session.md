@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns a reference to the SSH [Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session) that owns the SFTP Session.
+Returns a reference to the SSH [Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session) that owns the `SFTPSession`.
