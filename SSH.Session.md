@@ -6,7 +6,35 @@
 ```
 
 ## Remarks
-This class represents a SSH session. A given session can multiplex any number of [Channels](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel) over a single connection.
+This class represents a SSH session. A session represents a TCP connection over which SSH traffic is sent and received. A given session can multiplex any number of [Channels](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).
+
+When you create a new instance of `Session` it is not connected. You must call either `Connect()` or `Listen()` to open the TCP connection and begin the SSH2 handshake. After the connection is established the user needs to log in. Before sending the user's credentials it is usually wise to compare the remote host's key fingerprint with a list of known hosts. 
+
+## Example
+This example creates a new session, connects to the remote server, verifies or adds the server's fingerprint to a list of known hosts, and finally authenticates to the server by sending a username and a password.
+
+```vbnet
+  Dim session As New SSH.Session()
+  If Not session.Connect("ssh.example.com", 22) Then MsgBox("Unable to connect!")
+
+  Dim known As New SSH.KnownHosts(session)
+  ' locate the user's known_hosts file (or supply your own)
+  Dim f As FolderItem = SpecialFolder.UserHome.Child(".ssh")
+  If f.Exists Then f = f.Child("known_hosts")
+  If f.Exists Then
+    Call known.Load(f)
+    If Not known.Lookup(session) Then
+      If MsgBox("Add this host's fingerprint?", 4 + 48, "Fingerprint not known!") <> 6 Then Return
+      known.AddHost(session)
+      known.Save(f)
+    End If
+  End If
+  
+  If Not session.SendCredentials("username", "password") Then
+    MsgBox("Invalid user/pass!")
+    Return
+  End If
+```
 
 ## Event definitions
 * [Authenticate](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Authenticate)
