@@ -1,6 +1,6 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).OpenChannel
 
-## Method signature
+## Method signatures
 ```vbnet
  Protected Function OpenChannel(Session As SSH.Session, Type As String = "session", WindowSize As UInt32 = LIBSSH2_CHANNEL_WINDOW_DEFAULT, PacketSize As UInt32 = LIBSSH2_CHANNEL_PACKET_DEFAULT, Message As String = "") As SSH.Channel
  Protected Function OpenChannel(URL As String, KnownHostList As FolderItem = Nil, AddHost As Boolean = False) As SSH.Channel
