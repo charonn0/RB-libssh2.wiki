@@ -2,16 +2,15 @@
 
 ## Class Declaration
 ```vbnet
- Private Class SFTPStream
+ Class SFTPStream
  Implements SSHStream
 ```
 
 ## Remarks
-This class represents a SFTP I/O Stream within a [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession). It implements the [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream) interface.
+This class represents a SFTP I/O Stream within a [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession). It implements the [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream) interface. 
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Close)
-* [Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Constructor)
 * [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.EOF)
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Flush)
 * [Handle](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Handle)
