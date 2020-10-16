@@ -22,8 +22,7 @@ This class represents a SFTP I/O Stream within a [SFTPSession](https://github.co
 
 ## Properties
 * [Position As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Position)
-* [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Session)
+* [Session As SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
 
 ## See also
 * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
-* [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
