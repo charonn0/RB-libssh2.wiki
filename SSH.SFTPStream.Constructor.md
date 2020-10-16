@@ -2,7 +2,7 @@
 
 ## Method Signatures
 ```vbnet
- Sub Constructor(Session As SSH.SFTPSession, RemoteName As String, Flags As Integer, Mode As Integer, Directory As Boolean = False)
+ Protected Sub Constructor(Session As SSH.SFTPSession, RemoteName As String, Flags As Integer, Mode As Integer, Directory As Boolean = False)
 ```
 
 ## Parameters
@@ -15,4 +15,4 @@
 |`Directory`|Boolean|Whether the `RemoteName` refers to a directory.|
 
 ## Remarks
-Constructs a new instance of SFTPStream. 
+Constructs a new instance of SFTPStream. This class cannot be instantiated directly from outside the `SSH` module. Use the `Get`, `Put`, or `ListDirectory` methods of the [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession) class to create instances of this class.
