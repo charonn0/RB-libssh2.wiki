@@ -26,3 +26,4 @@ This class represents a SFTP I/O Stream within a [SFTPSession](https://github.co
 
 ## See also
 * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
+* [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
