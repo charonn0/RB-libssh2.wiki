@@ -17,7 +17,7 @@
 An object that implements the [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream) interface, to which the upload data can be written.
 
 ## Remarks
-This convenience method performs an upload using SFTP or SCP (specified in the URL). If the `Session` parameter is specified then only the path part of the URL is used.
+This convenience method prepares an upload using SFTP or SCP (specified in the URL). If the `Session` parameter is specified then only the path part of the URL is used.
 
 ## Example
 This example specifies everything in the URL
