@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Gets whether the user's credentials were accepted.
+If this property is `True` then the user's credentials were accepted. 
