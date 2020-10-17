@@ -15,7 +15,7 @@
 An object that implements the [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream) interface, from which the download can be read.
 
 ## Remarks
-This convenience method performs a download using SFTP or SCP (specified in the URL). If the `Session` parameter is specified then only the path part of the URL is used.
+This convenience method prepares a download using SFTP or SCP (specified in the URL). If the `Session` parameter is specified then only the path part of the URL is used.
 
 ## Example
 This example specifies everything in the URL
