@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Class SFTPStream
+ Protected Class SFTPStream
  Implements SSHStream
 ```
 
