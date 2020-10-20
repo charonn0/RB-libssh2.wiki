@@ -1,4 +1,4 @@
-# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).OpenSCP
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).OpenSCP ([Deprecated](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Constructor))
 
 ## Method Signature
 ```vbnet
@@ -15,6 +15,8 @@
 Returns an instance of `Channel` from which the download can be read.
 
 ## Remarks
+This method has been deprecated in favor of [SCPStream.Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Constructor).
+
 Creates a new channel over the session for downloading over SCP. Perform the download by reading from the returned Channel object until Channel.EOF returns True.
 
 ## See also
