@@ -6,4 +6,4 @@
 ```
 
 ## Return value
-Returns the most recent SFTP status code.
+Returns the most recent SFTP status code. If `SFTPSession.LastError` or `SFTPStream.LastError` is `LIBSSH2_ERROR_SFTP_PROTOCOL`(-31) then the last status code is usually informative.
