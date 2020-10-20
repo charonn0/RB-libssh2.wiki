@@ -10,6 +10,7 @@ This class represents a SSH File Transfer Protocol (SFTP) session.
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Constructor)
+* [CreateStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.CreateStream)
 * [Get](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Get)
 * [GetLastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.GetLastError)
 * [Handle](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Handle)
@@ -23,4 +24,5 @@ This class represents a SSH File Transfer Protocol (SFTP) session.
 * [Rename](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Rename)
 
 ## Properties
+* [Channel As SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Channel)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Session)
