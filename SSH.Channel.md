@@ -38,10 +38,10 @@ This class represents a single channel within the SSH Session. It implements the
 * [WriteWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteWindow)
 
 ## Shared methods
-* [CreateSCP](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.CreateSCP)
+* [~~CreateSCP~~](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.CreateSCP)
 * [CreateTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.CreateTunnel)
 * [Open](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Open)
-* [OpenSCP](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.OpenSCP)
+* [~~OpenSCP~~](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.OpenSCP)
 
 ## See also
 * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
