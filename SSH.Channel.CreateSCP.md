@@ -1,4 +1,4 @@
-# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).CreateSCP
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).CreateSCP ([Deprecated](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Constructor))
 
 ## Method Signature
 ```vbnet
@@ -20,6 +20,8 @@
 Returns an instance of `Channel` to which uploaded can be written.
 
 ## Remarks
+This method has been deprecated in favor of [SCPStream.Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Constructor).
+
 Creates a new channel over the session for uploading over SCP. Perform the upload by writing to the returned Channel object. Make sure to call [Channel.Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close) when finished. 
 
 ## See also
