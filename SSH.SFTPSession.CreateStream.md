@@ -1,0 +1,20 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).CreateStream
+
+## Method Signature
+```vbnet
+ Function CreateStream(FileName As String, Flags As Integer, Mode As Integer, Directory As Boolean) As SSH.SFTPStream
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|`FileName`|String|The name of the file or directory on the server.|
+|`Flags`|Integer|Any reasonable combination of the `LIBSS2_FXF_*` class constants.|
+|`Mode`|Integer|The Unix-style permissions to apply to the file or directory, if applicable.|
+|`Directory`|Boolean|If `True` the the operation is expecting `FileName` to refer to a directory.|
+
+## Return value
+Returns an instance of [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) over which data may be written or read.
+
+## Remarks
+This method opens a `SFTPStream` according to the parameters. It is a more generic version of the [Get](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Get), [Put](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Put), and [ListDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.ListDirectory) methods, allowing custom functionality.
