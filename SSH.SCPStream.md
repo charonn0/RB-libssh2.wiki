@@ -12,7 +12,7 @@ This class represents a single SCP transfer within the SSH Session. It implement
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close)
-* [Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Constructor)
+* [Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Constructor)
 * [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.EOF)
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Flush)
 * [Handle](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Handle)
