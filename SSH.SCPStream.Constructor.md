@@ -13,7 +13,7 @@
 |`Session`|[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)|An active SSH session to use.|
 |`Path`|String|The full remote path of the file being downloaded.|
 
-### `Constructor(SSH.Session, String, Integer, UInt32, Integer, Integer)
+### `Constructor(SSH.Session, String, Integer, UInt32, Integer, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |`Session`|[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)|An active SSH session to use.|
