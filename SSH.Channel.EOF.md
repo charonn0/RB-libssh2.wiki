@@ -2,7 +2,7 @@
 
 ## Method Signatures
 ```vbnet
- Function EOF() As Boolean
+ Function EOF() As Boolean Implements Readable.EOF
  Sub EOF(Assigns b As Boolean)
 ```
 
