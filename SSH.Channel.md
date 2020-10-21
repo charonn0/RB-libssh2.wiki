@@ -44,5 +44,8 @@ This class represents a single channel within the SSH Session. It implements the
 * [Open](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Open)
 * [~~OpenSCP~~](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.OpenSCP)
 
+## Enumerations
+* [ExtendedDataMode](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ExtendedDataMode)
+
 ## See also
 * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
