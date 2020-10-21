@@ -19,7 +19,7 @@
 |`Session`|[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)|An active SSH session to use.|
 |`Path`|String|The full remote path to save the upload to.|
 |`Mode`|Integer|The Unix-style permissions of the remote file.|
-|`Length`|Integer|The total size in bytes of the file being uploaded.|
+|`Length`|UInt32|The total size in bytes of the file being uploaded.|
 |`ModTime`|Integer|The last modified time of the file, or zero.|
 |`AccessTime`|Integer|The last accessed time of the file, or zero.|
 
