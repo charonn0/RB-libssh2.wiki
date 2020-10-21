@@ -24,5 +24,5 @@
 |`AccessTime`|Integer|The last accessed time of the file, or zero.|
 
 ## Remarks
-Creates a new channel over the session for uploading or downloading over SCP. Perform the upload/download by writing/reading to the returned `SCPStream` object. Make sure to call [SCPStream.Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close) when finished.
+Creates a new channel over the session for uploading or downloading over SCP. Perform the upload/download by writing/reading to this object. Make sure to call [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close) when finished.
 
