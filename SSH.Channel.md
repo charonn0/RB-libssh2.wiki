@@ -32,6 +32,7 @@ This class represents a single channel within the SSH Session. It implements the
 ## Properties
 * [BytesAvailable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
 * [BytesLeft As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesLeft)
+* [DataMode As ExtendedDataMode](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.DataMode)
 * [ExitStatus As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ExitStatus)
 * [ReadWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadWindow)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Session)
