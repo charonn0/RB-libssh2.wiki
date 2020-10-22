@@ -30,7 +30,7 @@ If the TCP socket doesn't connect within the `TimeOut` period then the attempt i
 
 The default `TimeOut` is zero, which means no time out. The underlying TCP socket may still (eventually) time out, however, in which case `Session.LastError` will be the Xojo socket error code negated (e.g. -103 is a name resolution error.)
 
-This method does not check the host's fingerprint or send the user's credentials to the server.
+This method does not check the host's fingerprint or send the user's credentials.
 
 ## See also
 * [Session.CheckHost](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.CheckHost)
