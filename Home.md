@@ -16,14 +16,16 @@ This example starts a command ("uptime") on the remote machine and reads from it
   sh.Close
 ```
 ## Hilights
-* Password, public-key, agent, and interactive authentication.
+* Password, public-key, agent, and interactive<sup>1</sup> authentication.
 * Known host key verification
 * Download and upload using SFTP or SCP.
 * Execute commands on the server and read the results.
-* TCP forwarding and tunneling
+* TCP forwarding and tunneling<sup>1</sup>
 * [Stream-oriented](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream), using Xojo's built-in [Readable](http://docs.xojo.com/index.php/Readable) and [Writeable](http://docs.xojo.com/index.php/Writeable) interfaces. 
 * A consistent, high-level API over the full range of libssh2's features.
 * Interact directly with libssh2 using idiomatic RB/Xojo objects, methods, and events; no shell or plugins required.
+
+<sup>1</sup> Not fully implemented or currently broken
 
 ## Synopsis
 
