@@ -16,3 +16,4 @@ This event is raised by `Channel.PollReadable` if data can be read from the stre
 * [Channel.Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
 * [Channel.PollReadable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollReadable)
 * [Channel.PollWriteable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollWriteable)
+* [Channel.BytesAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
