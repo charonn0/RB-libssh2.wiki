@@ -40,6 +40,7 @@ This example connects to the remote server and then compares its fingerprint to 
     Call known.Load(f)
     If Not known.Lookup(session) Then
       If MsgBox("Add this host's fingerprint?", 4 + 48, "Fingerprint not known!") <> 6 Then
+         session.Close()
          Return ' POSSIBLE MITM ATTACK! ABORT!
       End If
       known.AddHost(session)
