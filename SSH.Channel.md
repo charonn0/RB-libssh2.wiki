@@ -30,7 +30,6 @@ This class represents a single channel within the SSH Session. It implements the
 * [RequestShell](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.RequestShell)
 * [RequestTerminal](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.RequestTerminal)
 * [SetEnvironmentVariable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.SetEnvironmentVariable)
-* [TryRead](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.TryRead)
 * [WaitClose](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WaitClose)
 * [WaitEOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WaitEOF)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Write)
