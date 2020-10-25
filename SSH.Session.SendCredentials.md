@@ -25,7 +25,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |`Username`|String|The username to authenticate with.|
-|`PublicKey`|FolderItem|A file containing the user's public key.|
+|`PublicKey`|FolderItem|A file containing the user's public key. (Can be `Nil`)|
 |`PrivateKey`|FolderItem|A file containing the user's private key.|
 |`PrivateKeyPassword`|String|The password used to unlock the `PrivateKey`.|
 
@@ -33,7 +33,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |`Username`|String|The username to authenticate with.|
-|`PublicKey`|MemoryBlock|A memory block containing the user's public key.|
+|`PublicKey`|MemoryBlock|A memory block containing the user's public key. (Can be `Nil`)|
 |`PrivateKey`|MemoryBlock|A memory block containing the user's private key.|
 |`PrivateKeyPassword`|String|The password used to unlock the `PrivateKey`.|
 
