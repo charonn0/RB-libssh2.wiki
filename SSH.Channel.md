@@ -9,6 +9,11 @@
 ## Remarks
 This class represents a single channel within the SSH Session. It implements the [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream) interface. A channel has at least one and possibly several independent streams, identified by their stream ID. For example, if the channel represents the I/O streams of a program executing on the server then stream ID `0` represents StdIn and StdOut, while ID `1` represents StdErr.
 
+## Event definitions
+* [DataAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.DataAvailable)
+* [Disconnected](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Disconnected)
+* [Error](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Error)
+
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close)
 * [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.EOF)
@@ -17,6 +22,8 @@ This class represents a single channel within the SSH Session. It implements the
 * [Handle](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Handle)
 * [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError)
 * [Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
+* [PollReadable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollReadable)
+* [PollWriteable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollWriteable)
 * [ProcessStart](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ProcessStart)
 * [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadError)
@@ -34,6 +41,7 @@ This class represents a single channel within the SSH Session. It implements the
 * [BytesLeft As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesLeft)
 * [DataMode As ExtendedDataMode](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.DataMode)
 * [ExitStatus As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ExitStatus)
+* [IsOpen As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.IsOpen)
 * [ReadWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadWindow)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Session)
 * [WriteWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteWindow)
