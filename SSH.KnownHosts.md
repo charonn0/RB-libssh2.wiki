@@ -47,5 +47,5 @@ This example connects to the remote server and then compares its fingerprint to 
     End If
   End If
   
-  ' proceed with the session
+  ' proceed with the session by sending the credentials
 ```
