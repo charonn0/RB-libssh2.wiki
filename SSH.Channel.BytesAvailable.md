@@ -7,3 +7,7 @@
 
 ## Remarks
 Returns the number of bytes actually available to be read.
+
+## See also
+* [Channel.Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
+* [Channel.PollReadable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollReadable)
