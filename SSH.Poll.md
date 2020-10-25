@@ -15,5 +15,7 @@
 ## Remarks
 Polls the streams indicated by `EventsMask`. Returns a similar bitmask of `LIBSSH2_POLLFD_*` constants indicating which streams are ready and/or what kind of error events occurred.
 
+If the `SSHStream` represents an `SFTPStream` then the `SFTPSession` which owns the stream will be polled.
+
 ## See also
 * [Channel.Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read)
