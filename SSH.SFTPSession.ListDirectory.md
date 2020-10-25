@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet
- Function ListDirectory(DirectoryName As String) As SSH.SSHStream
+ Function ListDirectory(DirectoryName As String) As SSH.SFTPDirectory
 ```
 
 ## Parameters
@@ -11,7 +11,5 @@
 |`DirectoryName`|String|The name of the remote directory to list.|
 
 ## Return value
-Returns an object that implements the SSHStream interface, from which the directory listing can be read.
+Returns an [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory) representing the remote directory. 
 
-## Remarks
-Each call to SSHStream.Read on the returned object will read one filename.
