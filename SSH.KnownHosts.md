@@ -24,3 +24,28 @@ This class represents a list of known SSH servers.
 
 ## Properties
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Session)
+
+## Example
+This example connects to the remote server and then compares its fingerprint to a list of known hosts loaded from the user's home folder.
+
+```vbnet
+  Dim session As New SSH.Session()
+  If Not session.Connect("ssh.example.com", 22) Then MsgBox("Unable to connect!")
+
+  Dim known As New SSH.KnownHosts(session)
+  ' locate the user's known_hosts file (or supply your own)
+  Dim f As FolderItem = SpecialFolder.UserHome.Child(".ssh")
+  If f.Exists Then f = f.Child("known_hosts")
+  If f.Exists Then
+    Call known.Load(f)
+    If Not known.Lookup(session) Then
+      If MsgBox("Add this host's fingerprint?", 4 + 48, "Fingerprint not known!") <> 6 Then
+         Return ' POSSIBLE MITM ATTACK! ABORT!
+      End If
+      known.AddHost(session)
+      known.Save(f)
+    End If
+  End If
+  
+  ' proceed with the session
+```
