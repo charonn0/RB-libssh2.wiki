@@ -1,0 +1,9 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).CurrentLength
+
+## Property declaration
+```vbnet
+ Dim CurrentLength As UInt64
+```
+
+## Remarks
+Returns the length of the current file in the listing.
