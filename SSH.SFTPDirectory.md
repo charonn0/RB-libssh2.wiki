@@ -48,6 +48,10 @@ This example is a console application that prints a file listing for a remote di
   Dim sftp As New SSH.SFTPSession(session)
   Dim lister As SSH.SFTPDirectory = sftp.ListDirectory("/path/to/directory/")
   Do
-    Print(lister.CurrentName + " (" + Str(lister.CurrentLength) + " bytes)")
+    If lister.CurrentType = SSH.SFTPDirectory.EntryType.File Then
+      Print(lister.CurrentName + " (" + Str(lister.CurrentLength) + " bytes)")
+    Else
+      Print(lister.CurrentName + " (DIR)")
+    End If
   Loop Until Not lister.ReadNextEntry()
 ```
