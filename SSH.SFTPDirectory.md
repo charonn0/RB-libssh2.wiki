@@ -55,3 +55,6 @@ This example is a console application that prints a file listing for a remote di
     End If
   Loop Until Not lister.ReadNextEntry()
 ```
+
+## See also
+* [SFTPSession.ListDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.ListDirectory)
