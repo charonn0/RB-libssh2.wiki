@@ -10,13 +10,14 @@
 Contains all methods, properties, classes, etc. relating to libSSH2.
 
 ## Classes
-
 * [Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent)
 * [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel)
 * [KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts)
 * [Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)
 * [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
 * [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)
+* [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory)
+* [SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream)
 * [SSHException](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHException)
 
 ## Interfaces
@@ -26,11 +27,13 @@ Contains all methods, properties, classes, etc. relating to libSSH2.
 ## Methods
 
 * [Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.Connect)
+* [ErrorName](https://github.com/charonn0/RB-libssh2/wiki/SSH.ErrorName)
 * [Execute](https://github.com/charonn0/RB-libssh2/wiki/SSH.Execute)
 * [Get](https://github.com/charonn0/RB-libssh2/wiki/SSH.Get)
 * [IsAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.IsAvailable)
 * [OpenChannel](https://github.com/charonn0/RB-libssh2/wiki/SSH.OpenChannel)
 * [Put](https://github.com/charonn0/RB-libssh2/wiki/SSH.Put)
+* [SFTPErrorName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPErrorName)
 * [Version](https://github.com/charonn0/RB-libssh2/wiki/SSH.Version)
 
 ## Enumerations
