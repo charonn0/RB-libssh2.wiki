@@ -13,6 +13,7 @@
 Returns True if data can be written to the stream without blocking.
 
 ## See also
+* [Channel.BytesWriteable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesWriteable)
 * [Channel.Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Write)
 * [Channel.Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
 * [Channel.PollReadable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollReadable)
