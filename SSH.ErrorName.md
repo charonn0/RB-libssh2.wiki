@@ -12,4 +12,3 @@
 
 ## Return value
 The name of the error number, if known. For example, `ErrorName(-31)="LIBSSH2_ERROR_SFTP_PROTOCOL"`.
-
