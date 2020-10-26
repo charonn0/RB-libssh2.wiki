@@ -20,10 +20,10 @@
 
 ## Return value
 ### `Get(String)`
-Returns an [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) from which the downloaded data can be read.
+Returns an [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) from which the downloaded data can be read, or `Nil` on error. 
 
 ### `Get(String, Writeable)`
 Returns `True` if the file was downloaded successfully.
 
 ## Remarks
-Downloads the file from the server using SFTP.
+Downloads the file from the server using SFTP. Check [SFTPSession.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError) for error details.
