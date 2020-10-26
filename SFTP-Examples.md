@@ -2,7 +2,7 @@
 SFTP is a protocol for managing files on a server over SSH.
 
 ### Download
-This example downloads a file over SFTP:
+This example downloads a file over SFTP. For extended features like reading file metadata refer to the [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) class:
 
 ```vbnet
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
@@ -19,7 +19,7 @@ This example downloads a file over SFTP:
 ```
 
 ### Upload
-This example uploads a file over SFTP:
+This example uploads a file over SFTP. For extended features like appending to an existing file refer to the [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) class:
 
 ```vbnet
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
@@ -36,7 +36,7 @@ This example uploads a file over SFTP:
 ```
 
 ### List directory
-This example lists a remote directory using SFTP:
+This example lists the names of files/subdirectories in a remote directory using SFTP. For extended features like getting file sizes refer to the [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory) class:
 
 ```vbnet
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
