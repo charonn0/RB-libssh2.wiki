@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |`FileName`|String|The name of the file or directory on the server.|
-|`Flags`|Integer|Any reasonable combination of the `LIBSS2_FXF_*` class constants.|
+|`Flags`|Integer|Any reasonable combination of the `LIBSS2_FXF_*` constants.|
 |`Mode`|Integer|The Unix-style permissions to apply to the file or directory, if applicable.|
 |`Directory`|Boolean|If `True` the the operation is expecting `FileName` to refer to a directory.|
 
