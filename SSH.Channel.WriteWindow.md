@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the maximum number of bytes that can be written to the Channel in a single call to write.
+Returns the maximum number of bytes that can be written to the Channel in a single call to write, as defined when the channel was created.
