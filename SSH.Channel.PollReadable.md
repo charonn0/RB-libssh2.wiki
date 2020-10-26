@@ -14,7 +14,7 @@
 Returns True if data is available in the channel's read buffer.
 
 ## See also
+* [Channel.BytesAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
 * [Channel.Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read)
 * [Channel.Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
 * [Channel.PollWriteable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollWriteable)
-* [SSH.Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Poll)
