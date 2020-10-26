@@ -11,10 +11,10 @@
   * Classes
     * [Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent)
     * [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel)
+        * [SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream)
     * [KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts)
     * [Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)
     * [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
-    * [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)
-    * [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory)
-    * [SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream)
+        * [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)
+        * [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory)
     * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
