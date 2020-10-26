@@ -15,5 +15,6 @@
     * [Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)
     * [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
     * [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)
+    * [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory)
     * [SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream)
     * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
