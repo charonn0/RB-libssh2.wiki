@@ -36,17 +36,17 @@ This example uploads a file over SFTP. For extended features like appending to a
 ```
 
 ### List directory
-This example lists the names of files/subdirectories in a remote directory using SFTP. For extended features like getting file sizes refer to the [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory) class:
+This example uses the [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory) class to get the names of files/subdirectories in a remote directory using SFTP:
 
 ```vbnet
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
   Dim sftp As New SSH.SFTPSession(session)
   Dim names() As String
-  Dim lister As SSHStream = sftp.ListDirectory("/path/to/dir/")
+  Dim lister As SSH.SFTPDirectory = sftp.ListDirectory("/path/to/dir/")
   
-  Do Until lister.EOF
-    names.Append(lister.Read(1024))
-  Loop
-  
+  Do
+    names.Append(lister.CurrentName)
+  Loop Until Not lister.ReadNextEntry()
+
   lister.Close
 ```
