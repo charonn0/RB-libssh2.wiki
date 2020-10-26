@@ -27,3 +27,6 @@ This class represents a directory listing operation over SFTP.
 * [CurrentType As SFTPDirectory.EntryType](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentType)
 * [Name As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Name)
 * [Session As SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Session)
+
+## Enumerations
+* [EntryType](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.EntryType)
