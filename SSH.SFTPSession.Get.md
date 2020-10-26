@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet
- Function Get(FileName As String) As SSH.SSHStream
+ Function Get(FileName As String) As SSH.SFTPStream
  Function Get(FileName As String, WriteTo As Writeable) As Boolean
 ```
 
@@ -20,7 +20,7 @@
 
 ## Return value
 ### `Get(String)`
-Returns an object that implements the [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream) interface, from which the downloaded data can be read.
+Returns an [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) from which the downloaded data can be read.
 
 ### `Get(String, Writeable)`
 Returns `True` if the file was downloaded successfully.
