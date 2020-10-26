@@ -30,3 +30,24 @@ This class represents a directory listing operation over SFTP.
 
 ## Enumerations
 * [EntryType](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.EntryType)
+
+## Example
+This example is a console application that prints a file listing for a remote directory.
+```vbnet
+  Dim session As New SSH.Session
+  If Not session.Connect("ssh.example.com", 22) Then
+    Print("Connection failed.")
+    Return 1
+  End If
+  If Not session.SendCredentials("username", "password") Then
+    Print(session.LastErrorMsg)
+    session.Close
+    Return 1
+  End If
+  
+  Dim sftp As New SSH.SFTPSession(session)
+  Dim lister As SSH.SFTPDirectory = sftp.ListDirectory("/path/to/directory/")
+  Do
+    Print(lister.CurrentName + " (" + Str(lister.CurrentLength) + " bytes)")
+  Loop Until Not lister.ReadNextEntry()
+```
