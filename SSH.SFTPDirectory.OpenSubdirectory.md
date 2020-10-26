@@ -1,0 +1,17 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).OpenSubdirectory
+
+## Method Signature
+```vbnet
+ Function OpenSubdirectory(Optional DirectoryName As String) As SSH.SFTPDirectory
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|`DirectoryName`|String|Optional. The name of the subdirectory to be downloaded. If not specified then the [CurrentName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentName) property is used.|
+
+## Return value
+A new `SFTPDirectory` representing the subdirectory, or `Nil` on error.
+
+## Remarks
+Open a subdirectory for listing.
