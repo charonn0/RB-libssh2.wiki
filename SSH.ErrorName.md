@@ -11,5 +11,5 @@
 |`ErrorNumber`|Integer|A libssh2 error number.|
 
 ## Return value
-The name of the error number, if known. For example, `ErrorNumber(-31)="LIBSSH2_ERROR_SFTP_PROTOCOL"`.
+The name of the error number, if known. For example, `ErrorName(-31)="LIBSSH2_ERROR_SFTP_PROTOCOL"`.
 
