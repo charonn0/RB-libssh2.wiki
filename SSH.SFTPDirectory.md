@@ -32,9 +32,6 @@ This class represents a directory listing operation over SFTP.
 * [ModifyTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.ModifyTime)
 * [Session As SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Session)
 
-## Enumerations
-* [EntryType](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.EntryType)
-
 ## Example
 This example is a console application that prints a file listing for a remote directory.
 ```vbnet
@@ -62,3 +59,4 @@ This example is a console application that prints a file listing for a remote di
 
 ## See also
 * [SFTPSession.ListDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.ListDirectory)
+* [SFTPEntryType](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPEntryType)
