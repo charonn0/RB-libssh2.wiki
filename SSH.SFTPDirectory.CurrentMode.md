@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the Unix-style permissions of the current file in the listing.
+Gets and sets the Unix-style permissions of the current file in the listing.
