@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the last modified timestamp of the current file in the listing.
+Gets and sets the last modified timestamp of the current file in the listing.
