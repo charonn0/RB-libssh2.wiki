@@ -19,3 +19,4 @@ This method creates a new symlink from `Link` to `Path`. If the `Path` is a dire
 
 ## See also
 * [SFTPSession.IsSymbolicLink](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.IsSymbolicLink)
+* [SFTPSession.ReadSymbolicLink](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.ReadSymbolicLink)
