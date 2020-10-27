@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the name of the current file in the listing.
+Gets and sets the name of the current file in the listing.
