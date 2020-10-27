@@ -8,8 +8,8 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`SourceName`|String|The name of the remote file to be renamed.|
-|`DestinationName`|String|The new name for the file.|
+|`SourceName`|String|The path to the remote file to be renamed.|
+|`DestinationName`|String|The new path for the file.|
 |`Overwrite`|Boolean|Optional. If True, the destination file will be overwritten if it exists.|
 
 ## Remarks
