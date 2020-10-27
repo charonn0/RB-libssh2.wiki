@@ -7,3 +7,6 @@
 
 ## Remarks
 Gets and sets the last access timestamp of the directory being listed.
+
+## See also
+* [SFTPDirectory.CurrentAccessTime](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentAccessTime)
