@@ -1,8 +1,8 @@
-# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).EntryType
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SFTPEntryType
 
 ## Enum Declaration
 ```vbnet
-Enum EntryType
+Enum SFTPEntryType
   File
   Directory
   Symlink
