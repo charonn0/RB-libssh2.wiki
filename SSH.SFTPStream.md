@@ -21,6 +21,13 @@ This class represents a SFTP I/O Stream within a [SFTPSession](https://github.co
 * [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.WriteError)
 
 ## Properties
+* [AccessTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.AccessTime)
+* [Directory As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Directory)
+* [FullPath As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.FullPath)
+* [Length As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Length)
+* [Mode As Permissions](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Mode)
+* [ModifyTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.ModifyTime)
+* [Name As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Name)
 * [Position As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Position)
 * [Session As SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
 
