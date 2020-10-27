@@ -2,13 +2,14 @@
 
 ## Method Signature
 ```vbnet
- Function OpenSubdirectory(Optional DirectoryName As String) As SSH.SFTPDirectory
+ Function OpenSubdirectory(Optional DirectoryName As String, TruePath As Boolean = False) As SSH.SFTPDirectory
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |`DirectoryName`|String|Optional. The name of the subdirectory to be downloaded. If not specified then the [CurrentName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentName) property is used.|
+|`TruePath`|Boolean|Optional. If `True` and the `FileName` refers to a symlink, then target file is opened directly using its true path rather than the link's path.|
 
 ## Return value
 A new `SFTPDirectory` representing the subdirectory, or `Nil` on error.
