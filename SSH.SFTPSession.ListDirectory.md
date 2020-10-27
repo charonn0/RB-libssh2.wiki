@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`DirectoryName`|String|The name of the remote directory to list.|
+|`DirectoryName`|String|The path to the remote directory to list.|
 
 ## Return value
 Returns an [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory) representing the remote directory. 
