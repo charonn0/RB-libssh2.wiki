@@ -15,6 +15,7 @@ This class represents a SFTP I/O Stream within a [SFTPSession](https://github.co
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Flush)
 * [Handle](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Handle)
 * [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.LastError)
+* [Parent](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Parent)
 * [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Read)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.ReadError)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Write)
