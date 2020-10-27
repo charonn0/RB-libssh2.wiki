@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the length of the current file in the listing.
+Gets and sets the length of the current file in the listing.
