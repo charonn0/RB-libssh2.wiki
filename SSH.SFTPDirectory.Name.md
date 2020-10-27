@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the name of the directory being listed.
+Gets and sets the name of the directory being listed.
