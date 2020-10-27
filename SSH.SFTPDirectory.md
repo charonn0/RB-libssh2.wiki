@@ -18,6 +18,7 @@ This class represents a directory listing operation over SFTP.
 * [ReadNextEntry](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.ReadNextEntry)
 
 ## Properties
+* [AccessTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.AccessTime)
 * [CurrentAccessTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentAccessTime)
 * [CurrentIndex As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentIndex)
 * [CurrentLength As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentLength)
@@ -25,7 +26,10 @@ This class represents a directory listing operation over SFTP.
 * [CurrentModifyTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentModifyTime)
 * [CurrentName As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentName)
 * [CurrentType As SFTPDirectory.EntryType](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentType)
+* [FullPath As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.FullPath)
 * [Name As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Name)
+* [Mode As Permissions](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Mode)
+* [ModifyTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.ModifyTime)
 * [Session As SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Session)
 
 ## Enumerations
