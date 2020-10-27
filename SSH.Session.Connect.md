@@ -24,7 +24,7 @@
 Returns `True` if the SSH session was established.
 
 ## Remarks
-Initiates an SSH session, either with the `Address` and `Port` parameters to open a new socket, or with the `Socket` parameter to use an existing connection.
+Initiates an SSH session, either with the `Address` and `Port` parameters to open a new socket, or with the `Socket` parameter to use an existing connection. If you pass a `TCPSocket` that is not already connected then the `TCPSocket.Address` and `TCPSocket.Port` properties must be set to the address/port of the SSH server.
 
 If the TCP socket doesn't connect within the `TimeOut` period then the attempt is aborted and [Session.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.LastError) is set to `ERR_TIMEOUT_ELAPSED`(-509).
 
