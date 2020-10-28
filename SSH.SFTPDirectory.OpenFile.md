@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`FileName`|String|Optional. The name of the file to be downloaded. If not specified then the [CurrentName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentName) property is used.|
+|`FileName`|String|Optional. The name of the file in the directory to be downloaded. If not specified then the [CurrentName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentName) property is used.|
 |`TruePath`|Boolean|Optional. If `True` and the `FileName` refers to a symlink, then target file is opened directly using its true path rather than the link's path.|
 
 ## Return value
