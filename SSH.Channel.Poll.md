@@ -8,9 +8,11 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`Timeout`|Integer|Optional. The length of time to wait for activity before returning, in milliseconds.|
+|`Timeout`|Integer|Optional. The maximum period of time to wait for activity before returning, in milliseconds.|
 |`EventMask`|Integer|Optional. If specified, a bitmask of `LIBSSH2_POLLFD_*` constants indicating which streams to poll. If not specified then all streams are polled.|
 
+## Return value
+Returns `True` if there was activity on the channel before the timeout elapsed.
 
 ## Remarks
 Polls the stream(s) indicated by the `EventMask`. If this method returns `True` then [Channel.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError) will contain a bitmask of `LIBSSH2_POLLFD_*` constants indicating which streams are ready. If it returns `False` then `Channel.LastError` will contain an error code.
