@@ -12,7 +12,7 @@
 |`TruePath`|Boolean|Optional. If `True` and the `FileName` refers to a symlink, then target file is opened directly using its true path rather than the link's path.|
 
 ## Return value
-An [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) from which file data can be read.
+An [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) from which file data can be read, or `Nil` on error. Check [SFTPDirectory.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.LastError) if this method returns `Nil`.
 
 ## Remarks
 Open a file in the directory for download.
