@@ -10,8 +10,12 @@
 |`Timeout`|Integer|Optional. The length of time to wait for activity, in milliseconds.|
 |`PollStdErr`|Boolean|Optional. If `True` then the `stderr` stream is polled instead of `stdout`.|
 
+## Return value
+Returns True if data is available in the channel's read buffer. 
+
 ## Remarks
-Returns True if data is available in the channel's read buffer.
+This method polls the channel for readability. The [DataAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.DataAvailable), [Disconnected](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Disconnected), and [Error](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Error) events will be raised if appropriate.
+
 
 ## See also
 * [Channel.BytesAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
