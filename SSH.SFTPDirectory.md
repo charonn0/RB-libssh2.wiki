@@ -33,6 +33,7 @@ Create a new instance and then read the `CurrentName`, `CurrentType`, `CurrentLe
 * [Mode As Permissions](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Mode)
 * [ModifyTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.ModifyTime)
 * [Session As SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Session)
+* [SuppressVirtualEntries As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.SuppressVirtualEntries)
 
 ## Example
 This example is a console application that prints a file listing for a remote directory.
