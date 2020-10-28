@@ -9,6 +9,8 @@
 ## Remarks
 This class represents a SFTP I/O Stream within a [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession). It implements the [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream) interface. 
 
+You will generally not create your own instances of this class. Instead use the references returned from methods like [SFTPSession.Get](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Get) or [SFTPDirectory.OpenFile](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.OpenFile).
+
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Close)
 * [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.EOF)
