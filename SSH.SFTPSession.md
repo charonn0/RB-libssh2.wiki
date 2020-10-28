@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represents a SSH File Transfer Protocol (SFTP) session.
+This class represents a SSH File Transfer Protocol (SFTP) session. A single `SFTPSession` can manage multiple simultaneous file operations.
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Constructor)
