@@ -2,11 +2,20 @@
 
 ## Method Signature
 ```vbnet
- Function Poll() As Boolean
+ Function Poll(Timeout As Integer = 1000, EventMask As Integer = -1) As Boolean
 ```
 
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|`Timeout`|Integer|Optional. The length of time to wait for activity before returning, in milliseconds.|
+|`EventMask`|Integer|Optional. If specified, a bitmask of `LIBSSH2_POLLFD_*` constants indicating which streams to poll. If not specified then all streams are polled.|
+
+
 ## Remarks
-Polls all streams. If this method returns `True` then [Channel.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError) will contain a bitmask of `LIBSSH2_POLLFD_*` constants indicating which streams are ready. 
+Polls the stream(s) indicated by the `EventMask`. If this method returns `True` then [Channel.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError) will contain a bitmask of `LIBSSH2_POLLFD_*` constants indicating which streams are ready. If it returns `False` then `Channel.LastError` will contain an error code.
+
+This method will raise the [DataAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.DataAvailable), [Disconnected](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Disconnected), and [Error](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Error) events as appropriate.
 
 ## See also
 * [Channel.Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read)
