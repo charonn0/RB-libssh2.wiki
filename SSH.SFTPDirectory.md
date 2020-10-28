@@ -6,7 +6,9 @@
 ```
 
 ## Remarks
-This class represents a directory listing operation over SFTP.
+This class represents a directory listing operation over SFTP. 
+
+Create a new instance and then read the `CurrentName`, `CurrentType`, `CurrentLength`, etc. properties to get metadata on the current item in the listing, then call `ReadNextEntry()` to load the next item. 
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Close)
