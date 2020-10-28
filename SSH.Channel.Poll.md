@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`Timeout`|Integer|Optional. The maximum period of time to wait for activity before returning, in milliseconds.|
+|`Timeout`|Integer|Optional. If specified, the maximum period of time to wait for activity before returning, in milliseconds.|
 |`EventMask`|Integer|Optional. If specified, a bitmask of `LIBSSH2_POLLFD_*` constants indicating which streams to poll. If not specified then all streams are polled.|
 
 ## Return value
