@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`Type`|AlgorithmType|The type of algorithm to query.|
+|`Type`|[AlgorithmType](https://github.com/charonn0/RB-libssh2/wiki/SSH.AlgorithmType)|The type of algorithm to query.|
 
 ## Return value
 An array of available algorithms for the specified `AlgorithmType`.
