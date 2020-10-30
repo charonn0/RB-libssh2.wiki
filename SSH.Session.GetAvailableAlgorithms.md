@@ -1,0 +1,18 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).GetAvailableAlgorithms
+
+## Method Signature
+```vbnet
+ Function GetAvailableAlgorithms(Type As SSH.AlgorithmType) As String()
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|`Type`|AlgorithmType|The type of algorithm to query.|
+
+## Return value
+An array of available algorithms for the specified `AlgorithmType`.
+
+## See also
+* [Session.GetActualAlgorithm](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.GetActualAlgorithm)
+* [Session.SetPreferredAlgorithms](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.SetPreferredAlgorithms)
