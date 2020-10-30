@@ -1,8 +1,8 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).Handle
 
-## Method Signature
+## Property declaration
 ```vbnet
- Function Handle() As Ptr
+ Dim Handle As Ptr
 ```
 
 ## Remarks
