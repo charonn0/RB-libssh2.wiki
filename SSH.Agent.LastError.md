@@ -1,8 +1,8 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent).LastError
 
-## Method Signature
+## Property declaration
 ```vbnet
- Function LastError() As Integer
+ Dim LastError As Int32
 ```
 
 ## Return value
