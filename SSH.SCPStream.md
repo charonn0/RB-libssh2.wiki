@@ -15,8 +15,6 @@ This class represents a single SCP transfer within the SSH Session. It implement
 * [Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Constructor)
 * [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.EOF)
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Flush)
-* [Handle](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Handle)
-* [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError)
 * [Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
 * [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadError)
@@ -27,6 +25,8 @@ This class represents a single SCP transfer within the SSH Session. It implement
 ## Properties
 * [BytesAvailable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
 * [BytesLeft As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesLeft)
+* [Handle As Ptr](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Handle)
+* [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError)
 * [ReadWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadWindow)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Session)
 * [WriteWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteWindow)
