@@ -1,8 +1,12 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).LastError
 
-## Method Signatures
+## Property declaration
 ```vbnet
- Function LastError() As Integer
+ Dim LastError As Int32
 ```
-## Return value
-Returns the most recent error code for the Session.
+
+## Remarks
+The most recent error code for the Session.
+
+## See also
+* [Session.LastErrorMsg](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.LastErrorMsg)
