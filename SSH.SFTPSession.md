@@ -16,8 +16,6 @@ This class represents a SSH File Transfer Protocol (SFTP) session. A single `SFT
 * [GetLastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.GetLastError)
 * [Handle](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Handle)
 * [IsSymbolicLink](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.IsSymbolicLink)
-* [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError)
-* [LastStatusCode](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusCode)
 * [ListDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.ListDirectory)
 * [MakeDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.MakeDirectory)
 * [Put](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Put)
@@ -28,4 +26,7 @@ This class represents a SSH File Transfer Protocol (SFTP) session. A single `SFT
 
 ## Properties
 * [Channel As SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Channel)
+* [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError)
+* [LastStatusCode](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusCode)
+* [LastStatusName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusName)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Session)
