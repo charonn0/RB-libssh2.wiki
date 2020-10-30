@@ -2,18 +2,16 @@
 
 ## Method signatures
 ```vbnet
- Protected Function OpenChannel(Session As SSH.Session, Type As String = "session", WindowSize As UInt32 = LIBSSH2_CHANNEL_WINDOW_DEFAULT, PacketSize As UInt32 = LIBSSH2_CHANNEL_PACKET_DEFAULT, Message As String = "") As SSH.Channel
+ Protected Function OpenChannel(Session As SSH.Session, Type As String = "session", Message As String = "") As SSH.Channel
  Protected Function OpenChannel(URL As String, KnownHostList As FolderItem = Nil, AddHost As Boolean = False) As SSH.Channel
 ```
 
-### `OpenChannel(SSH.Session, String, UInt32, UInt32, String)`
+### `OpenChannel(SSH.Session, String, String)`
 |Name|Type|Comment|
 |----|----|-------|
 |`Session`|SSH.Session|The active session to open a channel through.|
 |`Type`|String|Optional. The SSH subsystem the channel will be used for.|
-|`WindowSize`|UInt32|Optional. The default size of the SSH window.|
-|`PacketSize`|UInt32|Optional. The default size of a SSH packet.|
-|`Message`|String|Optional. The message to send.|
+|`Message`|String|Optional. The subsystem-defined message to send.|
 
 ### `OpenChannel(String, FolderItem, Boolean)`
 |Name|Type|Comment|
