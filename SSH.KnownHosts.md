@@ -14,8 +14,6 @@ This class represents a list of known SSH servers.
 * [Count](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Count)
 * [DeleteHost](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.DeleteHost)
 * [Key](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Key)
-* [Handle](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Handle)
-* [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.LastError)
 * [Load](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Load)
 * [Lookup](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Lookup)
 * [Name](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Name)
@@ -23,6 +21,8 @@ This class represents a list of known SSH servers.
 * [StringValue](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.StringValue)
 
 ## Properties
+* [Handle As Ptr](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Handle)
+* [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.LastError)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Session)
 
 ## Example
