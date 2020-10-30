@@ -13,10 +13,8 @@ Create a new instance and then read the `CurrentName`, `CurrentType`, `CurrentLe
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Close)
 * [Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Constructor)
-* [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.LastError)
 * [OpenFile](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.OpenFile)
 * [OpenSubdirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.OpenSubdirectory)
-* [Parent](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Parent)
 * [ReadNextEntry](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.ReadNextEntry)
 
 ## Properties
@@ -29,9 +27,11 @@ Create a new instance and then read the `CurrentName`, `CurrentType`, `CurrentLe
 * [CurrentName As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentName)
 * [CurrentType As SFTPDirectory.EntryType](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentType)
 * [FullPath As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.FullPath)
-* [Name As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Name)
+* [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.LastError)
 * [Mode As Permissions](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Mode)
 * [ModifyTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.ModifyTime)
+* [Name As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Name)
+* [Parent As SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Parent)
 * [Session As SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Session)
 * [SuppressVirtualEntries As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.SuppressVirtualEntries)
 
