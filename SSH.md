@@ -37,6 +37,7 @@ Contains all methods, properties, classes, etc. relating to libSSH2.
 * [Version](https://github.com/charonn0/RB-libssh2/wiki/SSH.Version)
 
 ## Enumerations
+* [AlgorithmType](https://github.com/charonn0/RB-libssh2/wiki/SSH.AlgorithmType)
 * [DisconnectReason](https://github.com/charonn0/RB-libssh2/wiki/SSH.DisconnectReason)
 * [HashType](https://github.com/charonn0/RB-libssh2/wiki/SSH.HashType)
 * [HostKeyType](https://github.com/charonn0/RB-libssh2/wiki/SSH.HostKeyType)
