@@ -15,7 +15,6 @@ You will generally not create your own instances of this class. Instead use the 
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Close)
 * [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.EOF)
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Flush)
-* [Parent](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Parent)
 * [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Read)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.ReadError)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Write)
@@ -31,6 +30,7 @@ You will generally not create your own instances of this class. Instead use the 
 * [Mode As Permissions](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Mode)
 * [ModifyTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.ModifyTime)
 * [Name As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Name)
+* [Parent As SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Parent)
 * [Position As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Position)
 * [Session As SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
 
