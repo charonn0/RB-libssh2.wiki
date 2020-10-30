@@ -26,8 +26,8 @@ This class represents a SSH File Transfer Protocol (SFTP) session. A single `SFT
 
 ## Properties
 * [Channel As SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Channel)
-* [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError)
-* [LastStatusCode](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusCode)
-* [LastStatusName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusName)
+* [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError)
+* [LastStatusCode As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusCode)
+* [LastStatusName As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusName)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Session)
 * [WorkingDirectory As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.WorkingDirectory)
