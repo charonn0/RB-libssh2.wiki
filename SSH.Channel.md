@@ -34,8 +34,9 @@ This class represents a single channel within the SSH Session. It implements the
 * [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteError)
 
 ## Properties
-* [BytesAvailable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
-* [BytesLeft As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesLeft)
+* [~~BytesAvailable As UInt32~~](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
+* [~~BytesLeft As UInt32~~](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesLeft)
+* [BytesReadable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesReadable)
 * [BytesWriteable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesWriteable)
 * [DataMode As ExtendedDataMode](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.DataMode)
 * [ExitStatus As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ExitStatus)
@@ -43,6 +44,7 @@ This class represents a single channel within the SSH Session. It implements the
 * [IsOpen As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.IsOpen)
 * [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError)
 * [ReadWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadWindow)
+* [RemoteBytesWriteable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.RemoteBytesWriteable)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Session)
 * [WriteWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteWindow)
 
