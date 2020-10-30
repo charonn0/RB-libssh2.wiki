@@ -1,8 +1,8 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).Parent
 
-## Method signature
+## Property declaration
 ```vbnet
- Function Parent() As SSH.SFTPDirectory
+ Dim Parent As SSH.SFTPDirectory
 ```
 
 ## Remarks
