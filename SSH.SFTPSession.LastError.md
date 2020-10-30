@@ -1,8 +1,8 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).LastError
 
-## Method Signature
+## Property declaration
 ```vbnet
- Function LastError() As Integer
+ Dim LastError As Int32
 ```
 
 ## Return value
