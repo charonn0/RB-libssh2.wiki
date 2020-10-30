@@ -1,8 +1,8 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).LastStatusCode
 
-## Method Signature
+## Property declaration
 ```vbnet
- Function LastStatusCode() As Integer
+ Dim LastStatusCode As Int32
 ```
 
 ## Return value
