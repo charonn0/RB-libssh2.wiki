@@ -7,3 +7,7 @@
 
 ## Return value
 Returns the most recent error code for the SFTPSession.
+
+## See also
+* [SFTPSession.LastStatusCode](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusCode)
+* [SFTPSession.LastStatusName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusName)
