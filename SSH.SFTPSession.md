@@ -30,3 +30,4 @@ This class represents a SSH File Transfer Protocol (SFTP) session. A single `SFT
 * [LastStatusCode](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusCode)
 * [LastStatusName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusName)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Session)
+* [WorkingDirectory As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.WorkingDirectory)
