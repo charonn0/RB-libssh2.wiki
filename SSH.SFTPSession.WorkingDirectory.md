@@ -8,4 +8,4 @@
 ## Remarks
 Gets and sets the current working directory for the SFTP session. Paths that begin with a slash (`/`) are interpreted as absolute paths. Paths without a leading slash are interpreted as being relative to the current working directory.
 
-Defaults to `/home/$username/`, where `$username` is the name used to authenticate to the server. If that directory doesn't exist on the server then the default working directory is `/`.
+Defaults to `/home/username/`, where `username` is the name used to authenticate to the server. If that directory doesn't exist on the server then the default working directory is `/`.
