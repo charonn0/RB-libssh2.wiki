@@ -17,6 +17,7 @@ This class represents a SSH File Transfer Protocol (SFTP) session. A single `SFT
 * [IsSymbolicLink](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.IsSymbolicLink)
 * [ListDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.ListDirectory)
 * [MakeDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.MakeDirectory)
+* [PathExists](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.PathExists)
 * [Put](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Put)
 * [ReadSymbolicLink](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.ReadSymbolicLink)
 * [RemoveDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.RemoveDirectory)
