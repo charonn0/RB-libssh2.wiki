@@ -37,7 +37,6 @@ This example opens an SFTP session and then creates a directory listing, a downl
 
 ```vbnet
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
-  If Not session.IsAuthenticated Then MsgBox(session.LastErrorMsg)
   Dim sftp As New SSH.SFTPSession(session)
   Dim listing As SSH.SFTPDirectory = sftp.ListDirectory("/home/bob/desktop/")
   Dim download As SSH.SFTPStream = sftp.Get("/home/bob/desktop/file.txt")
