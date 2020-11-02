@@ -2,7 +2,7 @@
 
 ## Event signature
 ```vbnet
- Event Progress(NetworkStream As SSH.SFTPStream, FileStream As BinaryStream) As Boolean
+ Event Function Progress(NetworkStream As SSH.SFTPStream, FileStream As BinaryStream) As Boolean
 ```
 ## Parameters
 |Name|Type|Comment|
