@@ -11,7 +11,7 @@
 |FileStream|BinaryStream|The local side of the transfer.|
 
 ## Remarks
-This event is raised when a transfer completes, successfully or not. You can use the IsDownload and IsUpload methods to determine what kind of transfer the `NetworkStream` represents.
+This event is raised when a transfer completes, successfully or not. You can use the [IsDownload](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue.IsDownload) and [IsUpload](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue.IsUpload) methods to determine what kind of transfer the `NetworkStream` represents.
 
 ## See also
 * [SFTPTransferQueue.AutoClose](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue.AutoClose)
