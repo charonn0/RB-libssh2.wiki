@@ -18,7 +18,7 @@ If `AutoClose=True` (the default) then both the remote SFTPStream and the local 
 
 Once a transfer completes and its `TransferComplete()` event returns it is automatically removed from the queue. You may also remove a transfer at any time by calling the `RemoveTransfer()` method. Removing a transfer effectively pauses it, and you may resume it by re-adding it to the queue.
 
-While the SFTP and SSH protocols technically allow up to 2^32-1 simultaneous transfers very few, if any, actual SFTP servers will allow you to open more than a few hundred at a time. The `MaxCount` property sets the maximum number of transfers the SFTPTransferQueue will allow at any one time. `AddDownload()` and `AddUpload()` will raise an exception if adding the transfer would exceed this limit.
+While the SFTP and SSH protocols technically allow up to 2<sup>32</sup>-1 simultaneous transfers very few, if any, actual SFTP servers will allow you to open more than a few hundred at a time. The `MaxCount` property sets the maximum number of transfers the SFTPTransferQueue will allow at any one time. `AddDownload()` and `AddUpload()` will raise an exception if adding the transfer would exceed this limit.
 
 `PacketCount` sets the maximum number of 32KB packets that each up/download will be allowed to transfer per call to `PerformOnce()`. Setting a large `PacketCount` will not improve transfer speeds, and may actually seriously slow it down. The default is 1 packet, which is the maximum size for a single SFTP packet. 
 
