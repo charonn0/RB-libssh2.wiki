@@ -2,7 +2,7 @@
 
 ## Event signature
 ```vbnet
- Event TransferComplete(NetworkStream As SSH.SFTPStream, FileStream As BinaryStream)
+ Event Sub TransferComplete(NetworkStream As SSH.SFTPStream, FileStream As BinaryStream)
 ```
 ## Parameters
 |Name|Type|Comment|
