@@ -20,7 +20,7 @@ Once a transfer completes and its `TransferComplete()` event returns it is autom
 
 While the SFTP and SSH protocols technically allow up to 2<sup>32</sup>-1 simultaneous transfers very few, if any, actual SFTP servers will allow you to open more than a few hundred at a time. The `MaxCount` property sets the maximum number of transfers the SFTPTransferQueue will allow at any one time. `AddDownload()` and `AddUpload()` will raise an exception if adding the transfer would exceed this limit.
 
-`PacketCount` sets the maximum number of 32KB packets that each up/download will be allowed to transfer per call to `PerformOnce()`. Setting a large `PacketCount` will not improve transfer speeds, and may actually seriously slow it down. The default is 1 packet, which is the maximum size for a single SFTP packet. 
+`PacketCount` sets the maximum number of 32KB packets that each up/download will be allowed to transfer per call to `PerformOnce()`. Setting a large `PacketCount` will not improve transfer speeds, and may actually seriously slow it down. The default is 1 packet. 
 
 ## Event definitions
 * [Progress](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue.Progress)
