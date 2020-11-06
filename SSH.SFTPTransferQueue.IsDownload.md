@@ -2,7 +2,7 @@
 
 ## Method signatures
 ```vbnet
- Function IsDownload(FileStream As BinaryStream) As Boolean
+ Function IsDownload(Stream As BinaryStream) As Boolean
  Function IsDownload(Stream As SSH.SFTPStream) As Boolean
 ```
 ## Parameters
