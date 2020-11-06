@@ -2,7 +2,7 @@
 
 ## Method signature
 ```vbnet
- Function HasTransfer(FileStream As BinaryStream) As Boolean
+ Function HasTransfer(Stream As BinaryStream) As Boolean
  Function HasTransfer(Stream As SSH.SFTPStream) As Boolean
 ```
 ## Parameters
