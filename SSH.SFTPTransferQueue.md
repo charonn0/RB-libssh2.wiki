@@ -42,3 +42,7 @@ While the SFTP and SSH protocols technically allow up to 2<sup>32</sup>-1 simult
 * [AutoClose As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue.AutoClose)
 * [MaxCount As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue.MaxCount)
 * [PacketCount As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue.PacketCount)
+
+## See also
+* [Examples: Recursive SFTP upload](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-upload)
+* [Examples: Recursive SFTP download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-download)
