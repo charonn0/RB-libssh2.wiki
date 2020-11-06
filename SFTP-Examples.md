@@ -50,3 +50,125 @@ This example uses the [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wik
 
   lister.Close
 ```
+
+### Recursive download
+This example uses the [SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue) class to manage simultaneous downloads while recursively downloading a remote directory tree.
+
+```vbnet
+Sub DownloadDirectory(Session As SSH.SFTPSession, Queue As SSH.SFTPTransferQueue, DirectoryPath As String, LocalDirectory As FolderItem, Optional RelativeRoot As String)
+  ' normalize the DirectoryPath
+  If Right(DirectoryPath, 1) <> "/" Then DirectoryPath = DirectoryPath + "/"
+  If RelativeRoot = "" Then RelativeRoot = DirectoryPath
+  Dim relativepath As String = Replace(DirectoryPath, RelativeRoot, "")
+  
+  ' locate or create the corresponding local directory
+  Dim thisdir As FolderItem = LocalDirectory
+  Dim path() As String = relativepath.Split("/")
+  For i As Integer = 0 To UBound(path)
+    If path(i).Trim = "" Then Continue
+    thisdir = thisdir.Child(path(i))
+    If thisdir.Directory Then Continue
+    If thisdir.Exists Then Raise New IOException ' file exists with the name of a directory we need
+    thisdir.CreateAsFolder()
+  Next
+  
+  Dim startcount As Integer = Queue.Count
+  ' begin listing the contents of DirectoryPath
+  Dim lister As SSH.SFTPDirectory = Session.ListDirectory(DirectoryPath)
+  Do
+    Select Case lister.CurrentType
+    Case SSH.SFTPEntryType.Unknown
+      ' skip. Either a weird custom type or the directory is empty
+      Continue
+      
+    Case SSH.SFTPEntryType.Directory
+      ' recurse into the subdirectory
+      DownloadDirectory(Session, Queue, DirectoryPath + lister.CurrentName, LocalDirectory, RelativeRoot)
+      
+    Else
+      ' prepare the download
+      Dim download As SSH.SFTPStream = lister.OpenFile()
+      Dim file As FolderItem = thisdir.Child(lister.CurrentName)
+      Dim output As BinaryStream = BinaryStream.Create(file)
+      
+      ' run the queue for a bit if needed
+      Do Until Queue.Count < Queue.MaxCount
+        If Not Queue.PerformOnce() Then Exit Do
+      Loop
+      
+      ' add the download to the queue
+      Queue.AddDownload(download, output)
+
+    End Select
+    
+  Loop Until Not lister.ReadNextEntry()
+  lister.Close
+  
+  ' run the queue until there are fewer downloads remaining than we started with
+  Do Until Queue.Count <= startcount
+    If Not Queue.PerformOnce() Then Exit Do
+  Loop
+End Sub
+```
+
+Usage example:
+```vbnet
+  Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
+  Dim sftp As New SSH.SFTPSession(session)
+  Dim queue As New SSH.SFTPTransferQueue
+  Dim localroot As FolderItem = SelectFolder()
+  DownloadDirectory(sftp, queue, "/home/username/example/", localroot)
+```
+
+### Recursive upload
+This example uses the [SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue) class to manage simultaneous uploads while recursively uploading a local directory tree.
+
+```vbnet
+Sub UploadDirectory(Session As SSH.SFTPSession, Queue As SSH.SFTPTransferQueue, DirectoryPath As String, LocalDirectory As FolderItem)
+  ' Normalize the DirectoryPath and create the remote directory if needed
+  If Right(DirectoryPath, 1) <> "/" Then DirectoryPath = DirectoryPath + "/"
+  If Not Session.PathExists(DirectoryPath) Then
+    Session.MakeDirectory(DirectoryPath)
+  End If
+  
+  Dim startcount As Integer = Queue.Count
+  
+  ' begin listing the contents of LocalDirectory
+  Dim c As Integer = LocalDirectory.Count
+  For i As Integer = 1 To c
+    Dim item As FolderItem = LocalDirectory.Item(i)
+    If item.Directory Then
+      ' recurse into the subdirectory
+      UploadDirectory(Session, Queue, DirectoryPath + item.Name, item)
+      
+    Else
+      ' prepare the upload
+      Dim reader As BinaryStream = BinaryStream.Open(item)
+      Dim writer As SSH.SFTPStream = Session.Put(DirectoryPath + item.Name)
+      
+      ' run the queue for a bit if needed
+      Do Until Queue.Count < Queue.MaxCount
+        If Not Queue.PerformOnce() Then Exit Do
+      Loop
+      
+      ' add the upload to the queue
+      Queue.AddUpload(writer, reader)
+
+    End If
+  Next
+  
+  ' run the queue until there are fewer uploads remaining than we started with
+  Do Until Queue.Count <= startcount
+    If Not Queue.PerformOnce() Then Exit Do
+  Loop
+End Sub
+```
+
+Usage example:
+```vbnet
+  Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
+  Dim sftp As New SSH.SFTPSession(session)
+  Dim queue As New SSH.SFTPTransferQueue
+  Dim localroot As FolderItem = SelectFolder()
+  UploadDirectory(sftp, queue, "/home/user/Desktop/example/", localroot)
+```
