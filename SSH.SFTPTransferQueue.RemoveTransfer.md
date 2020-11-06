@@ -1,13 +1,14 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).RemoveTransfer
 
-## Method signature
+## Method signatures
 ```vbnet
+ Sub RemoveTransfer(Stream As BinaryStream)
  Sub RemoveTransfer(Stream As SSH.SFTPStream)
 ```
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Stream|[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)|The network side of the transfer.|
+|Stream|`BinaryStream` or [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)|One of the streams associated with the transfer.|
 
 ## Remarks
 Removes the transfer from the queue.
