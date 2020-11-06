@@ -65,3 +65,4 @@ This example is a console application that prints a file listing for a remote di
 ## See also
 * [SFTPSession.ListDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.ListDirectory)
 * [SFTPEntryType](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPEntryType)
+* [SFTP Examples: Recursive download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-download)
