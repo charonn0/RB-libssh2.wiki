@@ -1,13 +1,14 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).IsUpload
 
-## Method signature
+## Method signatures
 ```vbnet
- Function IsUpload(Stream As SSH.SFTPStream) As Boolean
+Function IsUpload(Stream As BinaryStream) As Boolean 
+Function IsUpload(Stream As SSH.SFTPStream) As Boolean
 ```
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Stream|[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)|The network side of the transfer.|
+|Stream|`BinaryStream` or [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)|One of the streams associated with the transfer.|
 
 ## Return value
 Returns `True` if the `Stream` represents an upload.
