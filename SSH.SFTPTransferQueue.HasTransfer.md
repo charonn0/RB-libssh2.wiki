@@ -1,6 +1,6 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).HasTransfer
 
-## Method signature
+## Method signatures
 ```vbnet
  Function HasTransfer(Stream As BinaryStream) As Boolean
  Function HasTransfer(Stream As SSH.SFTPStream) As Boolean
