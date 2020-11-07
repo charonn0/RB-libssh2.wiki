@@ -1,0 +1,20 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream).Read
+
+## Method Signature
+```vbnet
+ Function Read(Count As Integer, StreamID As Integer, encoding As TextEncoding = Nil) As String
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|`Count`|Integer|The number of bytes to read.|
+|`StreamID`|Integer|Ignored. Exists because the overridden superclass method has it.|
+|`Encoding`|`TextEncoding`|The TextEncoding of the data being read.|
+
+## Return value
+Returns a String containing the data that was read. If the number of bytes read exceeds the purported Length of the file then the extraneous bytes will be truncated.
+
+## See also
+* [Channel.Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read)
+* [SCPStream.EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.EOF)
