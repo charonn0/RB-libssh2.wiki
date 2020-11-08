@@ -1,0 +1,9 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener).LastError
+
+## Property declaration
+```vbnet
+ Dim MaxConnections As Integer
+```
+
+## Remarks
+The maximum number of pending connections to queue before rejecting further attempts. 
