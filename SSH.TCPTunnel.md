@@ -9,6 +9,31 @@
 ## Remarks
 This class is for initiating an outbound connection from the client to a third party, using the SSH server as an intermediary.
 
+## Example
+This example forwards an HTTP request through the SSH server to `www.google.com:80`.
+
+```vbnet
+  Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
+  Dim tunnel As New SSH.TCPTunnel(Session)
+  tunnel.RemoteAddress = "www.google.com"
+  tunnel.RemotePort = 80
+  If Not tunnel.Connect() Then MsgBox("Unable to open tunnel.")
+
+  ' write to the tunnel
+  tunnel.Write( _
+     "GET / HTTP/1.0" + EndOfLine.Windows + _
+     "Host: www.google.com" + EndOfLine.Windows + _
+     "Connection: close" + EndOfLine.Windows + EndOfLine.Windows)
+  
+  ' read from the tunnel
+  Dim output As String
+  Do Until tunnel.EOF
+    If tunnel.PollReadable() Then
+      output = output + tunnel.Read(tunnel.BytesReadable)
+    End If
+  Loop
+```
+
 ## Event definitions
 * [Connected](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Connected)
 * [DataAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.DataAvailable)
