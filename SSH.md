@@ -19,7 +19,8 @@ Contains all methods, properties, classes, etc. relating to libSSH2.
 * [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory)
 * [SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue)
 * [SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream)
-* [SSHException](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHException)
+* [TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel)
+* [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener)
 
 ## Interfaces
 
