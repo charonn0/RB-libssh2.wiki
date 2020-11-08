@@ -5,5 +5,10 @@
  Event Sub ConnectionReceived(Stream As SSH.TCPTunnel)
 ```
 
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|`Stream`|[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel)|The newly received connection.|
+
 ## Remarks
 Raised when a connection has been received.
