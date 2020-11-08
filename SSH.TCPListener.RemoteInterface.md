@@ -1,0 +1,9 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener).RemoteInterface
+
+## Property declaration
+```vbnet
+ Dim RemoteInterface As String
+```
+
+## Remarks
+The network interface on the server on which to accept connections. If this property is the empty string then the server will listen on all local interfaces.
