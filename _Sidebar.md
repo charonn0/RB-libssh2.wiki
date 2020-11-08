@@ -18,3 +18,5 @@
         * [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)
         * [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory)
     * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
+    * [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener)
+    * [TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel)
