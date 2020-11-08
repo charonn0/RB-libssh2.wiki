@@ -1,0 +1,14 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).DataAvailable
+
+## Event signature
+```vbnet
+ Event Sub DataAvailable()
+```
+
+## Remarks
+This event is raised by `TCPTunnel.Poll` if data can be read from the stream without blocking.
+
+## See also
+* [TCPTunnel.Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Read)
+
+
