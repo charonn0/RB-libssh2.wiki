@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class is for initiating an outbound connection from the client to a third party, using the SSH server as an intermediary.
+This class represents a TCP connection that is being forwarded over the SSH session. To initiate an outbound connection from the client to a third party, using the SSH server as an intermediary, call the `Connect()` method. To accept inbound connections from a third-party refer to the [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener) class.
 
 ## Example
 This example forwards an HTTP request through the SSH server to `www.google.com:80`.
