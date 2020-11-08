@@ -1,0 +1,50 @@
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).TCPTunnel
+
+## Class Declaration
+```vbnet
+ Protected Class TCPTunnel
+ Inherits SSH.Channel
+```
+
+## Remarks
+This class is for initiating an outbound connection from the client to a third party, using the SSH server as an intermediary.
+
+## Event definitions
+* [Connected](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Connected)
+* [DataAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.DataAvailable)
+* [Disconnected](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Disconnected)
+* [Error](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Error)
+
+## Methods
+* [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close)
+* [Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Connect)
+* [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.EOF)
+* [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Flush)
+* [Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
+* [PollReadable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollReadable)
+* [PollWriteable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollWriteable)
+* [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Read)
+* [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadError)
+* [WaitClose](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WaitClose)
+* [WaitEOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WaitEOF)
+* [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Write)
+* [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteError)
+
+## Properties
+* [BytesReadable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesReadable)
+* [BytesWriteable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesWriteable)
+* [Handle As Ptr](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Handle)
+* [IsOpen As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.IsOpen)
+* [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError)
+* [LocalInterface As NetworkInterface](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.LocalInterface)
+* [LocalPort As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.LocalPort)
+* [ReadWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadWindow)
+* [RemoteAddress As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.RemoteAddress)
+* [RemoteBytesWriteable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.RemoteBytesWriteable)
+* [RemotePort As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.RemotePort)
+* [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Session)
+* [WriteWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteWindow)
+
+## See also
+* [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel) class
+* [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener) class
