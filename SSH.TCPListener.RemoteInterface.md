@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-The IP address of the network interface on the server on which to accept connections. If this property is the empty string then the server will listen on all local interfaces.
+The IP address of the network interface on the server on which to accept connections. If this property is the empty string then the server will listen on all of its interfaces.
