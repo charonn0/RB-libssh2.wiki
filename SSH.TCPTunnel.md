@@ -12,19 +12,19 @@ This class represents a TCP tunnel between your app and a third party using the 
 To initiate an outbound connection from your app call the `Connect()` method. To accept inbound connections from a third-party refer to the [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener) class.
 
 ## Example
-This example forwards an HTTP request through the SSH server to `www.google.com:80`.
+This example forwards an HTTP request through the SSH server to `www.example.com:80`.
 
 ```vbnet
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   Dim tunnel As New SSH.TCPTunnel(Session)
-  tunnel.RemoteAddress = "www.google.com"
+  tunnel.RemoteAddress = "www.example.com"
   tunnel.RemotePort = 80
   If Not tunnel.Connect() Then MsgBox("Unable to open tunnel.")
 
   ' write to the tunnel
   tunnel.Write( _
      "GET / HTTP/1.0" + EndOfLine.Windows + _
-     "Host: www.google.com" + EndOfLine.Windows + _
+     "Host: www.example.com" + EndOfLine.Windows + _
      "Connection: close" + EndOfLine.Windows + EndOfLine.Windows)
   
   ' read from the tunnel
