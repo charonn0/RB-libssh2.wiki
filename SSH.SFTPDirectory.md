@@ -44,11 +44,18 @@ This example is a console application that prints a file listing for a remote di
   If Not session.IsAuthenticated Then
     Print(session.LastErrorMsg)
     session.Close
-    Return 1
+    Return
   End If
   
   Dim sftp As New SSH.SFTPSession(session)
   Dim lister As SSH.SFTPDirectory = sftp.ListDirectory("/path/to/directory/")
+  If lister = Nil Then
+    Print(sftp.LastStatusName) ' not found, etc.
+    sftp.Close
+    session.Close
+    Return
+  End If
+
   Do
     If lister.CurrentType = SSH.SFTPEntryType.File Then
       Print(lister.CurrentName + " (" + Str(lister.CurrentLength) + " bytes)")
