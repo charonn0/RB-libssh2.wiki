@@ -26,7 +26,7 @@ This example specifies everything in the URL
   Dim writer As SSHStream = SSH.Put("sftp://username:password@ssh.example.com:2222/pub/file.zip")
   Dim reader As BinaryStream = BinaryStream.Open(SpecialFolder.Desktop.Child("file.zip"))
   Do Until reader.EOF
-    writer.Write(reader.Read(1024))
+    writer.Write(reader.Read(1024 * 64))
   Loop
   reader.Close
   writer.Close
@@ -39,7 +39,7 @@ This example uses an existing session.
   Dim writer As SSHStream = SSH.Put(session, "sftp:///pub/file.zip") ' Note the triple /
   Dim reader As BinaryStream = BinaryStream.Open(SpecialFolder.Desktop.Child("file.zip"))
   Do Until reader.EOF
-    writer.Write(reader.Read(1024))
+    writer.Write(reader.Read(1024 * 64))
   Loop
   reader.Close
   writer.Close
