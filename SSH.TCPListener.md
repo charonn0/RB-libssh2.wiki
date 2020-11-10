@@ -1,4 +1,4 @@
-# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).TCPTunnel
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).TCPListener
 
 ## Class Declaration
 ```vbnet
