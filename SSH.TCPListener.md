@@ -8,6 +8,41 @@
 ## Remarks
 This class instructs the SSH server to begin listening for inbound TCP connections of the [RemoteInterface](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener.RemoteInterface) and [RemotePort](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener.RemotePort). If `RemoteInterface` is the empty string then the server will listen on all of its interfaces. If `RemotePort` is zero then the server will select a random port which you can determine by reading the `RemotePort` after [StartListening](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener.StartListening) finishes successfully.
 
+## Example
+This example is a console application that accepts connections forwarded from the server and echoes back anything sent over the connection:
+
+```vbnet
+Class App
+Inherits ConsoleApplication
+ Event Function Run(args() As String) As Integer
+   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
+   Dim listener As New SSH.TCPListener(session)
+   AddHandler listener.ConnectionReceived, WeakAddressOf ConnectionReceivedHandler
+   listener.RemotePort = 80 ' the port that the SSH server should listen on
+   listener.RemoteInterface = "192.168.1.5" ' the network interface that the SSH server should listen on
+
+   listener.StartListening()
+
+   Do Until Not listener.IsListening
+     ' we must periodically Poll the listener for activity
+     ' Poll() will automatically call StopListening() if an error occurs.
+     listener.Poll()
+   Loop
+ End Sub
+
+ Private Sub ConnectionReceivedHandler(Sender As SSH.TCPListener, Stream As SSH.TCPTunnel)
+  #pragma Unused Sender
+  
+  ' For this example, simply echo back whatever is sent over the connection
+  
+  Dim data As String = Stream.Read(Stream.BytesReadable)
+  stream.Write(data)
+  stream.Close
+End Sub
+
+End Class
+```
+
 ## Event definitions
 * [ConnectionReceived](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener.ConnectionReceived)
 * [Error](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener.Error)
