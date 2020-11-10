@@ -8,7 +8,7 @@
 ## Remarks
 This class represents a SSH session. A session is a TCP connection over which SSH traffic is sent and received. A given session can multiplex any number of [Channels](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).
 
-When you create a new instance of `Session` it is not connected. You must call either `Connect()` or `Listen()` to open the TCP connection and begin the SSH2 handshake. After the connection is established the user needs to log in. Before sending the user's credentials it is usually wise to compare the remote host's key fingerprint with a list of known hosts. 
+When you create a new instance of `Session` it is not connected. You must call `Connect()` to open the TCP connection and begin the SSH2 handshake. After the connection is established the user needs to log in. Before sending the user's credentials it is usually wise to compare the remote host's key fingerprint with a list of known hosts. 
 
 ## Example
 This example creates a new session, connects to the remote server, verifies or adds the server's fingerprint to a list of known hosts, and finally authenticates to the server by sending a username and a password.
