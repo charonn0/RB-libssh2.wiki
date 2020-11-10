@@ -10,7 +10,7 @@
 |`Reasons`|Integer|A bitmask of one or more `LIBSSH2_POLLFD_*` constants.|
 
 ## Remarks
-This event is raised if polling the channel resulted in an error condition. Check [Session.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.LastError) for further details.
+This event is raised if polling the channel resulted in an error condition. 
 
 ## See also
 * [Channel.Disconnected](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Disconnected)
