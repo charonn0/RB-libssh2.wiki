@@ -11,7 +11,7 @@
 |`Type`|[AlgorithmType](https://github.com/charonn0/RB-libssh2/wiki/SSH.AlgorithmType)|The type of algorithm to query.|
 
 ## Return value
-An array of available algorithms for the specified `AlgorithmType`.
+An array of algorithms that are available on the client for the specified `AlgorithmType`. 
 
 ## See also
 * [Session.GetActualAlgorithm](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.GetActualAlgorithm)
