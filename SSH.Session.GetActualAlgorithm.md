@@ -14,7 +14,7 @@
 The negotiated algorithm for the specified `AlgorithmType`.
 
 ## Remarks
-Once connected to a server, this method returns the negotiated algorithm for the specified AlgorithmType.
+Once connected to a server, this method returns the negotiated algorithm for the specified `AlgorithmType`.
 
 ## See also
 * [Session.GetAvailableAlgorithms](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.GetAvailableAlgorithms)
