@@ -9,10 +9,10 @@
 |Name|Type|Comment|
 |----|----|-------|
 |`Type`|[AlgorithmType](https://github.com/charonn0/RB-libssh2/wiki/SSH.AlgorithmType)|The type of algorithm to query.|
-|`Preferred`|String array|A list of preferred algorithms.|
+|`Preferred`|String array|A list of one or more preferred algorithms in order of priority.|
 
 ## Remarks
-Prior to calling `Session.Connect()`, you may use this method to specify a list of acceptable algorithms for the specified `AlgorithmType`.
+Prior to calling `Session.Connect()`, you may use this method to specify a list of acceptable algorithms for the specified `AlgorithmType`. 
 
 ## See also
 * [Session.GetActualAlgorithm](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.GetActualAlgorithm)
