@@ -12,6 +12,7 @@
     * [Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent)
     * [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel)
         * [SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream)
+        * [TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel)
     * [KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts)
     * [Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)
     * [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
@@ -19,4 +20,3 @@
         * [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory)
     * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
     * [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener)
-    * [TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel)
