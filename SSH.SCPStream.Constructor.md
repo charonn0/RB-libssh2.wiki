@@ -26,3 +26,5 @@
 ## Remarks
 Creates a new channel over the session for uploading or downloading over SCP. Perform the upload/download by writing/reading to this object. Make sure to call [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close) when finished.
 
+Note: The `Path` must not contain null bytes. 
+
