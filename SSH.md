@@ -14,6 +14,7 @@ Contains all methods, properties, classes, etc. relating to libSSH2.
 * [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel)
 * [KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts)
 * [Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)
+* [SSHException](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHException)
 * [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
 * [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)
 * [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory)
