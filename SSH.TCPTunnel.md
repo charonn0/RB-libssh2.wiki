@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class represents a TCP tunnel between your app and a third party using the SSH server as an intermediary. Traffic between your app and the SSH server is protected by SSH's encryption, however traffic between the SSH server and the third party is not.
+This class represents a TCP/IP tunnel between your app and a third party using the SSH server as an intermediary. Traffic between your app and the SSH server is protected by SSH's encryption, however traffic between the SSH server and the third party is not.
 
 To initiate an outbound connection from your app call the `Connect()` method. To accept inbound connections from a third-party refer to the [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener) class.
 
