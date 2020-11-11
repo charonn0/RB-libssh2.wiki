@@ -42,4 +42,5 @@ This example demonstrates how to use the `Agent` class to log on to a remote ser
 * [IsConnected As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent.IsConnected)
 * [Handle As Ptr](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent.Handle)
 * [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent.LastError)
+* [Path As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent.Path)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent.Session)
