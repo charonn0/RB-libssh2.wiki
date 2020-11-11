@@ -87,9 +87,9 @@ Sub DownloadDirectory(Session As SSH.SFTPSession, Queue As SSH.SFTPTransferQueue
       
     Else
       ' prepare the download
-      Dim download As SSH.SFTPStream = lister.OpenFile()
+      Dim reader As SSH.SFTPStream = lister.OpenFile()
       Dim file As FolderItem = thisdir.Child(lister.CurrentName)
-      Dim output As BinaryStream = BinaryStream.Create(file)
+      Dim writer As BinaryStream = BinaryStream.Create(file)
       
       ' run the queue for a bit if needed
       Do Until Queue.Count < Queue.MaxCount
@@ -97,7 +97,7 @@ Sub DownloadDirectory(Session As SSH.SFTPSession, Queue As SSH.SFTPTransferQueue
       Loop
       
       ' add the download to the queue
-      Queue.AddDownload(download, output)
+      Queue.AddDownload(reader, writer)
 
     End Select
     
