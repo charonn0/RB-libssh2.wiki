@@ -10,5 +10,7 @@ Initiates an outbound TCP connection via the SSH server to the third-party serve
 
 Once connected you may read and write to the tunnel like any other `Channel`.
 
+## See also
+* [TCPTunnel.Listen](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Listen)
 
 
