@@ -18,6 +18,7 @@ You will generally not create your own instances of this class. Instead use the 
 * [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Read)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.ReadError)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Write)
+* [WriteBuffer](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.WriteBuffer)
 * [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.WriteError)
 
 ## Properties
