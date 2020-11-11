@@ -47,6 +47,7 @@ This example forwards an HTTP request through the SSH server to `www.example.com
 * [Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Connect)
 * [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.EOF)
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Flush)
+* [Listen](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Listen)
 * [Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
 * [PollReadable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollReadable)
 * [PollWriteable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollWriteable)
