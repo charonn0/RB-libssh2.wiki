@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This represents an I/O stream over SSH. If the stream represents the input/output stream of a program then only the StdIn and StdOut streams are accessible. 
+This represents a binary data stream over SSH. If the stream is the input/output stream of a program then only the StdIn and StdOut streams are accessible. 
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.Close)
