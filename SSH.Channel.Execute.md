@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`Command`|String|A command line.|
+|`Command`|String|A command line (without line endings).|
 
 
 ## Return value
