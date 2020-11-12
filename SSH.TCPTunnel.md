@@ -70,7 +70,7 @@ This example waits for a connection on port 8080, reads from it until EOF, and t
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close)
 * [Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Connect)
-* [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.EOF)
+* [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.EOF)
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Flush)
 * [Listen](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Listen)
 * [Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Poll)
