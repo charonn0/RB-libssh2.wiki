@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This event is raised by `TCPTunnel.Poll` if data can be read from the stream without blocking.
+This event is raised by [TCPTunnel.Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Poll) if data can be read from the tunnel without blocking.
 
 ## See also
 * [TCPTunnel.Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Read)
