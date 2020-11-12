@@ -19,7 +19,7 @@ Inherits ConsoleApplication
    Dim listener As New SSH.TCPListener(session)
    AddHandler listener.ConnectionReceived, WeakAddressOf ConnectionReceivedHandler
    listener.RemotePort = 80 ' the port that the SSH server should listen on
-   listener.RemoteInterface = "192.168.1.5" ' the network interface that the SSH server should listen on
+   listener.RemoteInterface = "127.0.0.1" ' the network interface that the SSH server should listen on
 
    listener.StartListening()
 
