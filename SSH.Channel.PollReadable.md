@@ -18,7 +18,7 @@ This method polls the channel for readability. The [DataAvailable](https://githu
 
 
 ## See also
-* [Channel.BytesAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
+* [Channel.BytesReadable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesReadable)
 * [Channel.Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read)
 * [Channel.Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
 * [Channel.PollWriteable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollWriteable)

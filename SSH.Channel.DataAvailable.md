@@ -13,7 +13,7 @@
 This event is raised by `Channel.PollReadable` if data can be read from the stream without blocking.
 
 ## See also
-* [Channel.BytesAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
+* [Channel.BytesReadable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesReadable)
 * [Channel.Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Poll)
 * [Channel.PollReadable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollReadable)
 
