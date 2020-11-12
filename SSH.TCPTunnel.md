@@ -11,14 +11,14 @@ This class represents a TCP/IP tunnel between your app and a third party using t
 
 To initiate an outbound connection from your app call the `Connect()` method. To listen for a single inbound connection from a third-party call the `Listen()` method; refer to the [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener) class if you need to accept multiple connections.
 
-## Example
+## Examples
 This example forwards an HTTP request through the SSH server to `www.example.com:80`.
 
 ```vbnet
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   Dim tunnel As New SSH.TCPTunnel(Session)
-  tunnel.RemoteAddress = "www.example.com"
-  tunnel.RemotePort = 80
+  tunnel.RemoteAddress = "www.example.com" ' connect to this third party
+  tunnel.RemotePort = 80 ' connect to this port on the third party
   If Not tunnel.Connect() Then MsgBox("Unable to open tunnel.")
 
   ' write to the tunnel
@@ -34,6 +34,31 @@ This example forwards an HTTP request through the SSH server to `www.example.com
       output = output + tunnel.Read(tunnel.BytesReadable)
     End If
   Loop
+```
+
+This example waits for a connection on port 8080, reads from it until EOF, and then echoes back whatever was sent.
+
+```vbnet
+  Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
+  Dim tunnel As New SSH.TCPTunnel(session)
+  tunnel.RemotePort = 8080  ' listen on port 8080
+  tunnel.RemoteAddress = "" ' listen on all interfaces
+  tunnel.Listen()
+  
+  Do Until tunnel.IsConnected Or tunnel.EOF
+    Call tunnel.Poll()
+  Loop 
+  
+  If tunnel.IsConnected Then
+    Do Until tunnel.EOF
+      If tunnel.PollReadable Then
+        request = request + tunnel.Read(tunnel.BytesReadable)
+      End If
+    Loop
+    
+    tunnel.Write(request)
+    tunnel.Close()
+  End If
 ```
 
 ## Event definitions
