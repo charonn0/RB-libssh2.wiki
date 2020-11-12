@@ -16,7 +16,7 @@ This example forwards an HTTP request through the SSH server to `www.example.com
 
 ```vbnet
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
-  Dim tunnel As New SSH.TCPTunnel(Session)
+  Dim tunnel As New SSH.TCPTunnel(session)
   tunnel.RemoteAddress = "www.example.com" ' connect to this third party
   tunnel.RemotePort = 80 ' connect to this port on the third party
   If Not tunnel.Connect() Then MsgBox("Unable to open tunnel.")
