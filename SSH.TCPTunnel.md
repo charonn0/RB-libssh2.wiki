@@ -11,7 +11,7 @@ This class represents a TCP/IP tunnel between your app and a third party using t
 
 To initiate an outbound connection from your app call the `Connect()` method. To listen for a single inbound connection from a third-party call the `Listen()` method; refer to the [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener) class if you need to accept multiple connections.
 
-## Examples
+## Example
 This example forwards an HTTP request through the SSH server to `www.example.com:80`.
 
 ```vbnet
