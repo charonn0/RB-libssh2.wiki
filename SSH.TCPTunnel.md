@@ -36,7 +36,7 @@ This example forwards an HTTP request through the SSH server to `www.example.com
   Loop
 ```
 
-This example waits for a connection on port 8080, reads from it until EOF, and then echoes back whatever was sent.
+This example instructs the SSH server to wait for a connection on port 8080. If a connection is received we read from it until EOF just echo back anything that was sent.
 
 ```vbnet
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
@@ -53,10 +53,11 @@ This example waits for a connection on port 8080, reads from it until EOF, and t
     Do Until tunnel.EOF
       If tunnel.PollReadable Then
         request = request + tunnel.Read(tunnel.BytesReadable)
+        Exit Do ' pretend for the sake of example that everything arrived at once
       End If
     Loop
     
-    tunnel.Write(request)
+    tunnel.Write(request) ' just echo it back for this example
     tunnel.Close()
   End If
 ```
