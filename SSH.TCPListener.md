@@ -30,14 +30,14 @@ Inherits ConsoleApplication
    Loop
  End Sub
 
- Private Sub ConnectionReceivedHandler(Sender As SSH.TCPListener, Stream As SSH.TCPTunnel)
+ Private Sub ConnectionReceivedHandler(Sender As SSH.TCPListener, Connection As SSH.TCPTunnel)
   #pragma Unused Sender
   
   ' For this example, simply echo back whatever is sent over the connection
   
-  Dim data As String = Stream.Read(Stream.BytesReadable)
-  stream.Write(data)
-  stream.Close
+  Dim data As String = Stream.Read(Connection.BytesReadable)
+  Connection.Write(data)
+  Connection.Close
 End Sub
 
 End Class
