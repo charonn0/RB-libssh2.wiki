@@ -1,12 +1,14 @@
 ## Process Start Example
-This example starts a command on the remote machine and reads from its StdOut stream: 
+This example starts a command on the remote machine and reads from its StdOut stream. The hypothetical command we're running is `somecommand --foo-bar`, and we want to use the `sudo` operation to run our command as root. Rather than trying to interact with the `sudo` password prompt we pass the `-S` flag to tell it to read the password from stdin. At which point we can write the password to stdin ourselves or echo it through a pipe in the command line. Our hypothetical command might expect the user to type "y" and press <kbd>Enter</kbd>, for example to accept a license agreement, so we emulate the behavior of the `yes` command by writing `y+eol` over and over to stdin.
 
 ```vbnet
   Dim sh As SSH.Channel = SSH.OpenChannel("ssh://user:password@public.example.com/")
-  Call sh.Execute("uptime")
+  sh.DataMode = SSH.ExtendedDataMode.Merge ' redirect stderr to stdout
+  Call sh.Execute("echo mypassword | sudo -S somecommand --foo-bar")
   Dim result As String
   Do Until sh.EOF
     result = result + sh.Read(1024, 0) ' 0 indicates StdOut
+    If sh.BytesWriteable > 0 Then sh.Write("y" + EndOfLine.Unix) ' emulate the 'yes' command
   Loop
   sh.Close
 ```
