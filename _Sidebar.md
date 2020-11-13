@@ -20,3 +20,19 @@
         * [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory)
     * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
     * [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener)
+
+### Examples
+* [SFTP](https://github.com/charonn0/RB-libssh2/wiki/SFTPSession)
+  * [Download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#download)
+  * [Recursive download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-download)
+  * [Upload](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#upload)
+  * [Recursive upload](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-upload)
+  * [Directory listing](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#list-directory)
+* [Execute a command line](https://github.com/charonn0/RB-libssh2/wiki/Process-Start-Example)
+* TCP tunneling
+  * [Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel#connect-example)
+  * [Listen (single connection)](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel#listen-example)
+  * [Listen (multiple connections)](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener#example)
+* [SCP](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream)
+  * [Download](https://github.com/charonn0/RB-libssh2/wiki/SCP-Examples#download)
+  * [Upload](https://github.com/charonn0/RB-libssh2/wiki/SCP-Examples#upload)
