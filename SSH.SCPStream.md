@@ -40,3 +40,5 @@ This class represents a single SCP transfer within the SSH Session. It implement
 
 ## See also
 * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
+* [SCP Examples: Download](https://github.com/charonn0/RB-libssh2/wiki/SCP-Examples#download)
+* [SCP Examples: Upload](https://github.com/charonn0/RB-libssh2/wiki/SCP-Examples#upload)
