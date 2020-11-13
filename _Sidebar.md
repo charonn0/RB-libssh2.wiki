@@ -22,7 +22,7 @@
     * [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener)
 
 * [Examples](https://github.com/charonn0/RB-libssh2/wiki#examples)
-  * [SFTP](https://github.com/charonn0/RB-libssh2/wiki/SFTPSession)
+  * SFTP
     * [Download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#download)
     * [Recursive download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-download)
     * [Upload](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#upload)
