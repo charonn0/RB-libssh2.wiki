@@ -97,3 +97,5 @@ RB-libssh2 will raise a PlatformNotSupportedException when used if all required 
 * [Execute command](https://github.com/charonn0/RB-libssh2/wiki/Process-Start-Example)
 * [TCP tunneling example](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel#example)
 * [TCP forwarding example](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener#example)
+* [SCP download](https://github.com/charonn0/RB-libssh2/wiki/SCP-Examples#download)
+* [SCP upload](https://github.com/charonn0/RB-libssh2/wiki/SCP-Examples#upload)
