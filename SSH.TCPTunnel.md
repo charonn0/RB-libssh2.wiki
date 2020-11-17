@@ -26,6 +26,9 @@ This example forwards an HTTP request through the SSH server to `www.example.com
      "GET / HTTP/1.0" + EndOfLine.Windows + _
      "Host: www.example.com" + EndOfLine.Windows + _
      "Connection: close" + EndOfLine.Windows + EndOfLine.Windows)
+  ' Connection: close instructs the web server to close the TCP connection
+  ' after all data is sent. This causes TCPTunnel.EOF to be True. Note that
+  ' many TCP based protocols keep the connection alive through multiple requests
   
   ' read from the tunnel
   Dim output As String
