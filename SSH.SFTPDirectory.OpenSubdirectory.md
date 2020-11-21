@@ -1,15 +1,22 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).OpenSubdirectory
 
-## Method Signature
+## Method Signatures
 ```vbnet
  Function OpenSubdirectory(Optional DirectoryName As String, TruePath As Boolean = False) As SSH.SFTPDirectory
+ Function OpenSubdirectory(Index As Integer) As SSH.SFTPDirectory
 ```
 
 ## Parameters
+### `OpenSubdirectory(String, Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
-|`DirectoryName`|String|Optional. The name of the subdirectory to be downloaded. If not specified then the [CurrentName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentName) property is used.|
+|`DirectoryName`|String|Optional. The name of the subdirectory to be listed. If not specified then the [CurrentName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentName) property is used.|
 |`TruePath`|Boolean|Optional. If `True` and the `FileName` refers to a symlink, then target file is opened directly using its true path rather than the link's path.|
+
+### `OpenSubdirectory(Integer)`
+|Name|Type|Comment|
+|----|----|-------|
+|`Index`|Integer|The index in the current directory of the subdirectory to be listed.|
 
 ## Return value
 A new `SFTPDirectory` representing the subdirectory, or `Nil` on error.
