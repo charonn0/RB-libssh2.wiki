@@ -95,6 +95,7 @@ This example instructs the SSH server to wait for a connection on port 8080. If 
 * [IsConnected As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.IsConnected)
 * [IsListening As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.IsListening)
 * [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError)
+* [Listener As TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Listener)
 * [LocalInterface As NetworkInterface](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.LocalInterface)
 * [LocalPort As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.LocalPort)
 * [ReadWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadWindow)
