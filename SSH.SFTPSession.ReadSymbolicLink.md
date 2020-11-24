@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |`LinkPath`|String|The path of the link to follow.|
-|`FollowAll`|Boolean|Optional. If `True` then .|
+|`FollowAll`|Boolean|Optional. If `True` and then symlinks to symlinks are dereferenced.|
 
 ## Return value
 Returns the path contained within the symlink, or the empty string.
