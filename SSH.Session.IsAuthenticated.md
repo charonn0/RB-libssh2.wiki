@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-If this property is `True` then the user's credentials were accepted. 
+This property is `True` if the session is currently connected and authenticated.
