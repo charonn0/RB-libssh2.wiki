@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Gets whether the TCP connection to the server is alive.
+This property is `True` if the session is currently connected.
