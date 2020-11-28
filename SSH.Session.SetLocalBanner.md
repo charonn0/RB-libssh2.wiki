@@ -11,4 +11,4 @@
 |`BannerText`|String|The local banner text to set.|
 
 ## Remarks
-Sets the local welcome banner message.
+Before calling [Connect()](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Connect), you may call this method to set the local welcome banner.
