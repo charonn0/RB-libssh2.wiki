@@ -9,7 +9,7 @@
 ## Remarks
 This class represents a TCP/IP tunnel between your app and a third party using the SSH server as an intermediary. Traffic between your app and the SSH server is protected by SSH's encryption, however traffic between the SSH server and the third party is not.
 
-To initiate an outbound connection from your app call the `Connect()` method. To listen for a single inbound connection from a third-party call the `Listen()` method; refer to the [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener) class if you need to accept multiple connections.
+To initiate an outbound connection from your app call the `Connect()` method. To wait for a single inbound connection from a third-party call the `Listen()` method; refer to the [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener) class if you need to accept multiple connections.
 
 ## `Connect()` Example
 This example forwards an HTTP request through the SSH server to `www.example.com:80`.
