@@ -8,8 +8,8 @@ This example starts a command on the remote machine and reads from its StdOut st
   Dim result As String
   Do Until sh.EOF
     sh.Poll()
-    If sh.BytesReadable > 0 Then result = result + sh.Read(sh.BytesReadable, 0) ' 0 indicates StdOut
-    If sh.BytesWriteable > 0 Then sh.Write("y" + EndOfLine.Unix) ' emulate the 'yes' command
+    If sh.BytesReadable > 0 Then result = result + sh.Read(sh.BytesReadable, 0) ' 0 indicates StdOut/In
+    If sh.BytesWriteable > 0 Then sh.Write("y" + EndOfLine.Unix, 0) ' emulate the 'yes' command
   Loop
   sh.Close
 ```
