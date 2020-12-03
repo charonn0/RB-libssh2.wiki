@@ -1,5 +1,5 @@
 ## [Overview](https://github.com/charonn0/RB-libssh2/wiki)
-* [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH)
+* [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH) module
   * Methods
     * [Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.Connect)
     * [Execute](https://github.com/charonn0/RB-libssh2/wiki/SSH.Execute)
