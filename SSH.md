@@ -7,7 +7,7 @@
 
 ## Remarks
 
-Contains all methods, properties, classes, etc. relating to libSSH2.
+Contains all methods, properties, classes, etc. relating to libssh2.
 
 ## Classes
 * [Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent)
