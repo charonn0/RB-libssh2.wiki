@@ -10,8 +10,3 @@ Tunnels are a way for your app (the "client") to instruct the SSH server (the "i
 * [Connect example](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel#connect-example)
 * [Listen example (single connection)](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel#listen-example)
 * [Listen example (multiple connections)](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener#example)
-
-
-
-* [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel) class
-* [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener) class
