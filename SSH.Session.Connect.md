@@ -7,14 +7,14 @@
 ```
 
 ## Parameters
-### `Connect(String, Integer)`
+### `Connect(String, Integer, UInt32)`
 |Name|Type|Comment|
 |----|----|-------|
 |`Address`|String|The IP address or hostname to connect to.|
 |`Port`|Integer|The port to connect to.|
 |`TimeOut`|UInt32|Optional. The length of time to wait for the TCP socket to connect (in milliseconds).|
 
-### `Connect(TCPSocket)`
+### `Connect(TCPSocket, UInt32)`
 |Name|Type|Comment|
 |----|----|-------|
 |`Socket`|TCPSocket|The socket to use for establishing the session.|
