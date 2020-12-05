@@ -48,7 +48,12 @@
 Returns `True` if the user was successfully authenticated.
 
 ## Remarks
-Sends the user's credentials to the server. If using keys for authentication they must be in OpenSSH format.
+Sends the user's credentials to the server.
+
+### Key format
+SSH2 private keys have no standard format. ssh.com uses one format, OpenSSH has an older and a newer format, PuTTY uses yet another, etc. In libssh2 keys must use the (older) OpenSSH format. You will need to convert your key if it is stored in a different format.
+
+If libssh2 was built with libcrypto then the public key can be derived from the private key, and is therefore optional (pass `Nil` instead.)
 
 ## See also
 * [Session.GetAuthenticationMethods](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.GetAuthenticationMethods)
