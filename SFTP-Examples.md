@@ -11,7 +11,7 @@ This example downloads a file over SFTP. For extended features like reading file
   Dim writer As BinaryStream = BinaryStream.Create(SpecialFolder.Desktop.Child("file.txt"))
   
   Do Until reader.EOF
-    writer.Write(reader.Read(1024))
+    writer.Write(reader.Read(1024 * 1024 * 32))
   Loop
   
   reader.Close
@@ -28,7 +28,7 @@ This example uploads a file over SFTP. For extended features like appending to a
   Dim reader As BinaryStream = BinaryStream.Open(SpecialFolder.Desktop.Child("file.txt"))
   
   Do Until reader.EOF
-    writer.Write(reader.Read(1024))
+    writer.Write(reader.Read(1024 * 1024 * 32))
   Loop
   
   reader.Close
