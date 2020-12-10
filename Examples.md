@@ -1,4 +1,20 @@
-## Remarks
+## Basic examples
+* [SFTP](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples)
+  * [Download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#download)
+  * [Recursive download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-download)
+  * [Upload](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#upload)
+  * [Recursive upload](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-upload)
+  * [Directory listing](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#list-directory)
+* [Execute a command line](https://github.com/charonn0/RB-libssh2/wiki/Process-Start-Example)
+* [TCP tunneling](https://github.com/charonn0/RB-libssh2/wiki/TCP-Tunneling)
+  * [Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel#connect-example)
+  * [Listen (single connection)](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel#listen-example)
+  * [Listen (multiple connections)](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener#example)
+* [SCP](https://github.com/charonn0/RB-libssh2/wiki/SCP-Examples)
+  * [Download](https://github.com/charonn0/RB-libssh2/wiki/SCP-Examples#download)
+  * [Upload](https://github.com/charonn0/RB-libssh2/wiki/SCP-Examples#upload)
+
+## Putting it all together
 This example demonstrates how to use a single `SSH.Session` instance to conduct several different kinds of operations. It uploads a file (`file.zip`) to a Unix-like server, extracts it, runs an `install.sh` script as root, and then deletes all the files and folders created during the install. 
 
 For the sake of clarity, most operations which can fail are assumed to have succeeded.
