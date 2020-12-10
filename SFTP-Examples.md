@@ -170,5 +170,5 @@ Usage example:
   Dim sftp As New SSH.SFTPSession(session)
   Dim queue As New SSH.SFTPTransferQueue
   Dim localroot As FolderItem = SelectFolder()
-  UploadDirectory(sftp, queue, "/home/user/Desktop/example/", localroot)
+  UploadDirectory(sftp, queue, "/home/user/example/", localroot)
 ```
