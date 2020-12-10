@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Gets the public key associated with the key.
+Gets the public half of the key pair.
