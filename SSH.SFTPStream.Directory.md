@@ -6,4 +6,7 @@
 ```
 
 ## Remarks
-Returns `True` if the file is a directory.
+Returns `True` if the stream refers to a directory.
+
+## See also
+* [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory) class
