@@ -10,12 +10,12 @@ This example downloads a file over SFTP. For extended features like reading file
   Dim reader As SSHStream = sftp.Get("file.txt")
   Dim writer As BinaryStream = BinaryStream.Create(SpecialFolder.Desktop.Child("file.txt"))
   
-  Do Until reader.EOF
+  Do Until reader.EOF()
     writer.Write(reader.Read(1024 * 1024 * 32))
   Loop
   
-  reader.Close
-  writer.Close
+  reader.Close()
+  writer.Close()
 ```
 
 ### Upload
@@ -27,12 +27,12 @@ This example uploads a file over SFTP. For extended features like appending to a
   Dim writer As SSHStream = sftp.Put("file.txt")
   Dim reader As BinaryStream = BinaryStream.Open(SpecialFolder.Desktop.Child("file.txt"))
   
-  Do Until reader.EOF
+  Do Until reader.EOF()
     writer.Write(reader.Read(1024 * 1024 * 32))
   Loop
   
-  reader.Close
-  writer.Close
+  reader.Close()
+  writer.Close()
 ```
 
 ### List directory
@@ -48,7 +48,7 @@ This example uses the [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wik
     names.Append(lister.CurrentName)
   Loop Until Not lister.ReadNextEntry()
 
-  lister.Close
+  lister.Close()
 ```
 
 ### Recursive download
@@ -102,7 +102,7 @@ Sub DownloadDirectory(Session As SSH.SFTPSession, Queue As SSH.SFTPTransferQueue
     End Select
     
   Loop Until Not lister.ReadNextEntry()
-  lister.Close
+  lister.Close()
   
   ' run the queue until there are fewer downloads remaining than we started with
   Do Until Queue.Count <= startcount
