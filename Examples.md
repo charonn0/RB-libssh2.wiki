@@ -54,7 +54,7 @@ For the sake of clarity, most operations which can fail are assumed to have succ
   sh.Close
   
   ' rm -rf ~/somefolder/tmpdir/*
-  If sftp.PathExists("tmpdir") Then sftp.RemoveDirectory("tmpdir", True)
+  sftp.RemoveDirectory("tmpdir", True)
   ' rm ~/somefolder/file.zip
   sftp.RemoveFile(f.Name)
   ' rmdir ~/somefolder/
