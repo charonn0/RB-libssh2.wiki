@@ -29,7 +29,7 @@ For the sake of clarity, most operations which can fail are assumed to have succ
   Dim f As FolderItem = GetFolderItem("C:\example\file.zip")
   Dim upload As SSH.SFTPStream = sftp.Put(f.Name)
   Dim local As BinaryStream = BinaryStream.Open(f)
-  Do Until local.EOF
+  Do Until local.EOF()
     upload.Write(local.Read(1024 * 1024 * 32))
   Loop
   upload.Close()
@@ -41,7 +41,7 @@ For the sake of clarity, most operations which can fail are assumed to have succ
   Do
     Call sh.Poll()
     Call sh.Read(sh.BytesReadable, 0) ' ignore the output
-  Loop Until sh.EOF
+  Loop Until sh.EOF()
   sh.Close()
   
   ' run ~/somefolder/tmpdir/install.sh as root
@@ -50,8 +50,8 @@ For the sake of clarity, most operations which can fail are assumed to have succ
   Do
     Call sh.Poll()
     Call sh.Read(sh.BytesReadable, 0) ' ignore the output
-  Loop Until sh.EOF
-  sh.Close
+  Loop Until sh.EOF()
+  sh.Close()
   
   ' rm -rf ~/somefolder/tmpdir/*
   sftp.RemoveDirectory("tmpdir", True)
