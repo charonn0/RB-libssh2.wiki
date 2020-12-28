@@ -16,6 +16,7 @@ You will generally not create your own instances of this class. Instead use the 
 * [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.EOF)
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Flush)
 * [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Read)
+* [ReadBuffer](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.ReadBuffer)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.ReadError)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Write)
 * [WriteBuffer](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.WriteBuffer)
