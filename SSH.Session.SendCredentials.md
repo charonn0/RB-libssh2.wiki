@@ -43,7 +43,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |`Username`|String|The username to authenticate with.|
-|`Key`|[SSH.AgentKey](https://github.com/charonn0/RB-libssh2/wiki/SSH.AgentKey)|An instance of SSH.AgentKey.|
+|`Key`|[SSH.AgentKey](https://github.com/charonn0/RB-libssh2/wiki/SSH.AgentKey)|An instance of `AgentKey` representing the specified key from the Agent's list of keys.|
 
 ### `SendCredentials(String, String)`
 |Name|Type|Comment|
