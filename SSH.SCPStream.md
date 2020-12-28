@@ -24,8 +24,10 @@ This class represents a single SCP transfer within the SSH Session. It implement
 * [PollReadable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollReadable)
 * [PollWriteable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollWriteable)
 * [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Read)
+* [ReadBuffer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadBuffer)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadError)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Write)
+* [WriteBuffer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteBuffer)
 * [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteError)
 
 ## Properties
