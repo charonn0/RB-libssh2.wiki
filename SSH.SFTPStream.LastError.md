@@ -2,7 +2,7 @@
 
 ## Property declaration
 ```vbnet
- Dim LastError As Integer
+ Dim LastError As Int32
 ```
 ## Return value
 Returns the most recent error code for the SFTPStream. 
