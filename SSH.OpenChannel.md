@@ -9,7 +9,7 @@
 ### `OpenChannel(SSH.Session, String, String)`
 |Name|Type|Comment|
 |----|----|-------|
-|`Session`|SSH.Session|The active session to open a channel through.|
+|`Session`|[SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)|The active session to open a channel through.|
 |`Type`|String|Optional. The SSH subsystem the channel will be used for.|
 |`Message`|String|Optional. The subsystem-defined message to send.|
 
