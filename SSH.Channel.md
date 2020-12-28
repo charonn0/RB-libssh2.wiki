@@ -24,6 +24,7 @@ This class represents a single channel within the SSH Session. It implements the
 * [PollWriteable](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.PollWriteable)
 * [ProcessStart](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ProcessStart)
 * [Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read)
+* [ReadBuffer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadBuffer)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadError)
 * [RequestShell](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.RequestShell)
 * [RequestTerminal](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.RequestTerminal)
@@ -31,6 +32,7 @@ This class represents a single channel within the SSH Session. It implements the
 * [WaitClose](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WaitClose)
 * [WaitEOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WaitEOF)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Write)
+* [WriteBuffer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteBuffer)
 * [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteError)
 
 ## Properties
