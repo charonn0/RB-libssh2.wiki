@@ -10,11 +10,11 @@ This class represents a SSH File Transfer Protocol (SFTP) session. A single `SFT
 
 ## Methods
 * [Append](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Append)
+* [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Close)
 * [Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Constructor)
 * [CreateStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.CreateStream)
 * [CreateSymbolicLink](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.CreateSymbolicLink)
 * [Get](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Get)
-* [GetLastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.GetLastError)
 * [IsSymbolicLink](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.IsSymbolicLink)
 * [ListDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.ListDirectory)
 * [MakeDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.MakeDirectory)
