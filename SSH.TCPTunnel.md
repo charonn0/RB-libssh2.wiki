@@ -75,6 +75,7 @@ This example instructs the SSH server to wait for a connection on port 8080. If 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Close)
 * [Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Connect)
+* [Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Constructor)
 * [EOF](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.EOF)
 * [Flush](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Flush)
 * [Listen](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel.Listen)
