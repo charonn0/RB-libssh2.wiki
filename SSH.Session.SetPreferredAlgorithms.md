@@ -17,7 +17,7 @@ Prior to calling [Session.Connect](https://github.com/charonn0/RB-libssh2/wiki/S
 ## Example
 ```vbnet
   Dim session As New SSH.Session
-  Dim prefs() As String = Array("ecdh-sha2-nistp256", "ecdh-sha2-nistp256", "ecdh-sha2-nistp384")
+  Dim prefs() As String = Array("ecdh-sha2-nistp384", "ecdh-sha2-nistp256", "rsa2048-sha256")
   session.SetPreferredAlgorithms(SSH.AlgorithmType.KeyExchange, prefs)
   If Not session.Connect("ssh.example.com", 22) Then
     Call MsgBox("Unable to establish SSH connection.", 16, "Connection failed")
