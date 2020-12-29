@@ -1,4 +1,4 @@
-# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).ExtendedDataMode
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).ExtendedDataMode
 
 ## Enum Declaration
 ```vbnet
