@@ -2,11 +2,11 @@
 
 ## Property declaration
 ```vbnet
- Dim DataMode As SSH.Channel.ExtendedDataMode
+ Dim DataMode As SSH.ExtendedDataMode
 ```
 
 ## Remarks
 Gets and sets how data streams other than StreamID=0 should be handled. Default is `ExtendedDataMode.Normal`.
 
 ## See also
-* [ExtendedDataMode](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ExtendedDataMode) enumeration.
+* [ExtendedDataMode](https://github.com/charonn0/RB-libssh2/wiki/SSH.ExtendedDataMode) enumeration.
