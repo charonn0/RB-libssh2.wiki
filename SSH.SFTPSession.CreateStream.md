@@ -10,7 +10,7 @@
 |----|----|-------|
 |`FileName`|String|The name of the file or directory on the server.|
 |`Flags`|Integer|Any reasonable combination of the `LIBSSH2_FXF_*` constants.|
-|`Mode`|Integer|The Unix-style permissions to apply to the file or directory, if applicable.|
+|`Mode`|Integer|The Unix-style permissions to apply to the file or directory, if applicable given the operation(s) specified in the `Flags`.|
 |`Directory`|Boolean|If `True` the the operation is expecting `FileName` to refer to a directory.|
 
 ## Return value
