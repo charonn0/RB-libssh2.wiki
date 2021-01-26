@@ -8,6 +8,11 @@
 ## Remarks
 This class represents a SSH File Transfer Protocol (SFTP) session. A single `SFTPSession` can manage multiple simultaneous file operations.
 
+### File paths
+When giving a file or directory name you can specify either an absolute path (i.e. the first character is `/`) or a path which is relative to the current `WorkingDirectory` (no leading `/`). Paths containing `..` and `.` are not supported. 
+
+The `WorkingDirectory` will be initialized to `/home/username/` if such a directory actually exists. Otherwise the `WorkingDirectory` will point to the root directory of the server. If you intend to use relative paths then it behooves you to verify that the `WorkingDirectory` is what you expect it to be.
+
 ## Methods
 * [Append](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Append)
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Close)
