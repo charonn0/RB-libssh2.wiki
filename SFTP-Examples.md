@@ -1,5 +1,5 @@
 ## SSH File Transfer Protocol
-SFTP is a protocol for managing files on a server over SSH.
+SFTP is a file transfer protocol designed as an extension of the SSH2 protocol. Despite similar names and features, SFTP is not related to the File Transfer Protocol (FTP/FTPS). If you need to tunnel a FTP session through SSH then refer to the section on [TCP tunneling](https://github.com/charonn0/RB-libssh2/wiki/TCP-Tunneling).
 
 ### Download
 This example downloads a file over SFTP. For extended features like reading file metadata refer to the [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) class:
