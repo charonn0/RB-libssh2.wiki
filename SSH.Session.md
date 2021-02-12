@@ -63,7 +63,6 @@ This example creates a new session, connects to the remote server, verifies or a
 * [GetRemoteBanner](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.GetRemoteBanner)
 * [HostKeyHash](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.HostKeyHash)
 * [KeepAlive](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.KeepAlive)
-* [Listen](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Listen)
 * [Poll](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Poll)
 * [SendCredentials](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.SendCredentials)
 * [SetFlag](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.SetFlag)
