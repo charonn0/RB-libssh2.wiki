@@ -16,15 +16,19 @@ This example creates a new session, connects to the remote server, verifies or a
 ```vbnet
   Dim session As New SSH.Session()
   If Not session.Connect("ssh.example.com", 22) Then MsgBox("Unable to connect!")
-
-  Dim known As New SSH.KnownHosts(session)
+  
   ' locate the user's known_hosts file (or supply your own)
   Dim f As FolderItem = SpecialFolder.UserHome.Child(".ssh")
   If f.Exists Then f = f.Child("known_hosts")
   If f.Exists Then
+    Dim known As New SSH.KnownHosts(session)
     Call known.Load(f)
     If Not known.Lookup(session) Then
-      If MsgBox("Add this host's fingerprint?", 4 + 48, "Fingerprint not known!") <> 6 Then Return
+      If known.LastError = SSH.ERR_HOSTKEY_NOTFOUND  Then
+        If MsgBox("Add this host's fingerprint?", 4 + 48, "Fingerprint not known!") <> 6 Then Return
+      ElseIf known.LastError = SSH.ERR_HOSTKEY_MISMATCH Then
+        If MsgBox("Accept the changed fingerprint?", 4 + 48, "Fingerprint has changed!") <> 6 Then Return
+      End If
       known.AddHost(session)
       known.Save(f)
     End If
