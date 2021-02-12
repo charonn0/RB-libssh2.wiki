@@ -2,7 +2,7 @@
 
 ## Event Signature
 ```vbnet
- Event Sub X11Open(Channel As Channel, Host As String, Port As Integer)
+ Event Sub X11Open(Channel As SSH.Channel, Host As String, Port As Integer)
 ```
 
 ## Parameters
