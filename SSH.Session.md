@@ -15,7 +15,10 @@ This example creates a new session, connects to the remote server, verifies or a
 
 ```vbnet
   Dim session As New SSH.Session()
-  If Not session.Connect("ssh.example.com", 22) Then MsgBox("Unable to connect!")
+  If Not session.Connect("ssh.example.com", 22) Then
+    MsgBox("Unable to connect!")
+    Return
+  End If
   
   ' locate the user's known_hosts file (or supply your own)
   Dim f As FolderItem = SpecialFolder.UserHome.Child(".ssh")
