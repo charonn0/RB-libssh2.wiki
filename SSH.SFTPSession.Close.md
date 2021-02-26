@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Closes the SFTP session and all streams opened with it.
+Ends the SFTP session. All remaining open streams over the session will be forcibly closed.
