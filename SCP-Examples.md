@@ -1,5 +1,5 @@
 ## Secure Copy Protocol
-[SCP](https://en.wikipedia.org/wiki/Secure_copy_protocol) is a protocol for reading and writing files on a server over SSH. SCP is considered a legacy protocol, and lacks many of the features of its replacement [SFTP](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession). SCP operations are performed using the [SSH.SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream) class (a subclass of [SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).)
+[SCP](https://en.wikipedia.org/wiki/Secure_copy_protocol) is a protocol for reading and writing files on a server over SSH. SCP is considered a legacy protocol, and lacks many of the features of its replacement [SFTP](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples). SCP operations are performed using the [SSH.SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream) class (a subclass of [SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).)
 
 ### Download
 This example downloads a file over SCP:
