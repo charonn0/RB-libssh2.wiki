@@ -31,19 +31,29 @@ This example connects to the remote server and then compares its fingerprint to 
 ```vbnet
   Dim session As New SSH.Session()
   If Not session.Connect("ssh.example.com", 22) Then MsgBox("Unable to connect!")
-
   Dim known As New SSH.KnownHosts(session)
+
   ' locate the user's known_hosts file (or supply your own)
   Dim f As FolderItem = SpecialFolder.UserHome.Child(".ssh")
   If f.Exists Then f = f.Child("known_hosts")
+
   If f.Exists Then
     Call known.Load(f)
+
     If Not known.Lookup(session) Then
-      If MsgBox("Add this host's fingerprint?", 4 + 48, "Fingerprint not known!") <> 6 Then
-         ' POSSIBLE MITM ATTACK! ABORT!
-         session.Close()
-         Return
-      End If
+      Select Case known.LastError
+      Case SSH.ERR_HOSTKEY_NOTFOUND
+        If MsgBox("Add this host's fingerprint?", 4 + 48, "Fingerprint not known!") <> 6 Then Return
+        
+      Case SSH.ERR_HOSTKEY_MISMATCH
+        If MsgBox("Accept the changed fingerprint?", 4 + 48, "Fingerprint has changed!") <> 6 Then Return
+        
+      Else
+        Call MsgBox("Unable to verify fingerprint.", 16, "Unknown error")
+        Return
+        
+      End Select
+
       known.AddHost(session)
       known.Save(f)
     End If
