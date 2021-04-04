@@ -31,15 +31,14 @@ This example connects to the remote server and then compares its fingerprint to 
 ```vbnet
   Dim session As New SSH.Session()
   If Not session.Connect("ssh.example.com", 22) Then MsgBox("Unable to connect!")
-  Dim known As New SSH.KnownHosts(session)
-
+  
   ' locate the user's known_hosts file (or supply your own)
   Dim f As FolderItem = SpecialFolder.UserHome.Child(".ssh")
   If f.Exists Then f = f.Child("known_hosts")
-
   If f.Exists Then
+    Dim known As New SSH.KnownHosts(session)
     Call known.Load(f)
-
+    
     If Not known.Lookup(session) Then
       Select Case known.LastError
       Case SSH.ERR_HOSTKEY_NOTFOUND
@@ -53,7 +52,7 @@ This example connects to the remote server and then compares its fingerprint to 
         Return
         
       End Select
-
+      
       known.AddHost(session)
       known.Save(f)
     End If
