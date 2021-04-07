@@ -1,6 +1,6 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).DisconnectReason
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum DisconnectReason
   HostNotAllowed
