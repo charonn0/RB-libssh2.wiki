@@ -1,6 +1,6 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).AlgorithmType
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum AlgorithmType
   KeyExchange=0
