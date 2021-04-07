@@ -1,6 +1,6 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).ExtendedDataMode
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Enum ExtendedDataMode
   Normal
