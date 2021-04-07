@@ -1,6 +1,6 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SFTPEntryType
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Enum SFTPEntryType
   File
