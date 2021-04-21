@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This property is `True` if the session is currently connected and authenticated.
+This property is `True` if the session is currently connected and the user is authenticated.
 
 ## See also
 * [Session.IsConnected](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.IsConnected)
