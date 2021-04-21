@@ -85,3 +85,6 @@ Dim agent As New SSH.Agent(session)
 ### SSH session established
 
 You have now created a new SSH session and successfully authenticated to a server, and hopefully you checked its fingerprint to be sure it's the server you are expecting. Using the session object you can create other objects, such as [Channels](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel), [SFTPSessions](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession), [TCPTunnels](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel), etc. that will all efficiently share the single connection owned and secured by the session.
+
+## See also
+* [SSH.Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.Connect) convenience method
