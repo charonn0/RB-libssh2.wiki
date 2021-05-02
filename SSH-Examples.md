@@ -57,7 +57,7 @@ Now that the server's fingerprint has been checked you can begin the [authentica
 The simplest (and least secure) is password authentication.
 
 ```xojo
-  If not session.SendCredentials("myUsername", "mySeekritPassword") Then MsgBox("Username/password rejected!")
+  If Not session.SendCredentials("myUsername", "mySeekritPassword") Then MsgBox("Username/password rejected!")
 ```
 
 A more secure authentication method is using a public key. In this method the user proves their identity by proving they posess the private half of a digital signature keypair. The private key (and associated public key) may be provided as files or from memory.
@@ -69,7 +69,7 @@ A more secure authentication method is using a public key. In this method the us
 A modified version of the public key method is the [agent-mediated](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent) method. In this method, a key management service running on the local system (the "agent") controls access to the private half of the user's key and authenticates to servers on behalf of other applications on the system. In this method the client (your app) never even sees the user's keys.
 
 ```xojo
-Dim agent As New SSH.Agent(session)
+  Dim agent As New SSH.Agent(session)
   If Not agent.Connect() Then MsgBox("Can't contact agent!")
   If Not agent.Refresh() Then MsgBox("Can't get the key list!")
   Dim c As Integer = agent.Count - 1
