@@ -58,6 +58,8 @@ For the sake of clarity, most operations which can fail are assumed to have succ
   sftp.RemoveDirectory("tmpdir", True)
   ' rm ~/somefolder/file.zip
   sftp.RemoveFile(f.Name)
+  ' change to parent directory; resolves to ~/ in this case
+  sftp.WorkingDirectory = ".."
   ' rmdir ~/somefolder/
   sftp.RemoveDirectory("somefolder")
 
