@@ -2,7 +2,8 @@
 
 ## Method Signature
 ```vbnet
- Sub Rename(SourceName As String, DestinationName As String, Overwrite As Boolean = False)
+      Sub Rename(SourceName As String, DestinationName As String, Overwrite As Boolean = False)
+ Function Rename(SourceName As String, DestinationName As String, Overwrite As Boolean = False) As String
 ```
 
 ## Parameters
@@ -12,5 +13,8 @@
 |`DestinationName`|String|The new path for the file.|
 |`Overwrite`|Boolean|Optional. If True, the destination file will be overwritten if it exists.|
 
+## Return value
+The version that returns a string will return the normalized `DestinationName` on success, and the normalized `SourceName` on error. 
+
 ## Remarks
-Renames the specified file on the remote server using SFTP.
+Renames the specified file on the remote server using SFTP. Check [SFTPSession.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError) to determine whether the rename operation succeeded.
