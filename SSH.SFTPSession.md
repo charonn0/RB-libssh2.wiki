@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represents a SSH File Transfer Protocol (SFTP) session. A single `SFTPSession` can manage multiple simultaneous file operations.
+This class represents a SSH File Transfer Protocol (SFTP) session. A single `SFTPSession` can perform multiple simultaneous file operations.
 
 ### File paths
 When giving a file or directory name you can specify either an absolute path (i.e. the first character is `/`) or a path which is relative to the current `WorkingDirectory` (no leading `/`). Paths containing `..` and `.` are not supported. 
@@ -49,3 +49,6 @@ This example opens an SFTP session and then creates a directory listing, a downl
   Dim download As SSH.SFTPStream = sftp.Get("/home/bob/desktop/file.txt")
   Dim upload As SSH.SFTPStream = sftp.Put("/home/bob/desktop/file2.txt")
 ```
+
+## See also
+* [SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue) class
