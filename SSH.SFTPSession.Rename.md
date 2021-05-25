@@ -1,6 +1,6 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).Rename
 
-## Method Signature
+## Method Signatures
 ```vbnet
       Sub Rename(SourceName As String, DestinationName As String, Overwrite As Boolean = False)
  Function Rename(SourceName As String, DestinationName As String, Overwrite As Boolean = False) As String
