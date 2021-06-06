@@ -21,6 +21,8 @@
     * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
     * [TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener)
 
+***
+
 * [Examples](https://github.com/charonn0/RB-libssh2/wiki/Examples)
   * [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH-Examples)
     * [Establishing a connection](https://github.com/charonn0/RB-libssh2/wiki/SSH-Examples#creating-a-session-and-establishing-a-connection)
