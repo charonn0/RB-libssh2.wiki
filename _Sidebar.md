@@ -23,6 +23,9 @@
 
 * [Examples](https://github.com/charonn0/RB-libssh2/wiki/Examples)
   * [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH-Examples)
+    * [Establishing a connection](https://github.com/charonn0/RB-libssh2/wiki/SSH-Examples#creating-a-session-and-establishing-a-connection)
+    * [Checking the server's fingerprint](https://github.com/charonn0/RB-libssh2/wiki/SSH-Examples#checking-the-servers-fingerprint)
+    * [Authenticating to the server](https://github.com/charonn0/RB-libssh2/wiki/SSH-Examples#authenticating-to-the-server)
     * [Execute a command line](https://github.com/charonn0/RB-libssh2/wiki/Process-Start-Example)
   * [SFTP](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples)
     * [Download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#download)
