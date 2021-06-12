@@ -66,7 +66,7 @@ A more secure authentication method is using a public key. In this method the us
   If Not session.SendCredentials("myUsername", pubKey, privKey, "privKeyPassword") Then MsgBox("Username/key rejected!")
 ```
 
-A modified version of the public key method is the [agent-mediated](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent) method. In this method, a key management service running on the local system (the "agent") controls access to the private half of the user's key and authenticates to servers on behalf of other applications on the system. In this method the client (your app) never even sees the user's keys.
+A modified version of the public key method is the [agent-mediated](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent) method. In this method, a key management service running on the local system (the "agent") controls access to the private half of the user's key and authenticates to servers on behalf of other applications on the system. In this method the client (your app) never sees the user's keys.
 
 ```xojo
   Dim agent As New SSH.Agent(session)
