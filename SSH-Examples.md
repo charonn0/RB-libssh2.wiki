@@ -84,7 +84,7 @@ A modified version of the public key method is the [agent-mediated](https://gith
 
 ### SSH session established
 
-You have now created a new SSH session and successfully authenticated to a server, and hopefully you checked its fingerprint to be sure it's the server you are expecting. Using the session object you can create other objects, such as [Channels](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel), [SFTPSessions](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession), [TCPTunnels](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel), etc. that will all efficiently share the single connection owned and secured by the session.
+You have now created a new SSH session and successfully authenticated to a server, and hopefully you checked its fingerprint to be sure it's the server you are expecting. You can use the session object to create other objects, such as [Channels](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel), [SFTPSessions](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession), [TCPTunnels](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel), etc. which will all efficiently share the single connection owned and secured by the session.
 
 ## See also
 * [SSH.Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.Connect) convenience method
