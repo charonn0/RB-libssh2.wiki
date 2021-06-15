@@ -27,7 +27,7 @@ This class represents a single SCP transfer within the SSH Session. It implement
 * [ReadBuffer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadBuffer)
 * [ReadError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ReadError)
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Write)
-* [WriteBuffer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteBuffer)
+* [WriteBuffer](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.WriteBuffer)
 * [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteError)
 
 ## Properties
