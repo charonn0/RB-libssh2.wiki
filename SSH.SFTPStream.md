@@ -30,6 +30,7 @@ You will generally not create your own instances of this class. Instead use the 
 * [IsReadable As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.IsReadable)
 * [IsWriteable As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.IsWriteable)
 * [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.LastError)
+* [LastErrorName As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.LastErrorName)
 * [Length As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Length)
 * [Mode As Permissions](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Mode)
 * [ModifyTime As Date](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.ModifyTime)
