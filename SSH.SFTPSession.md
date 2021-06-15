@@ -20,6 +20,7 @@ The `WorkingDirectory` will be initialized to `/home/username/` if such a direct
 * [CreateStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.CreateStream)
 * [CreateSymbolicLink](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.CreateSymbolicLink)
 * [Get](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Get)
+* [IsDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.IsDirectory)
 * [IsSymbolicLink](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.IsSymbolicLink)
 * [ListDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.ListDirectory)
 * [MakeDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.MakeDirectory)
