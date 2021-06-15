@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Returns the exit status of the program executed on the server by the [ProcessStart](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ProcessStart) method. Note that the exit status may not be available if the remote end has not yet set its status to closed. Call `Close()` to set the *local* status to closed, and then `WaitClose()` to wait for the server to change its status too.
+Gets the exit status of the program executed on the server by the [ProcessStart](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.ProcessStart) method. Note that the exit status may not be available if the remote end has not yet set its status to closed. Call `Close()` to set the *local* status to closed, and then `WaitClose()` to wait for the server to change its status too.
 
 
 ## See also
