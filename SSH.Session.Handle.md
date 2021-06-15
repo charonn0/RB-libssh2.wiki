@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the handle of the Session.
+The internal handle reference of the session.
