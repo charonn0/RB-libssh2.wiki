@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Gets the public half of the key pair.
+Returns the public key associated with this identity.
