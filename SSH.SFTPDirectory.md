@@ -15,6 +15,7 @@ If the `SuppressVirtualEntries` property is set to `True` and the directory is e
 ## Methods
 * [Close](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Close)
 * [Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Constructor)
+* [Count](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Count)
 * [OpenFile](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.OpenFile)
 * [OpenSubdirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.OpenSubdirectory)
 * [ReadNextEntry](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.ReadNextEntry)
