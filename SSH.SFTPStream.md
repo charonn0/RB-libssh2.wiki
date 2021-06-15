@@ -38,6 +38,7 @@ You will generally not create your own instances of this class. Instead use the 
 * [Parent As SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Parent)
 * [Position As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Position)
 * [Session As SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession)
+* [Type As SFTPEntryType](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Type)
 
 ## See also
 * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
