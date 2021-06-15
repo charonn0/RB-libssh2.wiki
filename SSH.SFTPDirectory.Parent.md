@@ -5,8 +5,5 @@
  Dim Parent As SSH.SFTPDirectory
 ```
 
-## Return value
-A new `SFTPDirectory` representing the parent of the current directory, or `Nil` on error.
-
 ## Remarks
-Open the parent directory for listing.
+Getter opens the parent directory for listing. Setter moves this directory to a new parent.
