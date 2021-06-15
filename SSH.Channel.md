@@ -36,8 +36,6 @@ This class represents a single channel within the SSH Session. It implements the
 * [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteError)
 
 ## Properties
-* [~~BytesAvailable As UInt32~~](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesAvailable)
-* [~~BytesLeft As UInt32~~](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesLeft)
 * [BytesReadable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesReadable)
 * [BytesWriteable As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.BytesWriteable)
 * [DataMode As ExtendedDataMode](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.DataMode)
@@ -51,10 +49,7 @@ This class represents a single channel within the SSH Session. It implements the
 * [WriteWindow As UInt32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.WriteWindow)
 
 ## Shared methods
-* [~~CreateSCP~~](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.CreateSCP)
-* [~~CreateTunnel~~](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.CreateTunnel)
 * [Open](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Open)
-* [~~OpenSCP~~](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.OpenSCP)
 
 ## See also
 * [SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream)
