@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the handle of the channel.
+The internal handle reference of the object.
