@@ -13,3 +13,6 @@
 
 ## Remarks
 Sets various options for the session.
+
+## See also
+* [libssh2_session_flag](https://www.libssh2.org/libssh2_session_flag.html) in the libssh2 documentation.
