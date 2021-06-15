@@ -75,11 +75,11 @@ This example creates a new session, connects to the remote server, verifies or a
 ## Properties
 * [Blocking As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Blocking)
 * [Descriptor As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Descriptor)
+* [Handle As Ptr](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Handle)
 * [HostKey As MemoryBlock](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.HostKey)
 * [HostKeyType As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.HostKeyType)
 * [IsAuthenticated As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.IsAuthenticated)
 * [IsConnected As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.IsConnected)
-* [Handle As Ptr](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Handle)
 * [KeepAlivePeriod As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.KeepAlivePeriod)
 * [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.LastError)
 * [LastErrorMsg As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.LastErrorMsg)
