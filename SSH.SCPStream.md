@@ -37,6 +37,7 @@ This class represents a single SCP transfer within the SSH Session. It implement
 * [IsOpen As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.IsOpen)
 * [LastError As Int32](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError)
 * [Length As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Length)
+* [Mode As Permissions](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Mode)
 * [Position As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream.Position)
 * [Session As SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Session)
 
