@@ -88,4 +88,5 @@ This example creates a new session, connects to the remote server, verifies or a
 * [RemotePort As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.RemotePort)
 * [Timeout As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Timeout)
 * [UseCompression As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.UseCompression)
+* [Username As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Username)
 * [Verbose As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Verbose)
