@@ -9,7 +9,7 @@ Enum ExtendedDataMode
 ```
 
 ## Remarks
-Used in the [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel) class to indicate how extended data streams should be handled. "Extended data streams" are all streams other than the first stream (StreamID=0), such as the `stdout` stream (StreamID=1).
+Used in the [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel) class to indicate how extended data streams should be handled. "Extended data streams" are all streams other than the first stream (StreamID=0), such as the `stderr` stream (StreamID=1).
 
 In "Normal" mode (the default), each stream is kept separate and can be read from by specifying the appropriate `StreamID` to `Channel.Read`.
 
