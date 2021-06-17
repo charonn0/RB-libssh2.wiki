@@ -1,4 +1,4 @@
-## Secure Shell Protocol version 2
+## Secure Shell version 2
 Secure Shell (SSH) version 2 is a protocol for secure remote login and other services over an insecure network. It is described in RFC memos [4250 _Protocol Assigned Numbers_](https://tools.ietf.org/html/rfc4250), [4251 _Protocol Architecture_](https://tools.ietf.org/html/rfc4251), [4252 _Authentication Protocol_](https://tools.ietf.org/html/rfc4252), [4253 _Transport Layer Protocol_](https://tools.ietf.org/html/rfc4253), and [4254 _Connection Protocol_](https://tools.ietf.org/html/rfc4254).
 
 
