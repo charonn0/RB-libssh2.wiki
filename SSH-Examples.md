@@ -60,9 +60,10 @@ The simplest (and least secure) is password authentication.
   If Not session.SendCredentials("myUsername", "mySeekritPassword") Then MsgBox("Username/password rejected!")
 ```
 
-A more secure authentication method is using a public key. In this method the user proves their identity by proving they posess the private half of a digital signature keypair. The private key (and associated public key) may be provided as files or from memory.
+A more secure method is "public key" authentication. In this method the user proves their identity by proving they possess the private half of a digital signature keypair. The private key (and associated public key) may be provided as files or from memory. 
 
 ```xojo
+  ' pubKey and privKey could be FolderItems or MemoryBlocks
   If Not session.SendCredentials("myUsername", pubKey, privKey, "privKeyPassword") Then MsgBox("Username/key rejected!")
 ```
 
