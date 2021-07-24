@@ -24,4 +24,7 @@
 An instance of [SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).
 
 ## Remarks
-This convenience method opens an SSH channel to the remote server. 
+This convenience method opens a generic SSH channel to the remote server.
+
+## See also
+* [Channel.Open](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Open) method
