@@ -26,5 +26,20 @@ An instance of [SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Cha
 ## Remarks
 This convenience method opens a generic SSH channel to the remote server.
 
+## Example
+This example starts a command ("uptime") on the remote machine and reads from its StdOut stream: 
+
+```xojo
+  Dim sh As SSH.Channel = SSH.OpenChannel("ssh://user:password@public.example.com/")
+  Call sh.Execute("uptime")
+  Dim result As String
+  Do Until sh.EOF
+    If sh.PollReadable() Then
+      result = result + sh.Read(sh.BytesReadable, 0)
+    End If
+  Loop
+  sh.Close
+```
+
 ## See also
 * [Channel.Open](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Open) method
