@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).KnownHosts
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class KnownHosts
 ```
 
@@ -28,7 +28,7 @@ This class represents a list of known SSH servers.
 ## Example
 This example connects to the remote server and then compares its fingerprint to a list of known hosts loaded from the user's home folder.
 
-```vbnet
+```xojo
   Dim session As New SSH.Session()
   If Not session.Connect("ssh.example.com", 22) Then MsgBox("Unable to connect!")
   

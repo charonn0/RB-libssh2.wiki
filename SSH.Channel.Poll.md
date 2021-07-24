@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).Poll
 
 ## Method Signature
-```vbnet
+```xojo
  Function Poll(Timeout As Integer = 1000, EventMask As Integer = -1) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts).Save
 
 ## Method Signature
-```vbnet
+```xojo
  Sub Save(KnownHostsFile As FolderItem)
 ```
 

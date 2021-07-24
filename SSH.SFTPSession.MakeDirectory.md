@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).MakeDirectory
 
 ## Method Signature
-```vbnet
+```xojo
  Sub MakeDirectory(DirectoryName As String, Mode As Integer = &o744)
 ```
 

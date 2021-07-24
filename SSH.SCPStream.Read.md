@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream).Read
 
 ## Method Signature
-```vbnet
+```xojo
  Function Read(Count As Integer, StreamID As Integer, encoding As TextEncoding = Nil) As String
 ```
 

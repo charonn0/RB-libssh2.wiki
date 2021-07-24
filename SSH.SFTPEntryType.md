@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SFTPEntryType
 
 ## Enumeration
-```vbnet
+```xojo
 Enum SFTPEntryType
   File
   Directory

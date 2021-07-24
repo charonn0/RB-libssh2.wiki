@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream).ReadError
 
 ## Method Signatures
-```vbnet
+```xojo
  Function ReadError() As Boolean Implements Readable.ReadError
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).Version
 
 ## Method signature
-```vbnet
+```xojo
  Protected Function Version() As String
 ```
 

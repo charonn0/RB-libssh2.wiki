@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).ExtendedDataMode
 
 ## Enumeration
-```vbnet
+```xojo
 Enum ExtendedDataMode
   Normal
   Ignore

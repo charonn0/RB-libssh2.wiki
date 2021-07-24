@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SSHException
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class SSHException
  Inherits RuntimeException
 ```

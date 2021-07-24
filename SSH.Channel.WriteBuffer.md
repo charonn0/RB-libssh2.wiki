@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).WriteBuffer
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub WriteBuffer(Data As MemoryBlock, StreamID As Integer)
 ```
 

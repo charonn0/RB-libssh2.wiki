@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream).WriteError
 
 ## Method Signatures
-```vbnet
+```xojo
  Function WriteError() As Boolean Implements Writeable.WriteError
 ```
 

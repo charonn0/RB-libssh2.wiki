@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent).GetIdentity
 
 ## Method Signature
-```vbnet
+```xojo
  Function GetIdentity(Index As Integer) As SSH.AgentKey
 ```
 

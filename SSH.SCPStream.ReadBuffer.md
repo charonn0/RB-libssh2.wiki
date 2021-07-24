@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream).ReadBuffer
 
 ## Method Signature
-```vbnet
+```xojo
  Function ReadBuffer(Count As Integer, StreamID As Integer) As MemoryBlock
 ```
 

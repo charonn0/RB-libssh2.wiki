@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).AlgorithmType
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum AlgorithmType
   KeyExchange=0
   PublicKey=1

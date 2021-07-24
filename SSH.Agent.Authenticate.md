@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent).Authenticate
 
 ## Method Signature
-```vbnet
+```xojo
  Function Authenticate(Username As String, KeyIndex As Integer) As Boolean
 ```
 

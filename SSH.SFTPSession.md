@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SFTPSession
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class SFTPSession
 ```
 
@@ -43,7 +43,7 @@ The `WorkingDirectory` will be initialized to `/home/username/` if such a direct
 ## Example
 This example opens an SFTP session and then creates a directory listing, a download, and an upload over it.
 
-```vbnet
+```xojo
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   Dim sftp As New SSH.SFTPSession(session)
   Dim listing As SSH.SFTPDirectory = sftp.ListDirectory("/home/bob/desktop/")

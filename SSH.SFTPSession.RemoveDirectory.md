@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).RemoveDirectory
 
 ## Method Signature
-```vbnet
+```xojo
  Sub RemoveDirectory(DirectoryName As String, Recursive As Boolean = False)
 ```
 

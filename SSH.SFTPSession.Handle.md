@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).Handle
 
 ## Property declaration
-```vbnet
+```xojo
  Dim Handle As Ptr
 ```
 

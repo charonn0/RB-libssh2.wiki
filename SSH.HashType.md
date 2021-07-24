@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).HashType
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum HashType
   MD5=1
   SHA1=2

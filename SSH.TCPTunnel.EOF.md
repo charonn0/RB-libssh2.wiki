@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).EOF
 
 ## Method Signature
-```vbnet
+```xojo
  Function EOF() As Boolean Implements Readable.EOF
 ```
 

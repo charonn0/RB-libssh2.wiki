@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent).Connect
 
 ## Method Signature
-```vbnet
+```xojo
  Function Connect() As Boolean
 ```
 

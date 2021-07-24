@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).Disconnected
 
 ## Event Signature
-```vbnet
+```xojo
  Event Sub Disconnected(Reason As SSH.DisconnectReason, Message As String, Language As String)
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).IsDownload
 
 ## Method signatures
-```vbnet
+```xojo
  Function IsDownload(Stream As BinaryStream) As Boolean
  Function IsDownload(Stream As SSH.SFTPStream) As Boolean
 ```

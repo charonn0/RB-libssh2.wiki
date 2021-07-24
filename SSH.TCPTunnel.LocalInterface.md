@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).LocalInterface
 
 ## Property declaration
-```vbnet
+```xojo
  Dim LocalInterface As NetworkInterface
 ```
 

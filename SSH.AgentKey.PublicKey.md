@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[AgentKey](https://github.com/charonn0/RB-libssh2/wiki/SSH.AgentKey).PublicKey
 
 ## Property declaration
-```vbnet
+```xojo
  Dim PublicKey As MemoryBlock
 ```
 

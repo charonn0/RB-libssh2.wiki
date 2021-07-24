@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[AgentKey](https://github.com/charonn0/RB-libssh2/wiki/SSH.AgentKey).Owner
 
 ## Property declaration
-```vbnet
+```xojo
  Dim Owner As SSH.Agent
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream).Flush
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub Flush() Implements Writeable.Flush
 ```
 

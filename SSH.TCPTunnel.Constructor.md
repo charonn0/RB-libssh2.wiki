@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).Constructor
 
 ## Method Signature
-```vbnet
+```xojo
  Sub Constructor(Session As SSH.Session)
 ```
 

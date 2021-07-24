@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).CurrentAccessTime
 
 ## Property declaration
-```vbnet
+```xojo
  Dim CurrentAccessTime As Date
 ```
 

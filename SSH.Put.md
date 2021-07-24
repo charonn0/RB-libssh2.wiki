@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).Put
 
 ## Method signature
-```vbnet
+```xojo
  Protected Function Put(Optional Session As SSH.Session, URL As String, Length As UInt32 = 0, Overwrite As Boolean = False) As SSH.SSHStream
 ```
 
@@ -22,7 +22,7 @@ This convenience method prepares an upload using SFTP or SCP (specified in the U
 ## Example
 This example specifies everything in the URL
 
-```vbnet
+```xojo
   Dim writer As SSHStream = SSH.Put("sftp://username:password@ssh.example.com:2222/pub/file.zip")
   Dim reader As BinaryStream = BinaryStream.Open(SpecialFolder.Desktop.Child("file.zip"))
   Do Until reader.EOF
@@ -34,7 +34,7 @@ This example specifies everything in the URL
 
 This example uses an existing session.
 
-```vbnet
+```xojo
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 2222, "username", "password")
   Dim writer As SSHStream = SSH.Put(session, "sftp:///pub/file.zip") ' Note the triple /
   Dim reader As BinaryStream = BinaryStream.Open(SpecialFolder.Desktop.Child("file.zip"))

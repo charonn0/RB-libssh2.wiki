@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SFTPStream
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class SFTPStream
  Implements SSHStream
 ```

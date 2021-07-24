@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts).DeleteHost
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub DeleteHost(ActiveSession As SSH.Session)
  Sub DeleteHost(Index As Integer)
 ```

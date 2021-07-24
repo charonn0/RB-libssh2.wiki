@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream).Write
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub Write(text As String, StreamID As Integer)
 ```
 

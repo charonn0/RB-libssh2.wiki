@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[AgentKey](https://github.com/charonn0/RB-libssh2/wiki/SSH.AgentKey).Comment
 
 ## Property declaration
-```vbnet
+```xojo
  Dim Comment As String
 ```
 

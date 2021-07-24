@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).DebugMessage
 
 ## Event Signature
-```vbnet
+```xojo
  Event Sub DebugMessage(AlwaysDisplay As Boolean, Message As String, Language As String)
 ```
 

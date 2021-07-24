@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).CreateSymbolicLink
 
 ## Method Signature
-```vbnet
+```xojo
  Function CreateSymbolicLink(Path As String, Link As String) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).X11Open
 
 ## Event Signature
-```vbnet
+```xojo
  Event Sub X11Open(Channel As SSH.Channel, Host As String, Port As Integer)
 ```
 

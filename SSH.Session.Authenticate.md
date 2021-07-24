@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).Authenticate
 
 ## Event Signature
-```vbnet
+```xojo
  Event Function Authenticate(Name As String, Instruction As String, Prompt As String, ByRef Response As String) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).ReadNextEntry
 
 ## Method Signature
-```vbnet
+```xojo
  Function ReadNextEntry() As Boolean
 ```
 

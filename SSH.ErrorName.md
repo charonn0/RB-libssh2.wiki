@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).ErrorName
 
 ## Method signature
-```vbnet
+```xojo
  Protected Function ErrorName(ErrorNumber As Integer) As String
 ```
 

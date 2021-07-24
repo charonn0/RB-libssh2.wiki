@@ -1,7 +1,7 @@
 # SSH
 
 ## Module declaration
-```vbnet
+```xojo
  Protected Module SSH
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).Write
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub Write(text As String)
 ```
 

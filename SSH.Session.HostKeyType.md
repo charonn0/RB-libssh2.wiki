@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).HostKeyType
 
 ## Property declaration
-```vbnet
+```xojo
  Dim HostKeyType As Integer
 ```
 

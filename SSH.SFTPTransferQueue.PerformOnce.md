@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).PerformOnce
 
 ## Method signature
-```vbnet
+```xojo
  Function PerformOnce() As Boolean
 ```
 

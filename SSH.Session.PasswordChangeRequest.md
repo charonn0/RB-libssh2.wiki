@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).PasswordChangeRequest
 
 ## Event Signature
-```vbnet
+```xojo
  Event Function PasswordChangeRequest(ByRef NewPassword As String) As Boolean
 ```
 

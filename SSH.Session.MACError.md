@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).MACError
 
 ## Event Signature
-```vbnet
+```xojo
  Event Function MACError(Packet As MemoryBlock, PacketLength As Integer) As Boolean
 ```
 

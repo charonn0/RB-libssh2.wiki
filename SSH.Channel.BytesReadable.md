@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).BytesReadable
 
 ## Property declaration
-```vbnet
+```xojo
  Dim BytesReadable As UInt32
 ```
 

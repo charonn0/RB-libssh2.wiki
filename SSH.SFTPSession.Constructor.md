@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).Constructor
 
 ## Method Signature
-```vbnet
+```xojo
  Sub Constructor(Session As SSH.Session)
 ```
 

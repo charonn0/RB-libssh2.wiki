@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener).Poll
 
 ## Method signature
-```vbnet
+```xojo
  Sub Poll(Timeout As Integer = 1000)
 ```
 

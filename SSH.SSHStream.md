@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SSHStream
 
 ## Interface declaration
-```vbnet
+```xojo
  Global Interface SSHStream
  Aggregates Readable, Writeable
 ```

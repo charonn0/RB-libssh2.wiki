@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).PathExists
 
 ## Method Signature
-```vbnet
+```xojo
  Function PathExists(Path As String) As Boolean
 ```
 

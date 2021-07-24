@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream).Position
 
 ## Property declaration
-```vbnet
+```xojo
  Dim Position As UInt64
 ```
 

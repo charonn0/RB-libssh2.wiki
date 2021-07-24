@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).Agent
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class Agent
 ```
 
@@ -11,7 +11,7 @@ This class communicates with an authentication agent service running on the loca
 ## Example
 This example demonstrates how to use the `Agent` class to log on to a remote server.
 
-```vbnet
+```xojo
   Dim session As New SSH.Session
   If Not session.Connect("ssh.example.com", 22) Then MsgBox("Can't connect!")
   Dim agent As New SSH.Agent(session)

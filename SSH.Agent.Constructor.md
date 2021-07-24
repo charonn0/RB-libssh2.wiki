@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent).Constructor
 
 ## Method Signature
-```vbnet
+```xojo
  Sub Constructor(Session As SSH.Session)
 ```
 

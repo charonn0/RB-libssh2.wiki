@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).Read
 
 ## Method Signatures
-```vbnet
+```xojo
  Function Read(Count As Integer, StreamID As Integer, encoding As TextEncoding = Nil) As String
  Private Function Read(Count As Integer, encoding As TextEncoding = Nil) As String Implements Readable.Read
 ```

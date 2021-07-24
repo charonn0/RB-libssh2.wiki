@@ -4,7 +4,7 @@ SFTP is a file transfer protocol designed as an extension of the SSH2 protocol. 
 ### Download
 This example downloads a file over SFTP. For extended features like reading file metadata refer to the [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) class:
 
-```vbnet
+```xojo
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
   Dim sftp As New SSH.SFTPSession(session)
   Dim reader As SSHStream = sftp.Get("file.txt")
@@ -21,7 +21,7 @@ This example downloads a file over SFTP. For extended features like reading file
 ### Upload
 This example uploads a file over SFTP. For extended features like appending to an existing file refer to the [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) class:
 
-```vbnet
+```xojo
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
   Dim sftp As New SSH.SFTPSession(session)
   Dim writer As SSHStream = sftp.Put("file.txt")
@@ -38,7 +38,7 @@ This example uploads a file over SFTP. For extended features like appending to a
 ### List directory
 This example uses the [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory) class to get the names of files/subdirectories in a remote directory using SFTP:
 
-```vbnet
+```xojo
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
   Dim sftp As New SSH.SFTPSession(session)
   Dim names() As String
@@ -54,7 +54,7 @@ This example uses the [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wik
 ### Recursive download
 This example uses the [SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue) class to manage simultaneous downloads while recursively downloading a remote directory tree.
 
-```vbnet
+```xojo
 Sub DownloadDirectory(Session As SSH.SFTPSession, Queue As SSH.SFTPTransferQueue, DirectoryPath As String, LocalDirectory As FolderItem, Optional RelativeRoot As String)
   ' normalize the DirectoryPath
   If Right(DirectoryPath, 1) <> "/" Then DirectoryPath = DirectoryPath + "/"
@@ -112,7 +112,7 @@ End Sub
 ```
 
 Usage example:
-```vbnet
+```xojo
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
   Dim sftp As New SSH.SFTPSession(session)
   Dim queue As New SSH.SFTPTransferQueue
@@ -123,7 +123,7 @@ Usage example:
 ### Recursive upload
 This example uses the [SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue) class to manage simultaneous uploads while recursively uploading a local directory tree.
 
-```vbnet
+```xojo
 Sub UploadDirectory(Session As SSH.SFTPSession, Queue As SSH.SFTPTransferQueue, DirectoryPath As String, LocalDirectory As FolderItem)
   ' Normalize the DirectoryPath and create the remote directory if needed
   If Right(DirectoryPath, 1) <> "/" Then DirectoryPath = DirectoryPath + "/"
@@ -165,7 +165,7 @@ End Sub
 ```
 
 Usage example:
-```vbnet
+```xojo
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
   Dim sftp As New SSH.SFTPSession(session)
   Dim queue As New SSH.SFTPTransferQueue

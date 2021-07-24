@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts).Key
 
 ## Method Signature
-```vbnet
+```xojo
  Function Key(Index As Integer) As MemoryBlock
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts).Constructor
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub Constructor(Session As SSH.Session)
  Sub Constructor(Session As SSH.Session, KnownHostsFile As FolderItem)
 ```

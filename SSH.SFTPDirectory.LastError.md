@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).LastError
 
 ## Property declaration
-```vbnet
+```xojo
  Dim LastError As Int32
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).RemoteAddress
 
 ## Property declaration
-```vbnet
+```xojo
  Dim RemoteAddress As String
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SFTPDirectory
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class SFTPDirectory
 ```
 
@@ -40,7 +40,7 @@ If the `SuppressVirtualEntries` property is set to `True` and the directory is e
 
 ## Example
 This example is a console application that prints a file listing for a remote directory.
-```vbnet
+```xojo
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   If Not session.IsAuthenticated Then
     Print(session.LastErrorMsg)

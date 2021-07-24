@@ -20,7 +20,7 @@ This example demonstrates how to use a single `SSH.Session` instance to conduct 
 
 For the sake of clarity, most operations which can fail are assumed to have succeeded.
 
-```vbnet
+```xojo
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   Dim sftp As New SSH.SFTPSession(session)
   sftp.MakeDirectory("somefolder") ' resolves to ~/somefolder/

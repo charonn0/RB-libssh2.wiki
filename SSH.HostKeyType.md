@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).HostKeyType
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum HostKeyType
   RSA=1
   DSS=2

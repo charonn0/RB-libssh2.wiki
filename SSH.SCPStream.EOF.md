@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream).EOF
 
 ## Method Signature
-```vbnet
+```xojo
  Function EOF() As Boolean Implements Readable.EOF
 ```
 ## Return value

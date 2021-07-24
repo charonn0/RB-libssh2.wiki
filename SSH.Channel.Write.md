@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).Write
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub Write(text As String, StreamID As Integer)
  Private Sub Write(text As String) Implements Writeable.Write
 ```

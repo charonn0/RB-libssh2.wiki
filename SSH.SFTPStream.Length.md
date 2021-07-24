@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).Length
 
 ## Property declaration
-```vbnet
+```xojo
  Dim Length As UInt64
 ```
 

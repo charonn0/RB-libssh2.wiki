@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).Write
 
 ## Method signature
-```vbnet
+```xojo
  Sub Write(text As String)
 ```
 

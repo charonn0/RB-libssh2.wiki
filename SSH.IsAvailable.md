@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).IsAvailable
 
 ## Method signature
-```vbnet
+```xojo
  Protected Function IsAvailable() As Boolean
 ```
 

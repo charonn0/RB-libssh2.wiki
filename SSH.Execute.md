@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).Execute
 
 ## Method signature
-```vbnet
+```xojo
  Protected Function Execute(Optional Session As SSH.Session, Command As String) As SSH.SSHStream
 ```
 

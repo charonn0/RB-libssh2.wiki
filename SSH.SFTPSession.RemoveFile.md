@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).RemoveFile
 
 ## Method Signature
-```vbnet
+```xojo
  Sub RemoveFile(FileName As String)
 ```
 
