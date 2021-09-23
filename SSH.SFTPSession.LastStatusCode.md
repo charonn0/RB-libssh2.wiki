@@ -6,8 +6,7 @@
 ```
 
 ## Return value
-Returns the most recent SFTP status code. If `SFTPSession.LastError` or `SFTPStream.LastError` is `LIBSSH2_ERROR_SFTP_PROTOCOL`(-31) then the last status code is usually informative.
+If [SFTPSession.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError), [SFTPStream.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.LastError), or [SFTPDirectory.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.LastError) is `LIBSSH2_ERROR_SFTP_PROTOCOL`(-31) then the last status code will be one of the `LIBSSH2_FX_*` constants (e.g. `LIBSSH2_FX_PERMISSION_DENIED`.)
 
 ## See also
-* [SFTPSession.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError)
 * [SFTPSession.LastStatusName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusName)
