@@ -24,10 +24,10 @@
 
 ## Return value
 ### `Put(String, Boolean, Integer)`
-Returns an object that implements the SSHStream interface, from which the downloaded data can be read.
+On success, returns an object that implements the SSHStream interface, from which the downloaded data can be read. On error returns `Nil`; check [STFPSession.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError) for error details.
 
 ### `Put(String, Readable, Boolean, Integer)`
-Returns `True` if the file was uploaded successfully.
+Returns `True` if the file was uploaded successfully. Check [STFPSession.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError) for error details if this method returns `False`.
 
 ## Remarks
 Uploads the file to the server using SFTP.
