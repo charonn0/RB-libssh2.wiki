@@ -6,8 +6,4 @@
 ```
 
 ## Return value
-Returns the most recent libssh2 error code for the SFTPSession. Not to be confused with the last SFTP status code.
-
-## See also
-* [SFTPSession.LastStatusCode](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusCode)
-* [SFTPSession.LastStatusName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusName)
+Returns the most recent libssh2 error code for the SFTPSession. If this is `LIBSSH2_ERROR_SFTP_PROTOCOL`(-31) then [SFTPSession.LastStatusCode](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusCode) will contain the SFTP error code.
