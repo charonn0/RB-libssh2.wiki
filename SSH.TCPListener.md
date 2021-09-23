@@ -42,7 +42,7 @@ Inherits ConsoleApplication
   Dim data As String = Connection.Read(Connection.BytesReadable)
   Connection.Write(data)
   Connection.Close
-End Sub
+ End Sub
 
 End Class
 ```
