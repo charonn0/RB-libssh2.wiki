@@ -30,4 +30,6 @@ On success, returns an object that implements the SSHStream interface, from whic
 Returns `True` if the file was uploaded successfully. Check [STFPSession.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError) for error details if this method returns `False`.
 
 ## Remarks
-Uploads the file to the server using SFTP.
+Uploads the file to the server using SFTP. 
+
+If the file already exists on the server and `Overwrite=False` then the operation will fail and [SFTPSession.LastStatusCode](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastStatusCode) will be `LIBSSH2_FX_FILE_ALREADY_EXISTS`(`11`). To append data to an existing file use the [SFTPSession.Append](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.Append) method.
