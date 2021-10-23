@@ -17,3 +17,6 @@ This example starts a command on the remote machine and reads from its StdOut st
   Loop
   sh.Close()
 ```
+
+## See also
+* [Examples#Putting it all together](https://github.com/charonn0/RB-libssh2/wiki/Examples#putting-it-all-together)
