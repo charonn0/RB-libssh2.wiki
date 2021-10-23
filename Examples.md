@@ -16,7 +16,7 @@
   * [Upload](https://github.com/charonn0/RB-libssh2/wiki/SCP-Examples#upload)
 
 ## Putting it all together
-This example demonstrates how to use a single `SSH.Session` instance to conduct several different kinds of operations. It uploads a file (`file.zip`) to a Unix-like server, extracts it, runs an `install.sh` script as root, and then deletes all the files and folders created during the install. 
+This example demonstrates how to use a single `SSH.Session` instance to conduct several different kinds of operations. It uploads a file (`file.zip`) to a Unix-like server, extracts it, runs an `install.sh` script as root, and then deletes all the temporary files and folders it created during the install. 
 
 For the sake of clarity, most operations which can fail are assumed to have succeeded.
 
