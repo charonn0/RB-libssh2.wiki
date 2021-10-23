@@ -15,5 +15,5 @@ This example starts a command on the remote machine and reads from its StdOut st
       sh.Write("y" + EndOfLine.Unix, 0) ' emulate the 'yes' command
     End If
   Loop
-  sh.Close
+  sh.Close()
 ```
