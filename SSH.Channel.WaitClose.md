@@ -6,7 +6,16 @@
 ```
 
 ## Remarks
-This method enters a temporary blocking state until the remote host closes the channel or until an error occurs. If the server is still sending data then this method will return once the receive buffer is full and the [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError) code will be `LIBSSH2_ERROR_CHANNEL_WINDOW_FULL`(-47), in which case you need to [Read()](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read) from the channel before calling this method again.
+Enter a temporary blocking state until one of the following conditions is met: 
+* The remote host sends the SSH "channel closed" message, indicating the channel is now closed on its end.
+* The receive buffer is full.
+* An error occurs.
+
+If the "channel closed" message was received then [LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError) will be zero when this method returns.
+
+If the receive buffer is full then `LastError` will be `LIBSSH2_ERROR_CHANNEL_WINDOW_FULL`(-47) when this method returns, in which case you need to [Read()](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read) from the channel before calling this method again.
+
+Any other value of `LastError` when this method returns indicates a fatal error.
 
 This method is typically called after calling `Close()` in order to examine the exit status of the command or program being executed.
 
