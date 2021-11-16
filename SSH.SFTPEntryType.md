@@ -2,7 +2,7 @@
 
 ## Enumeration
 ```xojo
-Enum SFTPEntryType
+Protected Enum SFTPEntryType
   File
   Directory
   Symlink
