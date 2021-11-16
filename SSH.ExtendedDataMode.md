@@ -2,7 +2,7 @@
 
 ## Enumeration
 ```xojo
-Enum ExtendedDataMode
+Protected Enum ExtendedDataMode
   Normal
   Ignore
   Merge
