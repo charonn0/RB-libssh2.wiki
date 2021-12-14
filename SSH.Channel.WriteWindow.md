@@ -1,8 +1,8 @@
-# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).ReadWindow
+# [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).WriteWindow
 
 ## Property declaration
 ```xojo
- Dim ReadWindow As UInt32
+ Dim WriteWindow As UInt32
 ```
 
 ## Remarks
