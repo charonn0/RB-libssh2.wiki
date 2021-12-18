@@ -18,3 +18,9 @@ The version that returns a string will return the normalized `DestinationName` o
 
 ## Remarks
 Renames the specified file on the remote server using SFTP. Check [SFTPSession.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError) to determine whether the rename operation succeeded.
+
+## See also
+* [SFTPDirectory.FullPath](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.FullPath)
+* [SFTPDirectory.Name](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.Name)
+* [SFTPStream.FullPath](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.FullPath)
+* [SFTPStream.Name](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Name)
