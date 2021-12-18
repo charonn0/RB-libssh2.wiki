@@ -11,7 +11,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |`DirectoryName`|String|Optional. The name of the subdirectory to be listed. If not specified then the [CurrentName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.CurrentName) property is used.|
-|`TruePath`|Boolean|Optional. If `True` and the `FileName` refers to a symlink, then target file is opened directly using its true path rather than the link's path.|
+|`TruePath`|Boolean|Optional. If `True` and the `DirectoryName` refers to a symlink, then target directory is opened directly using its true path rather than the link's path.|
 
 ### `OpenSubdirectory(Integer)`
 |Name|Type|Comment|
