@@ -17,7 +17,13 @@
 The version that returns a string will return the normalized `DestinationName` on success, and the normalized `SourceName` on error. 
 
 ## Remarks
-Renames the specified file on the remote server using SFTP. Check [SFTPSession.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError) to determine whether the rename operation succeeded.
+Renames the specified file or directory on the remote server using SFTP. Check [SFTPSession.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession.LastError) to determine whether the rename operation succeeded.
+
+### Path normalization
+A "normalized" path is one that has been transformed to comply with SFTP's conventions, for example by prepending the `WorkingDirectory` string if the original input appears to be a relative path. 
+
+The normalized `DestinationName` may be used in subsequent operations to refer to the renamed file. The normalized `SourceName` is the literal string value of the path as it was sent over the wire, which may be useful in case of error.
+
 
 ## See also
 * [SFTPDirectory.FullPath](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.FullPath)
