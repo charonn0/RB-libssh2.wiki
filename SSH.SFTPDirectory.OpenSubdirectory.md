@@ -19,7 +19,7 @@
 |`Index`|Integer|The index in the current directory of the subdirectory to be listed.|
 
 ## Return value
-A new `SFTPDirectory` representing the subdirectory, or `Nil` on error.
+A new `SFTPDirectory` representing the subdirectory, or `Nil` on error. Check [SFTPDirectory.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.LastError) for details if this method returns `Nil`.
 
 ## Remarks
 Open a subdirectory for listing.
