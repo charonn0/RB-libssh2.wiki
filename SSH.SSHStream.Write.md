@@ -1,6 +1,6 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream).Write
 
-## Method Signatures
+## Method Signature
 ```xojo
  Sub Write(text As String) Implements Writeable.Write
 ```
