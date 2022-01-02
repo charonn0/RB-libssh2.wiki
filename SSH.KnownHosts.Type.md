@@ -12,9 +12,7 @@
 
 
 ## Remarks
-Returns a bitmask that specifies format and info about the data passed to this function. 
-
-The bitmask contains one of each of the following:
+Returns a bitmask containing one of each of the following:
 
 * `LIBSSH2_KNOWNHOST_TYPE_PLAIN`, `LIBSSH2_KNOWNHOST_TYPE_SHA1` or `LIBSSH2_KNOWNHOST_TYPE_CUSTOM` to indicate how the host name is encoded.
 * `LIBSSH2_KNOWNHOST_KEYENC_RAW` or `LIBSSH2_KNOWNHOST_KEYENC_BASE64` to indicate how the key is encoded.
