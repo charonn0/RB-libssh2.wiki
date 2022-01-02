@@ -19,6 +19,7 @@ This class represents a list of known SSH servers.
 * [Name](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Name)
 * [Save](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Save)
 * [StringValue](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.StringValue)
+* [Type](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Type)
 
 ## Properties
 * [Handle As Ptr](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Handle)
