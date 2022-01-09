@@ -3,13 +3,14 @@
 ## Method Signature
 ```xojo
  Function Read(Count As Integer, StreamID As Integer, encoding As TextEncoding = Nil) As String
+ Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |`Count`|Integer|The number of bytes to read.|
-|`StreamID`|Integer|Ignored. Exists because the overridden superclass method has it.|
+|`StreamID`|Integer|Optional/Ignored. Exists because the overridden superclass method has it.|
 |`Encoding`|`TextEncoding`|The TextEncoding of the data being read.|
 
 ## Return value
