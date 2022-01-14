@@ -18,9 +18,9 @@ This represents a binary data stream over SSH. If the stream is the input/output
 * [Write](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.Write)
 * [WriteError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.WriteError)
 
-## Properties
-* [Length](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.Length)
-* [Position](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.Position)
+## (Pseudo) Properties
+* [Length As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.Length)
+* [Position As UInt64](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream.Position)
 
 ## Implemented by
 * [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel)
