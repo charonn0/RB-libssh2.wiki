@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`Hosts`|KnownHosts|The list of known hosts to check.|
+|`Hosts`|[KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts)|The list of known hosts to check.|
 |`AddHost`|Boolean|If True, the session will be added to the list.|
 
 ## Return value
