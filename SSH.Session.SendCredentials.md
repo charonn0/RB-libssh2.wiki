@@ -2,7 +2,6 @@
 
 ## Method Signatures
 ```xojo
- Function SendCredentials(Username As String) As Boolean
  Function SendCredentials(Username As String, PublicKey As FolderItem, PrivateKey As FolderItem, PrivateKeyPassword As String) As Boolean
  Function SendCredentials(Username As String, PublicKey As MemoryBlock, PrivateKey As MemoryBlock, PrivateKeyPassword As String) As Boolean
  Function SendCredentials(Username As String, Agent As SSH.Agent, KeyIndex As Integer) As Boolean
@@ -11,11 +10,6 @@
 ```
 
 ## Parameters
-### `SendCredentials(String)`
-|Name|Type|Comment|
-|----|----|-------|
-|`Username`|String|The username for interactive authentication.|
-
 ### `SendCredentials(String, FolderItem, FolderItem, String)`
 |Name|Type|Comment|
 |----|----|-------|
