@@ -43,15 +43,6 @@ This example creates a new session, connects to the remote server, verifies or a
   End If
 ```
 
-## Event definitions
-* [Authenticate](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Authenticate)
-* [DebugMessage](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.DebugMessage)
-* [Disconnected](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Disconnected)
-* [IgnoreMessage](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.IgnoreMessage)
-* [MACError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.MACError)
-* [PasswordChangeRequest](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.PasswordChangeRequest)
-* [X11Open](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.X11Open)
-
 ## Methods
 * [BlockInbound](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.BlockInbound)
 * [BlockOutbound](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.BlockOutbound)
@@ -89,4 +80,3 @@ This example creates a new session, connects to the remote server, verifies or a
 * [Timeout As Integer](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Timeout)
 * [UseCompression As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.UseCompression)
 * [Username As String](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Username)
-* [Verbose As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Verbose)
