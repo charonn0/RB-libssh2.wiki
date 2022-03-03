@@ -15,8 +15,14 @@
 Returns True if the host+key were found (or added). Check [Session.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.LastError) if it returns False.
 
 ## Remarks
-Compares the current session to a list of known host+key combinations. 
+Compares the current session to a list of known hostkeys. 
 
-If `AddHost=True` then the current session's host+key will be added to the list. 
+This table lists the various return value/LastError combinations for different values of the `AddHost` parameter:
 
-If `AddHost=False` and the host+key of the current session were found in the list this method returns True. 
+|`AddHost`|`Session.LastError`|Return value|Comment|
+|----|----|-------|-------|
+|True or False|`0`|True|The hostkey was found and matches the remote host.|
+|True or False|`ERR_HOSTKEY_MISMATCH`|False|The hostkey was found but _**does not match the remote host**_.|
+|False|`ERR_HOSTKEY_NOTFOUND`|False|The hostkey was not found.|
+|True|`ERR_HOSTKEY_NOTFOUND`|True|The hostkey was successfully added.|
+
