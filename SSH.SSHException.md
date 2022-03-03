@@ -20,7 +20,7 @@ The `ErrorNumber` property may contain an error number from one of three sources
 |`ERR_PORT_IN_USE`|`-105`|Xojo socket error 105|
 |`ERR_ILLEGAL_OPERATION`|`-106`|Xojo socket error 106|
 |`ERR_INVALID_PORT`|`-107`|Xojo socket error 107|
-|`ERR_INIT_FAILED`|`-500`|Initializting the libssh2 shared library failed for unknown reasons.|
+|`ERR_INIT_FAILED`|`-500`|Initializing the libssh2 shared library failed for unknown reasons.|
 |`ERR_SOCKET`|`-501`|Reserved|
 |`ERR_HOSTKEY_MISMATCH`|`-503`|The server was found in the known hosts lists, however _**its fingerprint has changed**_.|
 |`ERR_HOSTKEY_NOTFOUND`|`-502`|The server was not found in the known hosts list.|
