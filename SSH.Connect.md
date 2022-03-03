@@ -74,7 +74,9 @@ Connect using the local SSH [agent](https://github.com/charonn0/RB-libssh2/wiki/
 An instance of the [SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session) class.
 
 ## Remarks
-This convenience method establishes an SSH session to the server specified by the parameters. If the `KnownHostsList` file is specified then the server's fingerprint is checked against the list. If `AddHost` is true then the fingerprint will be added to the list if it's not already present.
+This convenience method establishes an SSH session to the server specified by the parameters. 
+
+If the `KnownHostsList` file is specified then the server's fingerprint is checked against the list. If `AddHost` is true then the fingerprint will be added to the list if it's not already present. If the server's fingerprint was found in the list but does not match the one presented by the remote host then the connection will fail even if `AddHost` is True: if, and *only* if, this change was expected then remove the old fingerprint and try again.
 
 Returns an instance of the `Session` class even if an error occurred. Check [Session.IsConnected](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.IsConnected) and [Session.IsAuthenticated](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.IsAuthenticated) to determine whether an error occurred, and [Session.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.LastError) for error details.
 
