@@ -8,7 +8,7 @@
 ## Remarks
 This class makes it easy to perform many simultaneous transfers over SFTP.
 
-Create a new instance of this class either in code with the New keyword or by dropping an Object onto a window and changing its Super to `SSH.SFTPTransferQueue`. Once created you may add downloads and uploads by calling the `AddDownload()` or `AddUpload()` methods, respectively.
+Create a new instance of this class either in code with the New keyword, and then add downloads and uploads by calling the `AddDownload()` or `AddUpload()` methods, respectively.
 
 Adding a transfer does not immediately begin transferring the file. For that you need to call the `PerformOnce()` method. `PerformOnce()` performs a little bit of each transfer on each call, raising the `Progress()` event for each one. If a transfer finishes then the `TransferComplete()` event is raised.
 
