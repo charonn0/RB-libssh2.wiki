@@ -7,3 +7,6 @@
 
 ## Remarks
 Returns the most recent libssh2 error code.
+
+## See also
+* [List of error codes](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHException#error-numbers)
