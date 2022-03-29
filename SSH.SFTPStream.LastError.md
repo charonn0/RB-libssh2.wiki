@@ -11,3 +11,4 @@ If the error code is `LIBSSH2_ERROR_SFTP_PROTOCOL`(-31) then check [SFTPSession.
 
 ## See also
 * [SFTPStream.LastErrorName](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.LastErrorName)
+* [List of error codes](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHException#error-numbers)
