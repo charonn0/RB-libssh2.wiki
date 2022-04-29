@@ -30,7 +30,8 @@ This example creates a new session, connects to the remote server, verifies or a
       If known.LastError = SSH.ERR_HOSTKEY_NOTFOUND  Then
         If MsgBox("Add this host's fingerprint?", 4 + 48, "Fingerprint not known!") <> 6 Then Return
       ElseIf known.LastError = SSH.ERR_HOSTKEY_MISMATCH Then
-        If MsgBox("Accept the changed fingerprint?", 4 + 48, "Fingerprint has changed!") <> 6 Then Return
+        Call MsgBox("The fingerprint does not match the one on file for this server!", 16, "Security Alert")
+        Return
       End If
       known.AddHost(session)
       known.Save(f)
