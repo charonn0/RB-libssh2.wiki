@@ -10,7 +10,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |`Session`|[SSH.Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)|The active session to open a channel through.|
-|`Type`|String|Optional. The SSH subsystem the channel will be used for.|
+|`Type`|String|Optional. The SSH subsystem that the channel will be used for.|
 |`Message`|String|Optional. The subsystem-defined message to send.|
 
 ### `OpenChannel(String, FolderItem, Boolean)`
