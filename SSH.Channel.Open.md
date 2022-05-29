@@ -15,7 +15,7 @@
 |`Message`|String|Additional data as required by the selected channel Type.|
 
 ## Return value
-Returns an instance of `Channel`.
+Returns an instance of `Channel`, or `Nil` on error. Check [Session.GetLastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.GetLastError) (_not_ `Session.LastError`) for error details.
 
 ## Remarks
 Creates a new channel over the session.
