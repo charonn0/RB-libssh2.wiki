@@ -1,19 +1,11 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).Open
 
-## Method Signatures
+## Method Signature
 ```xojo
-  Shared Function Open(Session As SSH.Session) As SSH.Channel
-  Shared Function Open(Session As SSH.Session, Type As String, WindowSize As UInt32, PacketSize As UInt32, Message As String) As SSH.Channel
+ Shared Function Open(Session As SSH.Session, Type As String, WindowSize As UInt32, PacketSize As UInt32, Message As String) As SSH.Channel
 ```
 
 ## Parameters
-### `Open(SSH.Session)`
-|Name|Type|Comment|
-|----|----|-------|
-|`Session`|[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)|An active SSH session to use.|
-
-## Parameters
-### `Open(SSH.Session, String, UInt32, UInt32, String)`
 |Name|Type|Comment|
 |----|----|-------|
 |`Session`|[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session)|An active SSH session to use.|
