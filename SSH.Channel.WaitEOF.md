@@ -7,7 +7,7 @@
 
 ## Remarks
 Enter a temporary blocking state until one of the following conditions is met: 
-* The remote host indicates that no further data will be sent over the channel.
+* The server sends the EOF packet, indicating that no further data will be sent over the channel.
 * The receive buffer is full.
 * An error occurs.
 
