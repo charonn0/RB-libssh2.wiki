@@ -53,3 +53,4 @@ This example opens an SFTP session and then creates a directory listing, a downl
 
 ## See also
 * [SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue) class
+* [SFTP examples](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples)
