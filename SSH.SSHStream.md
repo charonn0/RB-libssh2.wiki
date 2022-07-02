@@ -24,4 +24,5 @@ This represents a binary data stream over SSH. If the stream is the input/output
 
 ## Implemented by
 * [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel)
+* [SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream)
 * [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)
