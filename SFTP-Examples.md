@@ -22,7 +22,7 @@ This example downloads a file over SFTP. For extended features like reading file
 ```
 
 ### Upload
-This example uploads a file over SFTP. For extended features like appending to an existing file refer to the [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) class:
+This example uploads a file over SFTP. For extended features like writing file metadata refer to the [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) class:
 
 ```xojo
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
