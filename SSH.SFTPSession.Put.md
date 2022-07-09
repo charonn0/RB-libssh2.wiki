@@ -11,7 +11,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |`FileName`|String|The name to save the upload under on the server.|
-|`Overwrite`|Boolean|Optional. If True then existing files on the server with the FileName will be overwritten.|
+|`Overwrite`|Boolean|Optional. If True then an existing file will be overwritten if it exists.|
 |`Mode`|Integer|Optional. The Unix-style permissions to apply to the file.|
 
 ### `Put(String, Readable, Boolean, Integer)`
@@ -19,7 +19,7 @@
 |----|----|-------|
 |`FileName`|String|The name to save the upload under on the server.|
 |`Upload`|Readable|The stream from which uploaded data will be read.|
-|`Overwrite`|Boolean|Optional. If True then existing files on the server with the FileName will be overwritten.|
+|`Overwrite`|Boolean|Optional. If True then an existing file will be overwritten if it exists.|
 |`Mode`|Integer|Optional. The Unix-style permissions to apply to the file.|
 
 ## Return value
