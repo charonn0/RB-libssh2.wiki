@@ -21,10 +21,17 @@
 |`AddHost`|Boolean|Optional. Whether to add the server to the list of known hosts.|
 
 ## Return value
-An instance of [SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).
+On success returns an instance of [SSH.Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel). On error either returns `Nil` or raises an exception (see remarks.)
 
 ## Remarks
 This convenience method opens a generic SSH channel to the remote server.
+
+### Error handling
+#### `OpenChannel(SSH.Session, String, String)`
+If an error occurs while opening the channel then the return value will be `Nil` and the error details are stored in the `Session` parameter ([Session.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.LastError), etc.)
+
+#### `OpenChannel(String, FolderItem, Boolean)`
+In an error occurs while establishing a new session and opening the channel then an [SSHException](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHException) will be raised.
 
 ## Example
 This example starts a command ("uptime") on the remote machine and reads from its StdOut stream: 
