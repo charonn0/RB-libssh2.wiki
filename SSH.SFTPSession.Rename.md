@@ -4,14 +4,25 @@
 ```xojo
       Sub Rename(SourceName As String, DestinationName As String, Overwrite As Boolean = False)
  Function Rename(SourceName As String, DestinationName As String, Overwrite As Boolean = False) As String
+ Function Rename(SourceName As String, DestinationName As String, Overwrite As Boolean, Atomic As Boolean, SysCalls As Boolean) As String
 ```
 
 ## Parameters
+### `Rename(String, String, Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
 |`SourceName`|String|The path to the remote file to be renamed.|
 |`DestinationName`|String|The new path for the file.|
 |`Overwrite`|Boolean|Optional. If True, the destination file will be overwritten if it exists.|
+
+### `Rename(String, String, Boolean, Boolean, Boolean)`
+|Name|Type|Comment|
+|----|----|-------|
+|`SourceName`|String|The path to the remote file to be renamed.|
+|`DestinationName`|String|The new path for the file.|
+|`Overwrite`|Boolean|If True, the destination file will be overwritten if it exists.|
+|`Atomic`|Boolean|If True, the server is requested to perform an atomic rename operation.|
+|`Syscalls`|Boolean|If True, the server is requested to perform the rename using native system calls.|
 
 ## Return value
 The version that returns a string will return the normalized `DestinationName` on success, and the normalized `SourceName` on error. 
