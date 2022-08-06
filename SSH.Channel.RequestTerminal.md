@@ -12,7 +12,7 @@
 |`Width`|Integer|The width, in character cells, of the terminal.|
 |`Height`|Integer|The height, in character cells, of the terminal.|
 |`Modes`|MemoryBlock|Terminal mode modifier values.|
-|`PixelDimensions`|Boolean|Optional. If `True`, the the `Width` and `Height` parameters are in pixels rather than characters.|
+|`PixelDimensions`|Boolean|Optional. If `True`, then the `Width` and `Height` parameters are in pixels rather than characters.|
 
 ## Remarks
 Requests a pseudoterminal (PTY) of the given dimensions. Note that this does not make sense for all channel types and may be ignored by the server despite returning success.
