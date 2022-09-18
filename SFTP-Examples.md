@@ -44,8 +44,8 @@ This example reads the Unix-style permissions of a file on the server:
 ```xojo
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
   Dim sftp As New SSH.SFTPSession(session)
-  Dim stream As SSH.SFTPStream = sftp.Get("/path/to/the/file.txt")
-  If stream <> Nil Then ' file exists
+  If sftp.PathExists("/path/to/the/file.txt") Then
+    Dim stream As SSH.SFTPStream = sftp.Get("/path/to/the/file.txt")
     Dim perms As Permissions = stream.Mode
   End If
 ```
@@ -56,8 +56,8 @@ This example updates the Unix-style permissions of a file on the server:
 ```xojo
   Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
   Dim sftp As New SSH.SFTPSession(session)
-  Dim stream As SSH.SFTPStream = sftp.Get("/path/to/the/file.txt")
-  If stream <> Nil Then ' file exists
+  If sftp.PathExists("/path/to/the/file.txt") Then
+    Dim stream As SSH.SFTPStream = sftp.Append("/path/to/the/file.txt")
     stream.Mode = New Permissions(&o744)
   End If
 ```
