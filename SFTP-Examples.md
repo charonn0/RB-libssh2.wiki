@@ -38,6 +38,30 @@ This example uploads a file over SFTP. For extended features like writing file m
   writer.Close()
 ```
 
+### Read file permissions
+This example reads the Unix-style permissions of a file on the server:
+
+```xojo
+  Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
+  Dim sftp As New SSH.SFTPSession(session)
+  Dim stream As SSH.SFTPStream = sftp.Get("/path/to/the/file.txt")
+  If stream <> Nil Then ' file exists
+    Dim perms As Permissions = stream.Mode
+  End If
+```
+
+### Write file permissions
+This example updates the Unix-style permissions of a file on the server:
+
+```xojo
+  Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
+  Dim sftp As New SSH.SFTPSession(session)
+  Dim stream As SSH.SFTPStream = sftp.Get("/path/to/the/file.txt")
+  If stream <> Nil Then ' file exists
+    stream.Mode = New Permissions(&o744)
+  End If
+```
+
 ### List directory
 This example uses the [SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory) class to get the names of files/subdirectories in a remote directory using SFTP:
 
