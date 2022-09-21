@@ -37,7 +37,7 @@ The `ErrorNumber` property may contain an error number from one of three sources
 |`ERR_SCP_LENGTH_EXCEEDED`|`-514`|Writing the specified data would exceed the pre-defined length of the file.|
 |`ERR_SIZE_REQUIRED`|`-515`|Cannot use a `MemoryBlock` of unknown size.|
 |`ERR_TOO_EARLY`|`-516`|This operation can only be performed at a later stage in the process.|
-|`ERR_INFINITE_STREAM`|`-517`|This stream does not define a length or position.|
+|`ERR_INFINITE_STREAM`|`-517`|This stream has no defined length or position.|
 
 
 
