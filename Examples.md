@@ -6,6 +6,8 @@
   * [Upload](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#upload)
   * [Recursive upload](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-upload)
   * [Directory listing](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#list-directory)
+  * [Get file permissions](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#read-file-permissions)
+  * [Set file permissions](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#write-file-permissions)
 * [Execute a command line](https://github.com/charonn0/RB-libssh2/wiki/Process-Start-Example)
 * [TCP tunneling](https://github.com/charonn0/RB-libssh2/wiki/TCP-Tunneling)
   * [Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel#connect-example)
