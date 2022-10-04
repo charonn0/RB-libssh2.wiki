@@ -15,4 +15,6 @@
 |`Directory`|Boolean|Whether the `RemoteName` refers to a directory.|
 
 ## Remarks
-Constructs a new instance of SFTPStream. This class cannot be instantiated directly from outside the `SSH` module. Use the `Get`, `Put`, or `ListDirectory` methods of the [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession) class to create instances of this class.
+Constructs a new instance of SFTPStream for the file or directory indicated by the parameters. The `RemoteName` is the full remote path of the item. The `Flags` parameter is any reasonable combination of the LIBSSH2_FXF_* constants, and indicates what operations(s) are to be performed on the item. If the operation will create a remote file or directory then the `Mode` parameter indicates its initial permissions.
+
+This Constructor cannot be called from outside the SFTPStream class. Use the `Get`, `Put`, `Append`, or `ListDirectory` methods of the [SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession) class to create instances of this class.
