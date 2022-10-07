@@ -11,7 +11,7 @@ This class represents a SSH session. A session is a TCP connection over which SS
 When you create a new instance of `Session` it is not connected. You must call `Connect()` to open the TCP connection and begin the SSH2 handshake. After the connection is established the user needs to log in. Before sending the user's credentials it is usually wise to compare the remote host's fingerprint to a list of known hosts. 
 
 ## Example
-This example creates a new session, connects to the remote server, verifies or adds the server's fingerprint to a list of known hosts, and finally authenticates to the server by sending a username and a password.
+This example creates a new session, connects to the remote server, verifies the server's fingerprint against a list of known hosts, and finally authenticates to the server by sending a username and a password.
 
 ```xojo
   Dim session As New SSH.Session()
@@ -26,15 +26,21 @@ This example creates a new session, connects to the remote server, verifies or a
   If f.Exists Then
     Dim known As New SSH.KnownHosts(session)
     Call known.Load(f)
-    If Not known.Lookup(session) Then
-      If known.LastError = SSH.ERR_HOSTKEY_NOTFOUND  Then
-        If MsgBox("Add this host's fingerprint?", 4 + 48, "Fingerprint not known!") <> 6 Then Return
-      ElseIf known.LastError = SSH.ERR_HOSTKEY_MISMATCH Then
-        Call MsgBox("The fingerprint does not match the one on file for this server!", 16, "Security Alert")
+    
+    If Not session.CheckHost(known, False) Then
+      If session.LastError = SSH.ERR_HOSTKEY_NOTFOUND Then
+        Call MsgBox("Fingerprint not known!", 16, "Unknown server")
         Return
+        
+      ElseIf session.LastError = SSH.ERR_HOSTKEY_MISMATCH Then
+        Call MsgBox("Fingerprint has changed!", 16, "Security breach")
+        Return
+        
+      ElseIf session.LastError <> 0 Then
+        Call MsgBox("Unable to verify fingerprint.", 16, "Unknown error")
+        Return
+        
       End If
-      known.AddHost(session)
-      known.Save(f)
     End If
   End If
   
