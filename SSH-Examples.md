@@ -44,8 +44,7 @@ If the connection was successful then you are ready to proceed to the [known hos
       End If
     End If
   End If
-  
-  
+    
   ' proceed with the session by sending the credentials
 ```
 
