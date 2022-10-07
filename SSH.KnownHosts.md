@@ -40,24 +40,22 @@ This example connects to the remote server and then compares its fingerprint to 
     Dim known As New SSH.KnownHosts(session)
     Call known.Load(f)
     
-    If Not known.Lookup(session) Then
-      Select Case known.LastError
-      Case SSH.ERR_HOSTKEY_NOTFOUND
-        If MsgBox("Add this host's fingerprint?", 4 + 48, "Fingerprint not known!") <> 6 Then Return
+    If Not session.CheckHost(known, False) Then
+      If session.LastError = SSH.ERR_HOSTKEY_NOTFOUND Then
+        Call MsgBox("Fingerprint not known!", 16, "Unknown server")
+        Return
         
-      Case SSH.ERR_HOSTKEY_MISMATCH
-        If MsgBox("Accept the changed fingerprint?", 4 + 48, "Fingerprint has changed!") <> 6 Then Return
+      ElseIf session.LastError = SSH.ERR_HOSTKEY_MISMATCH Then
+        Call MsgBox("Fingerprint has changed!", 16, "Security breach")
+        Return
         
-      Else
+      ElseIf session.LastError <> 0 Then
         Call MsgBox("Unable to verify fingerprint.", 16, "Unknown error")
         Return
         
-      End Select
-      
-      known.AddHost(session)
-      known.Save(f)
+      End If
     End If
   End If
-  
+    
   ' proceed with the session by sending the credentials
 ```
