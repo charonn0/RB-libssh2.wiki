@@ -22,7 +22,7 @@ This table lists the various return value/LastError combinations for different v
 |`AddHost`|`Session.LastError`|Return value|Comment|
 |----|----|-------|-------|
 |True or False|`0`|True|The hostkey was found and matches the remote host.|
-|True or False|`ERR_HOSTKEY_MISMATCH`|False|The hostkey was found but _**does not match the remote host**_.|
+|True or False|`ERR_HOSTKEY_MISMATCH`|False|The hostkey was found but _**does not match the remote host!**_|
 |False|`ERR_HOSTKEY_NOTFOUND`|False|The hostkey was not found.|
 |True|`ERR_HOSTKEY_NOTFOUND`|True|The hostkey was successfully added.|
 
