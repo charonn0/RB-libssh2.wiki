@@ -12,7 +12,7 @@
 
 
 ## Return value
-Returns `True` if the `Stream` represents a download.
+Returns `True` if the transfer that the `Stream` is associated with is a download.
 
 ## See also
 * [SFTPTransferQueue.AddDownload](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue.AddDownload)
