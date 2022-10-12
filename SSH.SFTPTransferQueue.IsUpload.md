@@ -11,7 +11,7 @@ Function IsUpload(Stream As SSH.SFTPStream) As Boolean
 |Stream|`BinaryStream` or [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream)|One of the streams associated with the transfer.|
 
 ## Return value
-Returns `True` if the `Stream` represents an upload.
+Returns `True` if the transfer that the `Stream` is associated with is an upload.
 
 ## See also
 * [SFTPTransferQueue.AddUpload](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue.AddUpload)
