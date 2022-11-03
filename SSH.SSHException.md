@@ -23,8 +23,8 @@ The `ErrorNumber` property may contain an error number from one of three sources
 |`Reserved`|`-108` to `-499`|Reserved.|
 |`ERR_INIT_FAILED`|`-500`|Initializing the libssh2 shared library failed for unknown reasons.|
 |`ERR_SOCKET`|`-501`|Reserved.|
-|`ERR_HOSTKEY_MISMATCH`|`-503`|The server was found in the known hosts lists, however _**its fingerprint has changed**_.|
 |`ERR_HOSTKEY_NOTFOUND`|`-502`|The server was not found in the known hosts list.|
+|`ERR_HOSTKEY_MISMATCH`|`-503`|The server was found in the known hosts lists, however _**its fingerprint has changed**_.|
 |`ERR_INVALID_SCHEME`|`-504`|You must specify either SFTP or SCP in the url.|
 |`ERR_LENGTH_REQUIRED`|`-505`|SCP requires that the upload size be specified in advance.|
 |`ERR_SESSION_MISMATCH`|`-506`|Objects from different sessions cannot interact.|
