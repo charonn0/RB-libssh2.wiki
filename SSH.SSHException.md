@@ -16,12 +16,13 @@ The `ErrorNumber` property may contain an error number from one of three sources
 |----|----|----|
 |`LIBSSH2_ERROR_*`|`-1` to `-99`|[libssh2 error numbers](https://github.com/libssh2/libssh2/blob/30fc410b972e6dec87c248c0fedbff28cfa18f17/include/libssh2.h#L450)|
 |`ERR_CONNECTION_REFUSED`|`-102`|Xojo socket error 102.|
-|`ERR_RESOLVE`|`-103`|Xojo socket error 103|
-|`ERR_PORT_IN_USE`|`-105`|Xojo socket error 105|
-|`ERR_ILLEGAL_OPERATION`|`-106`|Xojo socket error 106|
-|`ERR_INVALID_PORT`|`-107`|Xojo socket error 107|
+|`ERR_RESOLVE`|`-103`|Xojo socket error 103.|
+|`ERR_PORT_IN_USE`|`-105`|Xojo socket error 105.|
+|`ERR_ILLEGAL_OPERATION`|`-106`|Xojo socket error 106.|
+|`ERR_INVALID_PORT`|`-107`|Xojo socket error 107.|
+|`Reserved`|`-108` to `-499`|Reserved.|
 |`ERR_INIT_FAILED`|`-500`|Initializing the libssh2 shared library failed for unknown reasons.|
-|`ERR_SOCKET`|`-501`|Reserved|
+|`ERR_SOCKET`|`-501`|Reserved.|
 |`ERR_HOSTKEY_MISMATCH`|`-503`|The server was found in the known hosts lists, however _**its fingerprint has changed**_.|
 |`ERR_HOSTKEY_NOTFOUND`|`-502`|The server was not found in the known hosts list.|
 |`ERR_INVALID_SCHEME`|`-504`|You must specify either SFTP or SCP in the url.|
