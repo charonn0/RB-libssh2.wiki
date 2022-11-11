@@ -11,7 +11,7 @@
 |----|----|-------|
 |`Count`|Integer|The number of bytes to read.|
 |`StreamID`|Integer|Optional/Ignored. Exists because the overridden superclass method has it.|
-|`Encoding`|`TextEncoding`|The TextEncoding of the data being read.|
+|`Encoding`|`TextEncoding`|Optional. The TextEncoding of the data being read.|
 
 ## Return value
 Returns a String containing the data that was read. If the number of bytes read exceeds the purported Length of the file then the extraneous bytes will be truncated.
