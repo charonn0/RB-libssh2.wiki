@@ -14,7 +14,7 @@
 |`Encoding`|`TextEncoding`|Optional. The TextEncoding of the data being read.|
 
 ## Return value
-Returns a String containing the data that was read. If the number of bytes read exceeds the purported Length of the file then the extraneous bytes will be truncated.
+Returns a String containing the data that was read. If the number of bytes read exceeds the purported Length of the file then the extra bytes will be truncated.
 
 ## See also
 * [Channel.Read](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.Read)
