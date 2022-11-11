@@ -11,7 +11,7 @@
 |----|----|-------|
 |`Count`|Integer|The number of bytes to read.|
 |`StreamID`|Integer|The stream to read from.|
-|`Encoding`|`TextEncoding`|The TextEncoding of the data being read.|
+|`Encoding`|`TextEncoding`|Optional. The TextEncoding of the data being read.|
 
 
 ## Return value
