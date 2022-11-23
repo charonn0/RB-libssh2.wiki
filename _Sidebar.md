@@ -4,10 +4,8 @@
     * [Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.Connect)
     * [Execute](https://github.com/charonn0/RB-libssh2/wiki/SSH.Execute)
     * [Get](https://github.com/charonn0/RB-libssh2/wiki/SSH.Get)
-    * [IsAvailable](https://github.com/charonn0/RB-libssh2/wiki/SSH.IsAvailable)
     * [OpenChannel](https://github.com/charonn0/RB-libssh2/wiki/SSH.OpenChannel)
     * [Put](https://github.com/charonn0/RB-libssh2/wiki/SSH.Put)
-    * [Version](https://github.com/charonn0/RB-libssh2/wiki/SSH.Version)
   * Classes
     * [Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent)
     * [Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel)
