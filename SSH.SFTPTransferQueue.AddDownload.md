@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).AddDownload
 
 ## Method signature
-```xojo
+```realbasic
  Sub AddDownload(Source As SSH.SFTPStream, Destination As BinaryStream)
 ```
 ## Parameters

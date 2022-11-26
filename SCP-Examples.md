@@ -4,7 +4,7 @@
 ### Download
 This example downloads a file over SCP:
 
-```xojo
+```realbasic
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   Dim download As New SSH.SCPStream(session, "/home/user/file.txt")
   Dim local As BinaryStream = BinaryStream.Create(SpecialFolder.Desktop.Child("file.txt"))
@@ -20,7 +20,7 @@ This example downloads a file over SCP:
 ### Upload
 This example uploads a file over SCP. The size of the upload must be specified in advance and must be correct:
 
-```xojo
+```realbasic
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   Dim local As FolderItem = SpecialFolder.Desktop.Child("file.txt")
   Dim upload As New SSH.SCPStream(session, "/home/user/" + local.Name, local.Permissions, local.Length, 0, 0)

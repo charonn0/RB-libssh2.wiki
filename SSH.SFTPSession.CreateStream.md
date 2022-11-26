@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).CreateStream
 
 ## Method Signature
-```xojo
+```realbasic
  Function CreateStream(FileName As String, Flags As Integer, Mode As Integer, Directory As Boolean) As SSH.SFTPStream
 ```
 

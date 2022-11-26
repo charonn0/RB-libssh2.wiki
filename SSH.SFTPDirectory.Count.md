@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).Count
 
 ## Method Signature
-```xojo
+```realbasic
  Function Count() As Integer
 ```
 

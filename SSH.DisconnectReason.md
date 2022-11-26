@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).DisconnectReason
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum DisconnectReason
   HostNotAllowed
   ProtocolError

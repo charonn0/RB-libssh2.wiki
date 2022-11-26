@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).OpenChannel
 
 ## Method signatures
-```xojo
+```realbasic
  Protected Function OpenChannel(Session As SSH.Session, Type As String = "session", Message As String = "") As SSH.Channel
  Protected Function OpenChannel(URL As String, KnownHostList As FolderItem = Nil, AddHost As Boolean = False) As SSH.Channel
 ```
@@ -36,7 +36,7 @@ In an error occurs while establishing a new session and opening the channel then
 ## Example
 This example starts a command ("uptime") on the remote machine and reads from its StdOut stream: 
 
-```xojo
+```realbasic
   Dim sh As SSH.Channel = SSH.OpenChannel("ssh://user:password@public.example.com/")
   Call sh.Execute("uptime")
   Dim result As String

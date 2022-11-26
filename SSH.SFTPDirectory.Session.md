@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).Session
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Session As SFTPSession
 ```
 

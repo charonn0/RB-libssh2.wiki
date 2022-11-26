@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).OpenSubdirectory
 
 ## Method Signatures
-```xojo
+```realbasic
  Function OpenSubdirectory(Optional DirectoryName As String, TruePath As Boolean = False) As SSH.SFTPDirectory
  Function OpenSubdirectory(Index As Integer) As SSH.SFTPDirectory
 ```

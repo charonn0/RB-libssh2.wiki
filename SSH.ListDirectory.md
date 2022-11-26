@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).ListDirectory
 
 ## Method signature
-```xojo
+```realbasic
  Protected Function ListDirectory(Optional Session As SSH.Session, URL As String) As SSH.SFTPDirectory
 ```
 
@@ -20,7 +20,7 @@ This convenience method prepares a directory listing over SFTP. If the `Session`
 ## Example
 This example specifies everything in the URL
 
-```xojo
+```realbasic
   Dim lister As SSH.SFTPDirectory = SSH.ListDirectory("sftp://username:password@ssh.example.com:2222/pub/")
   Dim names() As String
   
@@ -33,7 +33,7 @@ This example specifies everything in the URL
 
 This example uses an existing session.
 
-```xojo
+```realbasic
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 2222, "username", "password")
   Dim lister As SSH.SFTPDirectory = SSH.ListDirectory(session, "/pub/")
   Dim names() As String

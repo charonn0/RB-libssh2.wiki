@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).Flush
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub Flush()
 ```
 

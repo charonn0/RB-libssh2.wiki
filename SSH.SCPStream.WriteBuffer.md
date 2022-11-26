@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream).WriteBuffer
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub WriteBuffer(Data As MemoryBlock, StreamID As Integer)
 ```
 

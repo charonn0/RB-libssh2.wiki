@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).Listener
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Listener As SSH.TCPListener
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SFTPErrorName
 
 ## Method signature
-```xojo
+```realbasic
  Protected Function SFTPErrorName(SFTPStatusCode As Integer) As String
 ```
 

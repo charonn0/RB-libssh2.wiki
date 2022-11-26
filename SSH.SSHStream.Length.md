@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream).Length
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Length() As UInt64
  Sub Length(Assigns NewLength As UInt64)
 ```

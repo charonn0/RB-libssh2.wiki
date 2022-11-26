@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).PollReadable
 
 ## Method Signature
-```xojo
+```realbasic
  Function PollReadable(Timeout As Integer = 1000, PollStdErr As Boolean = False) As Boolean
 ```
 ## Parameters

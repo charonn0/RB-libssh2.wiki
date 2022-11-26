@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).TransferComplete
 
 ## Event signature
-```xojo
+```realbasic
  Event Sub TransferComplete(NetworkStream As SSH.SFTPStream, FileStream As BinaryStream)
 ```
 ## Parameters

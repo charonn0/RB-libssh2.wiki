@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent).Refresh
 
 ## Method Signature
-```xojo
+```realbasic
  Function Refresh() As Boolean
 ```
 

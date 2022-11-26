@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SCPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SCPStream).Read
 
 ## Method Signature
-```xojo
+```realbasic
  Function Read(Count As Integer, StreamID As Integer, encoding As TextEncoding = Nil) As String
  Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
 ```

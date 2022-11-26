@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).WriteBuffer
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub WriteBuffer(Data As MemoryBlock)
 ```
 

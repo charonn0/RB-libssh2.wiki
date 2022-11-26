@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).CurrentLength
 
 ## Property declaration
-```xojo
+```realbasic
  Dim CurrentLength As UInt64
 ```
 

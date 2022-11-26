@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener).RemoteInterface
 
 ## Property declaration
-```xojo
+```realbasic
  Dim RemoteInterface As String
 ```
 

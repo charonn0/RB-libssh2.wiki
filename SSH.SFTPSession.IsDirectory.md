@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).IsDirectory
 
 ## Method Signature
-```xojo
+```realbasic
  Function IsDirectory(Path As String) As Boolean
 ```
 

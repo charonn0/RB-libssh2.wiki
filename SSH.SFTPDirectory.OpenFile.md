@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPDirectory](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory).OpenFile
 
 ## Method Signatures
-```xojo
+```realbasic
  Function OpenFile(Optional FileName As String, TruePath As Boolean = False) As SSH.SFTPStream
  Function OpenFile(Index As Integer) As SSH.SFTPStream
 ```

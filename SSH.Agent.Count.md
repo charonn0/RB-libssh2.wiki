@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Agent](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent).Count
 
 ## Method Signature
-```xojo
+```realbasic
  Function Count() As Integer
 ```
 

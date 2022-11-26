@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener).ConnectionReceived
 
 ## Event signature
-```xojo
+```realbasic
  Event Sub ConnectionReceived(Connection As SSH.TCPTunnel)
 ```
 

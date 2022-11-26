@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).SFTPEntryType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum SFTPEntryType
   File
   Directory

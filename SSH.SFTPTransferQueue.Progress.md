@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).Progress
 
 ## Event signature
-```xojo
+```realbasic
  Event Function Progress(NetworkStream As SSH.SFTPStream, FileStream As BinaryStream) As Boolean
 ```
 ## Parameters

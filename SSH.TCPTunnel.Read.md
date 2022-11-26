@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).Read
 
 ## Method signature
-```xojo
+```realbasic
  Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
 ```
 

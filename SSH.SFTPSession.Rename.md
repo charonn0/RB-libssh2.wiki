@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).Rename
 
 ## Method Signatures
-```xojo
+```realbasic
       Sub Rename(SourceName As String, DestinationName As String, Overwrite As Boolean = False)
  Function Rename(SourceName As String, DestinationName As String, Overwrite As Boolean = False) As String
  Function Rename(SourceName As String, DestinationName As String, Overwrite As Boolean, Atomic As Boolean, SysCalls As Boolean) As String

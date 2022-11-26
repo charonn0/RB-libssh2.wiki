@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).Connected
 
 ## Event signature
-```xojo
+```realbasic
  Event Sub Connected()
 ```
 

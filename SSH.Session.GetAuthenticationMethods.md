@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).GetAuthenticationMethods
 
 ## Method Signature
-```xojo
+```realbasic
  Function GetAuthenticationMethods(Username As String) As String()
 ```
 

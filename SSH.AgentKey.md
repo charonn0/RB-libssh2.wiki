@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).AgentKey
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class AgentKey
 ```
 

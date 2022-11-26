@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).Directory
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Directory As Boolean
 ```
 

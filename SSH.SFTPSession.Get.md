@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).Get
 
 ## Method Signature
-```xojo
+```realbasic
  Function Get(FileName As String) As SSH.SFTPStream
  Function Get(FileName As String, WriteTo As Writeable) As Boolean
 ```

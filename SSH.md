@@ -1,7 +1,7 @@
 # SSH
 
 ## Module declaration
-```xojo
+```realbasic
  Protected Module SSH
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).Session
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Session As SSH.Session
 ```
 

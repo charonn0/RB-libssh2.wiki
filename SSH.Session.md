@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).Session
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class Session
 ```
 
@@ -13,7 +13,7 @@ When you create a new instance of `Session` it is not connected. You must call `
 ## Example
 This example creates a new session, connects to the remote server, verifies the server's fingerprint against a list of known hosts, and finally authenticates to the server by sending a username and a password.
 
-```xojo
+```realbasic
   Dim session As New SSH.Session()
   If Not session.Connect("ssh.example.com", 22) Then
     MsgBox("Unable to connect!")

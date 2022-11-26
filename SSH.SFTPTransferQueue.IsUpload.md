@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).IsUpload
 
 ## Method signatures
-```xojo
+```realbasic
 Function IsUpload(Stream As BinaryStream) As Boolean 
 Function IsUpload(Stream As SSH.SFTPStream) As Boolean
 ```

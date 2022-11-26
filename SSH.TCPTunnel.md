@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).TCPTunnel
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class TCPTunnel
  Inherits SSH.Channel
 ```
@@ -14,7 +14,7 @@ To initiate an outbound connection from your app call the `Connect()` method. To
 ## `Connect()` Example
 This example forwards an HTTP request through the SSH server to `www.example.com:80`.
 
-```xojo
+```realbasic
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   Dim tunnel As New SSH.TCPTunnel(session)
   tunnel.RemoteAddress = "www.example.com" ' connect to this third party
@@ -42,7 +42,7 @@ This example forwards an HTTP request through the SSH server to `www.example.com
 ## `Listen()` Example
 This example instructs the SSH server to wait for a connection on port 8080. If a connection is received we read from it until EOF just echo back anything that was sent.
 
-```xojo
+```realbasic
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   Dim tunnel As New SSH.TCPTunnel(session)
   tunnel.RemotePort = 8080  ' listen on port 8080

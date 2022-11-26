@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).NetworkInterface
 
 ## Property declaration
-```xojo
+```realbasic
  Dim NetworkInterface As NetworkInterface
 ```
 

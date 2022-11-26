@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener).MaxConnections
 
 ## Property declaration
-```xojo
+```realbasic
  Dim MaxConnections As Integer
 ```
 

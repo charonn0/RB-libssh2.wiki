@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).HostKeyHash
 
 ## Method Signature
-```xojo
+```realbasic
  Function HostKeyHash(Type As SSH.HashType) As MemoryBlock
 ```
 

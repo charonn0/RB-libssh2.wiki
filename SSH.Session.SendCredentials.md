@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).SendCredentials
 
 ## Method Signatures
-```xojo
+```realbasic
  Function SendCredentials(Username As String, PublicKey As FolderItem,  PrivateKey As FolderItem,  PrivateKeyPassword As String) As Boolean
  Function SendCredentials(Username As String, PublicKey As MemoryBlock, PrivateKey As MemoryBlock, PrivateKeyPassword As String) As Boolean
  Function SendCredentials(Username As String, Agent As SSH.Agent, KeyIndex As Integer) As Boolean

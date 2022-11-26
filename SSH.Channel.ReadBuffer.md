@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).ReadBuffer
 
 ## Method Signature
-```xojo
+```realbasic
  Function ReadBuffer(Count As Integer, StreamID As Integer) As MemoryBlock
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream).EOF
 
 ## Method Signature
-```xojo
+```realbasic
  Function EOF() As Boolean Implements Readable.EOF
 ```
 

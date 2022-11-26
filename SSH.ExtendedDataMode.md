@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).ExtendedDataMode
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum ExtendedDataMode
   Normal
   Ignore

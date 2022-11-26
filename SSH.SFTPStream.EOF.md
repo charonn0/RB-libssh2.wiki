@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).EOF
 
 ## Method Signature
-```xojo
+```realbasic
  Function EOF() As Boolean
 ```
 

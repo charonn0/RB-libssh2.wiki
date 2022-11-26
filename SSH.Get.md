@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).Get
 
 ## Method signature
-```xojo
+```realbasic
  Protected Function Get(Optional Session As SSH.Session, URL As String) As SSH.SSHStream
 ```
 
@@ -20,7 +20,7 @@ This convenience method prepares a download using SFTP or SCP (specified in the 
 ## Example
 This example specifies everything in the URL
 
-```xojo
+```realbasic
   Dim reader As SSHStream = SSH.Get("sftp://username:password@ssh.example.com:2222/pub/file.zip")
   Dim writer As BinaryStream = BinaryStream.Create(SpecialFolder.Desktop.Child("file.zip"))
   Do Until reader.EOF
@@ -32,7 +32,7 @@ This example specifies everything in the URL
 
 This example uses an existing session.
 
-```xojo
+```realbasic
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 2222, "username", "password")
   Dim reader As SSHStream = SSH.Get(session, "sftp:///pub/file.zip") ' Note the triple /
   Dim writer As BinaryStream = BinaryStream.Create(SpecialFolder.Desktop.Child("file.zip"))

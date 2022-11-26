@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).IsSymbolicLink
 
 ## Method Signature
-```xojo
+```realbasic
  Function IsSymbolicLink(Path As String) As Boolean
 ```
 

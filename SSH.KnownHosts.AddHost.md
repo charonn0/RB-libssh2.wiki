@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts).AddHost
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub AddHost(ActiveSession As SSH.Session, Comment As String = "")
  Sub AddHost(Host As String, Port As Integer = 0, Key As MemoryBlock, Comment As MemoryBlock, Type As Integer)
 ```

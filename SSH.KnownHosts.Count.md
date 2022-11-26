@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts).Count
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Count() As Integer
 ```
 

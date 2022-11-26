@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).RemoveTransfer
 
 ## Method signatures
-```xojo
+```realbasic
  Sub RemoveTransfer(Stream As BinaryStream)
  Sub RemoveTransfer(Stream As SSH.SFTPStream)
 ```

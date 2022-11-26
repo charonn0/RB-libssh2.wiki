@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).EOF
 
 ## Method Signatures
-```xojo
+```realbasic
  Function EOF() As Boolean Implements Readable.EOF
  Sub EOF(Assigns b As Boolean)
 ```

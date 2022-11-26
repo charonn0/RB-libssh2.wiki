@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).Poll
 
 ## Method Signature
-```xojo
+```realbasic
  Function Poll(Timeout As Integer = 1000, EventMask As Integer = -1) As Boolean
 ```
 

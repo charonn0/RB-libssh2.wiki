@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).Execute
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Execute(Command As String) As Boolean
 ```
 

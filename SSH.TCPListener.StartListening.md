@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPListener](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener).StartListening
 
 ## Method signature
-```xojo
+```realbasic
  Sub StartListening()
 ```
 

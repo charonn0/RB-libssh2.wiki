@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).MaxCount
 
 ## Property declaration
-```xojo
+```realbasic
  Dim MaxCount As Integer = 256
 ```
 

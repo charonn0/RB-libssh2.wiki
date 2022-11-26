@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[TCPTunnel](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel).Connect
 
 ## Method signature
-```xojo
+```realbasic
  Function Connect() As Boolean
 ```
 

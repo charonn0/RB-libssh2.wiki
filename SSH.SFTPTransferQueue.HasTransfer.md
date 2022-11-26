@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPTransferQueue](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue).HasTransfer
 
 ## Method signatures
-```xojo
+```realbasic
  Function HasTransfer(Stream As BinaryStream) As Boolean
  Function HasTransfer(Stream As SSH.SFTPStream) As Boolean
 ```

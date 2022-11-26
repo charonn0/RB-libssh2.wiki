@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPSession](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPSession).ListDirectory
 
 ## Method Signature
-```xojo
+```realbasic
  Function ListDirectory(DirectoryName As String) As SSH.SFTPDirectory
 ```
 

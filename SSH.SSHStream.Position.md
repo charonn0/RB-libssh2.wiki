@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SSHStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SSHStream).Position
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Position() As UInt64
  Sub Position(Assigns NewPosition As UInt64)
 ```

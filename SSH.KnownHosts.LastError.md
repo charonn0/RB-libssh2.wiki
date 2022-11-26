@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts).LastError
 
 ## Property declaration
-```xojo
+```realbasic
  Dim LastError As Int32
 ```
 

@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Session](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session).LastError
 
 ## Property declaration
-```xojo
+```realbasic
  Dim LastError As Int32
 ```
 

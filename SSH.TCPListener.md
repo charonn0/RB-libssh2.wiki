@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).TCPListener
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class TCPListener
 ```
 
@@ -15,7 +15,7 @@ Calling the `StopListening()` method will discontinue listening for new connecti
 ## Example
 This example is a console application that accepts connections forwarded from the server and echoes back anything sent over the connection:
 
-```xojo
+```realbasic
 Class App
 Inherits ConsoleApplication
  Event Function Run(args() As String) As Integer

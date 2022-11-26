@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts).Load
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Load(KnownHostsFile As FolderItem) As Integer
  Function Load(KnownHostLine As String) As Boolean
 ```

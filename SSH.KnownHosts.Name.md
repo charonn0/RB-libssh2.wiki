@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[KnownHosts](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts).Name
 
 ## Method Signature
-```xojo
+```realbasic
  Function Name(Index As Integer) As MemoryBlock
 ```
 

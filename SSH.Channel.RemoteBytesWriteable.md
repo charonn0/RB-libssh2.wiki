@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[Channel](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel).RemoteBytesWriteable
 
 ## Property declaration
-```xojo
+```realbasic
  Dim RemoteBytesWriteable As UInt32
 ```
 

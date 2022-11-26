@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).Name
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Name As String
 ```
 

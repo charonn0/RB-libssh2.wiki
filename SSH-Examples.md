@@ -5,13 +5,13 @@ Secure Shell (SSH) version 2 is a protocol for secure remote login and other ser
 ### Creating a session and establishing a connection
 The first step in establishing a new SSH connection is to create a session.
 
-```xojo
+```realbasic
   Dim session As New SSH.Session()
 ```
 
 A new session is not yet connected to anything. A connection is established by providing the hostname or IP address and the port number to the [Session.Connect](https://github.com/charonn0/RB-libssh2/wiki/SSH.Session.Connect) method.
 
-```xojo
+```realbasic
   Dim session As New SSH.Session()
   If Not session.Connect("ssh.example.com", 22) Then MsgBox("Connection failed!")
 ```
@@ -20,7 +20,7 @@ A new session is not yet connected to anything. A connection is established by p
 
 If the connection was successful then you are ready to proceed to the [known host](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts) fingerprint verification phase. This phase is optional but strongly recommended (code continues from above).
 
-```xojo
+```realbasic
   ' locate the user's known_hosts file (or supply your own)
   Dim f As FolderItem = SpecialFolder.UserHome.Child(".ssh")
   If f.Exists Then f = f.Child("known_hosts")
@@ -54,20 +54,20 @@ Now that the server's fingerprint has been checked you can begin the [authentica
 
 The simplest (and least secure) is password authentication.
 
-```xojo
+```realbasic
   If Not session.SendCredentials("myUsername", "mySeekritPassword") Then MsgBox("Username/password rejected!")
 ```
 
 A more secure method is "public key" authentication. In this method the user proves their identity by proving they possess the private half of a digital signature keypair. The private key (and associated public key) may be provided as files or from memory. 
 
-```xojo
+```realbasic
   ' pubKey and privKey could be FolderItems or MemoryBlocks
   If Not session.SendCredentials("myUsername", pubKey, privKey, "privKeyPassword") Then MsgBox("Username/key rejected!")
 ```
 
 A modified version of the public key method is the [agent-mediated](https://github.com/charonn0/RB-libssh2/wiki/SSH.Agent) method. In this method, a key management service running on the local system (the "agent") controls access to the private half of the user's key and authenticates to servers on behalf of other applications on the system. In this method the client (your app) never sees the user's keys.
 
-```xojo
+```realbasic
   Dim agent As New SSH.Agent(session)
   If Not agent.Connect() Then MsgBox("Can't contact agent!")
   If Not agent.Refresh() Then MsgBox("Can't get the key list!")

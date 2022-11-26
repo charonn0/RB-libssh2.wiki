@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream).Type
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Type As SSH.SFTPEntryType
 ```
 

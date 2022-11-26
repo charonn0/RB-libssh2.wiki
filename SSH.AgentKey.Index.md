@@ -1,7 +1,7 @@
 # [SSH](https://github.com/charonn0/RB-libssh2/wiki/SSH).[AgentKey](https://github.com/charonn0/RB-libssh2/wiki/SSH.AgentKey).Index
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Index As Integer
 ```
 
