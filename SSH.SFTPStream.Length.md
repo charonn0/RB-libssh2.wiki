@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Gets and sets the length of the file.
+Gets and sets the length in bytes of the file.
 
 ## See also
 * [SFTPStream.Position](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream.Position)
