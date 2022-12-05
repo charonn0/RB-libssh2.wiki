@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Gets and sets the current offset within the file.
+Gets and sets the current offset, in bytes, from the beginning of the file.
