@@ -6,7 +6,8 @@
 ```
 
 ## Remarks
-This class makes it easy to perform many simultaneous transfers over SFTP.
+This class performs several parallel transfers over SFTP. Using this class instead of performing the transfers one after the other helps to mitigate [the speed bottleneck](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#performance-considerations) imposed by SFTP's per-packet acknowledgement and maximum packet size. By sending a small number of packets at a time per transfer, the time spent waiting for the first transfer to receive an acknowledgement can be utilized by the second, third, etc. transfers. If enough transfers are enqueued then by the time we cycle back around to the first transfer it will be ready again.
+
 
 Create a new instance of this class and then add transfers by calling the `AddDownload()` or `AddUpload()` methods.
 
@@ -20,7 +21,7 @@ Once a transfer completes and its `TransferComplete()` event returns it is autom
 
 While the SFTP protocol technically allows up to 2<sup>32</sup> simultaneous transfers, very few, if any, actual SFTP servers will allow you to open more than a few hundred at a time. In addition the local system may limit the number of files your app can have open at once. The `MaxCount` property sets the maximum number of transfers the SFTPTransferQueue will allow at any one time. `AddDownload()` and `AddUpload()` will raise an exception if adding the transfer would exceed this limit.
 
-`PacketCount` sets the maximum number of 32KB packets that each up/download will be allowed to transfer per call to `PerformOnce()`. Setting a large `PacketCount` will not improve transfer speeds, and may actually seriously slow it down. The default is 1 packet. 
+`PacketCount` sets the maximum number of 32KB packets that each up/download will be allowed to transfer per call to `PerformOnce()`. Setting a large `PacketCount` will not improve transfer speeds, and may actually seriously slow it down. The default is 1 packet.
 
 ## Event definitions
 * [Progress](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPTransferQueue.Progress)
