@@ -17,8 +17,8 @@ This example forwards an HTTP request through the SSH server to `www.example.com
 ```realbasic
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   Dim tunnel As New SSH.TCPTunnel(session)
-  tunnel.RemoteAddress = "www.example.com" ' connect to this third party
-  tunnel.RemotePort = 80 ' connect to this port on the third party
+  tunnel.RemoteAddress = "www.example.com" ' ssh server will connect to this third party
+  tunnel.RemotePort = 80 ' ssh server will connect to this TCP port on the third party
   If Not tunnel.Connect() Then MsgBox("Unable to open tunnel.")
 
   ' write to the tunnel
@@ -45,8 +45,8 @@ This example instructs the SSH server to wait for a connection on port 8080. If 
 ```realbasic
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
   Dim tunnel As New SSH.TCPTunnel(session)
-  tunnel.RemotePort = 8080  ' listen on port 8080
-  tunnel.RemoteAddress = "" ' listen on all interfaces
+  tunnel.RemotePort = 8080  ' ssh server will listen on TCP port 8080
+  tunnel.RemoteAddress = "" ' ssh server will listen on all of its TCP interfaces
   tunnel.Listen()
   
   Do Until tunnel.IsConnected Or tunnel.EOF
