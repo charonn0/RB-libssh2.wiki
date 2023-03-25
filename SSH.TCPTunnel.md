@@ -40,7 +40,7 @@ This example forwards an HTTP request through the SSH server to `www.example.com
 ```
 
 ## `Listen()` Example
-This example instructs the SSH server to wait for a connection on port 8080. If a connection is received we read from it until EOF just echo back anything that was sent.
+This example instructs the SSH server to wait for a connection on port 8080. If a connection is received we read from it until EOF and just echo back anything that was sent.
 
 ```realbasic
   Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
