@@ -15,14 +15,14 @@
 ### `Load(String)`
 |Name|Type|Comment|
 |----|----|-------|
-|`KnownHostsLine`|String|A single known hosts line.|
+|`KnownHostsLine`|String|A string containing known host lines.|
 
 
 ## Return value
-When loading from a file this method returns the number of hosts that were successfully loaded. When loading a String it returns True on success.
+Returns the number of hosts that were successfully loaded. 
 
 ## Remarks
-Loads one or more known hosts from a file or from memory.
+Loads one or more known host lines from a file or from memory. 
 
 ## See also
 * [KnownHosts.Constructor](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.Constructor)
