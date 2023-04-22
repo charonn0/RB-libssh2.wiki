@@ -3,7 +3,7 @@
 ## Method Signatures
 ```realbasic
  Function Load(KnownHostsFile As FolderItem) As Integer
- Function Load(KnownHostLine As String) As Boolean
+ Function Load(KnownHostLines As String) As Boolean
 ```
 
 ## Parameters
@@ -15,7 +15,7 @@
 ### `Load(String)`
 |Name|Type|Comment|
 |----|----|-------|
-|`KnownHostsLine`|String|A string containing known host lines.|
+|`KnownHostsLines`|String|A string containing known host lines.|
 
 
 ## Return value
