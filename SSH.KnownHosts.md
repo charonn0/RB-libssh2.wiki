@@ -6,9 +6,9 @@
 ```
 
 ## Remarks
-This class represents a list of known SSH servers. When you connect to a server you can use this class to verify that the server fingerprint matches the one stored in the list. If the fingerprint doesn't match then you should show a big scary warning to the user and bail out. If the server isn't found in the list then you can add its fingerprint and continue.
+This class represents a list of known SSH servers. When you connect to a server you can use this class to verify that the server fingerprint matches the one stored in the list. If the fingerprint doesn't match then you should show a big scary warning to the user and bail out. If the server isn't found in the list then you can add it. 
 
-Verifying the server's fingerprint is optional, but strongly recommended.
+Verifying the server's fingerprint is optional, but strongly recommended, and should be done _before_ sending the user's credentials.
 
 ## Methods
 * [AddHost](https://github.com/charonn0/RB-libssh2/wiki/SSH.KnownHosts.AddHost)
