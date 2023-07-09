@@ -39,31 +39,19 @@ If the `SuppressVirtualEntries` property is set to `True` and the directory is e
 * [SuppressVirtualEntries As Boolean](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.SuppressVirtualEntries)
 
 ## Example
-This example is a console application that prints a file listing for a remote directory.
-```realbasic
-  Dim session As SSH.Session = SSH.Connect("ssh.example.com", 22, "username", "password")
-  If Not session.IsAuthenticated Then
-    Print(session.LastErrorMsg)
-    session.Close
-    Return
-  End If
-  
-  Dim sftp As New SSH.SFTPSession(session)
-  Dim lister As SSH.SFTPDirectory = sftp.ListDirectory("/path/to/directory/")
-  If lister = Nil Then
-    Print(sftp.LastStatusName) ' not found, etc.
-    sftp.Close
-    session.Close
-    Return
-  End If
+This example collects the names of all files and subdirectories in a remote directory:
 
+```realbasic
+  Dim session As SSH.Session = SSH.Connect("ssh://user:password@public.example.com/")
+  Dim sftp As New SSH.SFTPSession(session)
+  Dim names() As String
+  Dim lister As SSH.SFTPDirectory = sftp.ListDirectory("/path/to/dir/")
+  
   Do
-    If lister.CurrentType = SSH.SFTPEntryType.File Then
-      Print(lister.CurrentName + " (" + Str(lister.CurrentLength) + " bytes)")
-    Else
-      Print(lister.CurrentName + " (DIR)")
-    End If
+    names.Append(lister.CurrentName)
   Loop Until Not lister.ReadNextEntry()
+
+  lister.Close()
 ```
 
 ## See also
