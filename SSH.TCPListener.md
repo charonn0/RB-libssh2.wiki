@@ -32,7 +32,7 @@ Inherits ConsoleApplication
      ' Poll() will automatically call StopListening() if an error occurs.
      listener.Poll()
    Loop
- End Sub
+ End Function
 
  Private Sub ConnectionReceivedHandler(Sender As SSH.TCPListener, Connection As SSH.TCPTunnel)
   #pragma Unused Sender
