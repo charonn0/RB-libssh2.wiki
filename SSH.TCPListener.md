@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class instructs the SSH server to begin listening for inbound TCP connections on the [RemoteInterface](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener.RemoteInterface) and [RemotePort](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener.RemotePort). If `RemoteInterface` is the empty string then the server will listen on all of its interfaces. If `RemotePort` is zero then the server will select a random ephemeral port which you can determine by reading the `RemotePort` property after `StartListening()` returns successfully.
+This class instructs the SSH server to begin listening for inbound TCP connections on the [RemoteInterface](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener.RemoteInterface) and [RemotePort](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPListener.RemotePort). If `RemoteInterface` is the empty string then the server will listen on all of its interfaces. If `RemotePort` is zero then the server will select a random ephemeral port to listen on; the `RemotePort` property will be updated to reflect the selected port after `StartListening()` returns successfully.
 
 While listening, newly established [TCP connections](https://github.com/charonn0/RB-libssh2/wiki/SSH.TCPTunnel) will be passed to the `ConnectionReceived()` event. 
 
