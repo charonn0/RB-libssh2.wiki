@@ -7,7 +7,7 @@
 
 ## Remarks
 Enter a temporary blocking state until one of the following conditions is met: 
-* The remote host sends the SSH "channel closed" message, indicating the channel is now closed on its end.
+* The remote host sent the SSH "channel closed" message, indicating the channel is now closed on its end.
 * The receive buffer is full.
 * An error occurred.
 
