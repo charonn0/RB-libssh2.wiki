@@ -12,7 +12,7 @@
 
 
 ## Return value
-Returns `True` if the command was executed.
+Returns `True` if the command was executed. Check [Channel.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.Channel.LastError) if this method returns `False`.
 
 ## Remarks
 Execute a program on the server and attach its stdin, stdout, and stderr streams to this channel. This is equivalent to calling `ProcessStart("exec", Command)`.
