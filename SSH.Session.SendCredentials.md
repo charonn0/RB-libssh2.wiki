@@ -50,7 +50,7 @@
 Returns `True` if the user was successfully authenticated.
 
 ## Remarks
-Sends the user's credentials to the server.
+Sends the user's credentials to the server. You may call this method again with different key or password parameters if authentication fails, but note that most server implementations do not permit different usernames between requests.
 
 ### Key format
 SSH2 private keys have no standard format. ssh.com uses one format, OpenSSH has an older and a newer format, PuTTY uses yet another, etc. In libssh2 keys must use the (older) OpenSSH format. You will need to convert your key if it is stored in a different format.
