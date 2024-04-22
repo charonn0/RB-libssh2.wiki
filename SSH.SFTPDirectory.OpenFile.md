@@ -16,7 +16,7 @@
 ### `OpenFile(Integer)`
 |Name|Type|Comment|
 |----|----|-------|
-|`Index`|Integer|The index in the directory of the file to be downloaded.|
+|`Index`|Integer|The index, in the current directory, of the file to be downloaded.|
 
 ## Return value
 An [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) from which file data can be read, or `Nil` on error. Check [SFTPDirectory.LastError](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPDirectory.LastError) if this method returns `Nil`.
