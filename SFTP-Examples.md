@@ -4,6 +4,15 @@ SFTP is a file transfer protocol designed as an extension of the SSH2 protocol. 
 ### Performance considerations
 The specification of the SFTP protocol was never finished, and there are some questionable design choices in the drafts that are most commonly used. The most important of these are the maximum packet size (32KB) and the requirement that each SFTP packet be individually acknowledged before the next one is sent. Combined, these factors can create a bottleneck that slows down SFTP transfers, particularly on connections with high latency. Recent versions of libssh2 [try to mitigate this by dispatching several packets at a time without waiting for the acknowledgement](https://daniel.haxx.se/blog/2010/12/08/making-sftp-transfers-fast/), so to achieve maximum throughput you should try to read/write at least (and preferably an exact multiple of) 32KB at a time.
 
+## Examples
+* [Download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#download)
+* [Upload](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#upload)
+* [Read file permissions](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#read-file-permissions)
+* [Write file permissions](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#write-file-permissions)
+* [List directory](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#list-directory)
+* [Recursive download](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-download)
+* [Recursive upload](https://github.com/charonn0/RB-libssh2/wiki/SFTP-Examples#recursive-upload)
+
 ### Download
 This example downloads a file over SFTP. For extended features like reading file metadata refer to the [SFTPStream](https://github.com/charonn0/RB-libssh2/wiki/SSH.SFTPStream) class:
 
