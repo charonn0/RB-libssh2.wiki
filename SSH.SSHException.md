@@ -14,8 +14,8 @@ The `ErrorNumber` property may contain an error number from one of three sources
 
 |Name|Number|Comment|
 |----|----|----|
-|`LIBSSH2_ERROR_*`|`-1` to `-99`|[libssh2 error numbers](https://github.com/libssh2/libssh2/blob/30fc410b972e6dec87c248c0fedbff28cfa18f17/include/libssh2.h#L450)|
-|`Reserved`|`-100` to `-101`|Reserved.|
+|`LIBSSH2_ERROR_*`|`-1` to `-51`|[libssh2 error numbers](https://github.com/libssh2/libssh2/blob/30fc410b972e6dec87c248c0fedbff28cfa18f17/include/libssh2.h#L450)|
+|`Reserved`|`-52` to `-101`|Reserved.|
 |`ERR_CONNECTION_REFUSED`|`-102`|Xojo socket error 102.|
 |`ERR_RESOLVE`|`-103`|Xojo socket error 103.|
 |`ERR_PORT_IN_USE`|`-105`|Xojo socket error 105.|
